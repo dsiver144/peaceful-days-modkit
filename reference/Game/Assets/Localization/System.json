@@ -94,13 +94,13 @@
     {
       "key": "Lb_Mods_None",
       "lang": {
-        "vn": "Chưa cài mod nào.\nĐặt mỗi mod trong một thư mục riêng bên trong thư mục mod rồi khởi động lại trò chơi.",
-        "en": "No mods installed.\nPut each mod in its own folder inside the mods folder, then restart the game.",
+        "vn": "Chưa cài mod nào.\nĐặt mod, dạng thư mục hoặc tệp .zip, vào thư mục mod rồi khởi động lại trò chơi.",
+        "en": "No mods installed.\nPut mods, as folders or .zip files, in the mods folder, then restart the game.",
         "sp": "New content for sp",
         "jp": "New content for jp",
         "cn": "New content for cn",
-        "fr": "Aucun mod installé.\nPlacez chaque mod dans son propre dossier à l'intérieur du dossier des mods, puis redémarrez le jeu.",
-        "pt": "Nenhum mod instalado.\nColoque cada mod em sua própria pasta dentro da pasta de mods e reinicie o jogo.",
+        "fr": "Aucun mod installé.\nPlacez les mods, sous forme de dossiers ou de fichiers .zip, dans le dossier des mods, puis redémarrez le jeu.",
+        "pt": "Nenhum mod instalado.\nColoque os mods, como pastas ou arquivos .zip, na pasta de mods e reinicie o jogo.",
         "kr": "New content for kr",
         "de": "New content for de",
         "ru": "Localization missing for ru"
@@ -206,6 +206,111 @@
         "cn": "New content for cn",
         "fr": "Redémarrer le jeu maintenant pour appliquer vos changements de mods ?",
         "pt": "Reiniciar o jogo agora para aplicar as mudanças nos mods?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mods_Upload",
+      "lang": {
+        "vn": "Tải lên Workshop",
+        "en": "Upload to Workshop",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Envoyer sur le Workshop",
+        "pt": "Enviar ao Workshop",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mods_UploadNewQuestion",
+      "lang": {
+        "vn": "Tải {0} {1} lên Steam Workshop? Chỉ bạn thấy được nó cho đến khi bạn đổi điều đó trên trang Workshop của nó.",
+        "en": "Upload {0} {1} to the Steam Workshop? Only you can see it until you change that on its Workshop page.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Envoyer {0} {1} sur le Steam Workshop ? Vous seul pourrez le voir jusqu'à ce que vous changiez cela sur sa page Workshop.",
+        "pt": "Enviar {0} {1} ao Steam Workshop? Só você poderá vê-lo até mudar isso na página dele no Workshop.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mods_UploadUpdateQuestion",
+      "lang": {
+        "vn": "Cập nhật {0} trên Steam Workshop lên phiên bản {1}?",
+        "en": "Update {0} on the Steam Workshop to version {1}?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mettre à jour {0} sur le Steam Workshop vers la version {1} ?",
+        "pt": "Atualizar {0} no Steam Workshop para a versão {1}?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mods_Uploading",
+      "lang": {
+        "vn": "Đang tải {0} lên... {1}%",
+        "en": "Uploading {0}... {1}%",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Envoi de {0}... {1} %",
+        "pt": "Enviando {0}... {1}%",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mods_Uploaded",
+      "lang": {
+        "vn": "{0} đã có trên Steam Workshop. Trang của nó sẽ mở trong Steam.",
+        "en": "{0} is on the Steam Workshop. Its page opens in Steam.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "{0} est sur le Steam Workshop. Sa page s'ouvre dans Steam.",
+        "pt": "{0} está no Steam Workshop. A página dele abre no Steam.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mods_UploadFailed",
+      "lang": {
+        "vn": "Không thể tải {0} lên. {1}",
+        "en": "{0} could not be uploaded. {1}",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "{0} n'a pas pu être envoyé. {1}",
+        "pt": "Não foi possível enviar {0}. {1}",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mods_UploadFromWorkshop",
+      "lang": {
+        "vn": "{0} được lấy từ Steam Workshop. Chỉ có thể tải lên mod trong thư mục mod của bạn.",
+        "en": "{0} comes from the Steam Workshop. Only mods in your mods folder can be uploaded.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "{0} vient du Steam Workshop. Seuls les mods de votre dossier des mods peuvent être envoyés.",
+        "pt": "{0} vem do Steam Workshop. Só é possível enviar mods da sua pasta de mods.",
         "kr": "New content for kr",
         "de": "New content for de",
         "ru": "Localization missing for ru"

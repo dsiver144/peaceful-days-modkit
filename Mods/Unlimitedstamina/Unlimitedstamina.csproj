@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The game's assemblies and what goes into the finished mod come from ModKit/Directory.Build.props and .targets. -->
+</Project>

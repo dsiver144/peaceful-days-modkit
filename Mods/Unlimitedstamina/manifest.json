@@ -1,0 +1,9 @@
+{
+    "Id":  "siro.unlimitedstamina",
+    "Name":  "Unlimited Stamina",
+    "Version":  "1.0.0",
+    "Author":  "Siro",
+    "Description":  "A cheat to get unlimited stamina in Peaceful Days.",
+    "DllName":  "Unlimitedstamina.dll",
+    "RequiredGameVersion":  ""
+}

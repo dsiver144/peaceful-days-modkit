@@ -527,6 +527,36 @@
       }
     },
     {
+      "key": "Lb_Option_ScreenShake",
+      "lang": {
+        "vn": "Rung Màn Hình",
+        "en": "Screen Shake",
+        "sp": "Vibración de pantalla",
+        "jp": "画面の揺れ",
+        "cn": "屏幕震动",
+        "fr": "Tremblement de l'écran",
+        "pt": "Tremor de tela",
+        "kr": "화면 흔들림",
+        "de": "Bildschirmwackeln",
+        "ru": "Тряска экрана"
+      }
+    },
+    {
+      "key": "Lb_Option_Vibration",
+      "lang": {
+        "vn": "Rung",
+        "en": "Vibration",
+        "sp": "Vibración",
+        "jp": "振動",
+        "cn": "振动",
+        "fr": "Vibration",
+        "pt": "Vibração",
+        "kr": "진동",
+        "de": "Vibration",
+        "ru": "Вибрация"
+      }
+    },
+    {
       "key": "Lb_Option_FishingMinigame",
       "lang": {
         "vn": "Bật Mini-game Câu Cá",

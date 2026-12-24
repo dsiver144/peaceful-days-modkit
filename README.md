@@ -23,13 +23,16 @@ Mods work on Windows, Linux and macOS, not on phones and not in the demo.
 5. Start the game. **Mods** on the title screen lists them, turns them on and off, and sets the order they load in.
    Later mods win where two change the same thing.
 
-To share a mod, zip its folder from `dist/`. Players unzip it into their mods folder (**Mods** has a key that opens it).
+To share a mod, zip its folder from `dist/`. Players put the `.zip` into their mods folder as it is, or unzip it there
+(**Mods** has a key that opens the folder). To update a mod, replace the old one: an unzipped mod is used before a zipped
+one with the same `Id`.
 
 ## What is in a mod
 
 ```
 SakuraMochi/
   manifest.json      required
+  preview.png        the picture on the Steam Workshop (or .jpg, .gif), smaller than 1 MB
   data/              changes to the game's JSON files
   pack/              images, sounds and fonts
   SakuraMochi.dll    code
@@ -89,7 +92,8 @@ A mod's assembly has one class that extends `Mod`. The game creates it while it 
 - [Harmony](https://harmony.pardeike.net/articles/patching.html) patches change the game's methods. Every class with
   `[HarmonyPatch]` is applied by itself.
 - Your own Godot nodes work, if their classes are `partial`. Create them in code: scenes can't have a mod's scripts.
-- `Manifest.ModPath` is the mod's folder, for files of its own.
+- `Manifest.ModPath` is the mod's folder, to read files of its own from. Save files in `user://` instead: the folder of a
+  zipped mod is replaced when the `.zip` changes.
 
 Useful places to start from:
 
@@ -99,6 +103,24 @@ Useful places to start from:
 | when a save is loaded or a new game starts | `IEventBus.Subscribe<GameSessionStartedEvent>` |
 
 Players can only be sure of what a mod's code does if they trust who made it: it can do anything the game can.
+
+## On the Steam Workshop
+
+1. In Steam, open the game's **Properties** and put `--workshop-upload` in the **Launch Options**. Start the game from
+   Steam: started from its folder, it doesn't get the option.
+2. In **Mods**, select your mod and press the key for **Upload to Workshop**. The mod has to be in your mods
+   folder. Everything in the mod's own folder is uploaded.
+3. The first time, this makes a new item with the name and description from `manifest.json`. Only you can see it. Its page
+   opens in Steam: accept the Workshop's terms if it asks, change the page as you like, and make the item public there.
+
+After that, uploading the mod again updates the same item: the files, the picture, and a change note with the `Version`. It
+leaves the title, the description and who can see it alone.
+
+Which item belongs to a mod is in `%APPDATA%\Peaceful Days Game\workshop_items.json`, by the mod's `Id`. To update a mod
+from another computer, copy that file, or write it: `{ "yourname.modname": 1234567890 }`, with the number from the address
+of the item's page. Without it, the game makes a second item.
+
+Only upload what you made or may share.
 
 ## Mods and saves
 
@@ -121,7 +143,7 @@ was left out and why.
 
 | | |
 |---|---|
-| The mod isn't in the list | `manifest.json` has to be directly in the mod's own folder in `mods/`, and needs an `Id`. |
+| The mod isn't in the list | `manifest.json` has to be directly in the mod's own folder in `mods/`, or in a `.zip` there, at its root or in one folder. It needs an `Id`. |
 | The game says it turned mods off | A mod failed to load, or the game couldn't read its data with them. Fix what the log says, and turn it on again in **Mods**. |
 | A data change does nothing | The path or the id doesn't match the game's. The log names files the game doesn't have. |
 | The game doesn't start with a mod | Start it with `--disable-mods`. |

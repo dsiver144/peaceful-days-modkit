@@ -1,7 +1,7 @@
 <Project>
   <!--
     Every mod project under ModKit/ gets this by itself. It makes the build output a finished mod: manifest.json, the
-    assembly, data/ and pack/. What becomes of pack/ is up to the mod's project file:
+    assembly, the preview image, data/ and pack/. What becomes of pack/ is up to the mod's project file:
 
       <ResourcePack>folder</ResourcePack>   (default) Copied as it is. For images, sounds and fonts.
       <ResourcePack>zip</ResourcePack>      Zipped into <Name>.zip. Also for Godot scenes and resources, and any other
@@ -13,7 +13,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Update="manifest.json;data/**" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="manifest.json;preview.png;preview.jpg;preview.gif;data/**" CopyToOutputDirectory="PreserveNewest" />
     <None Update="pack/**" CopyToOutputDirectory="PreserveNewest" Condition=" '$(ResourcePack)' == 'folder' " />
   </ItemGroup>
 
