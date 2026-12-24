@@ -125,3 +125,8 @@ was left out and why.
 | The game says it turned mods off | A mod failed to load, or the game couldn't read its data with them. Fix what the log says, and turn it on again in **Mods**. |
 | A data change does nothing | The path or the id doesn't match the game's. The log names files the game doesn't have. |
 | The game doesn't start with a mod | Start it with `--disable-mods`. |
+
+## License
+
+The mods you make are yours. The kit's scripts and examples are under the MIT License. The game's own files, in `libs/`
+and `reference/`, are only for making mods for Peaceful Days. See [LICENSE](LICENSE).

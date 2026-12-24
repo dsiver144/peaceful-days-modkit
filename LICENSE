@@ -1,0 +1,73 @@
+Peaceful Days Mod Kit
+Copyright (c) 2026 Siro Games
+
+Different parts of the kit have different terms:
+
+  1. The kit itself          MIT License
+  2. The game's files        Only for making mods for Peaceful Days
+  3. Other people's files    MIT License, from their own authors
+
+Mods you make with the kit are yours. This license asks nothing of them, except
+for what they contain of the game's files (part 2).
+
+
+1. The kit itself
+-----------------
+
+Everything that is not listed in part 2 or 3: the scripts, the build files, the
+documentation and the example mods in Mods/. It is under the MIT License, which
+is at the end of this file.
+
+
+2. The game's files
+-------------------
+
+  reference/
+  libs/Peaceful Days Godot.dll
+  libs/Game.*.dll
+
+These are part of the game Peaceful Days. Copyright (c) Siro Games. All rights
+reserved, except that you may, free of charge:
+
+  - use them to make mods for Peaceful Days;
+  - include parts of reference/ in those mods, as far as a mod needs them to
+    change or translate the game, and share the mods;
+  - share them unchanged as part of a copy of this kit, with this file.
+
+You may not use them for anything else, such as another game, or sell them.
+
+They come without warranty of any kind, and Siro Games is not liable for any
+damage from using them.
+
+
+3. Other people's files
+-----------------------
+
+These are under the MIT License at the end of this file, with these copyrights:
+
+  libs/0Harmony.dll                   Copyright (c) 2017 Andreas Pardeike
+  libs/GodotSharp.dll                 Copyright (c) Godot Engine contributors
+  libs/Newtonsoft.Json.dll            Copyright (c) 2007 James Newton-King
+  libs/Microsoft.Extensions.*.dll     Copyright (c) Microsoft Corporation
+
+
+MIT License
+-----------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
