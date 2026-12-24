@@ -1,0 +1,69 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Evelyn",
+      "en": "Evelyn",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Evelyn",
+      "pt": "Evelyn",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FourSeasonsFair_Greeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Tôi từ một thị trấn rất xa!<Page>Tôi luôn tìm cách để có thể tham gia hội chợ này!",
+      "en": "I come from a distant town<Page>I always find a way to make it to this fair!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'habite loin, mais je trouve toujours le moyen de venir à cette foire !",
+      "pt": "Eu venho de uma cidade distante.<Page>Eu sempre dou um jeito de vir a esta feira!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Tôi cảm thấy thị trấn này có một sức hút đặc biệt không thể lý giải được.",
+      "en": "I feel like this town has a special kind of charm, something I just can't quite explain.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je trouve que cette ville a un charme particulier. Un petit quelque chose que je n'arrive pas vraiment à expliquer.",
+      "pt": "Sinto que esta cidade tem um charme especial, algo que não sei explicar.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Nhân tiện thì hãy nhận lấy món quà nhỏ này nhé!",
+      "en": "By the way, please accept this small gift!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Au fait, j'ai un petit cadeau pour toi !",
+      "pt": "A propósito, por favor, aceite este presentinho!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

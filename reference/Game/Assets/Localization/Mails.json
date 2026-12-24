@@ -1,0 +1,815 @@
+{
+  "name": "Mail Loc",
+  "data": [
+    {
+      "key": "Lb_Mail_Robert_Shippment_Content",
+      "lang": {
+        "vn": "Chào cháu, đây là tiền từ việc bán hàng của cháu vào ngày hôm qua. Hãy tiếp tục cố gắng nhé!",
+        "en": "Hello, this is the money from your sales yesterday. Keep up the good work!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, voici l'argent de tes ventes d'hier. Continue comme ça !",
+        "pt": "Olá, aqui está o dinheiro das suas vendas de ontem. Continue com o bom trabalho!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Jack_CropContestRefund_Content",
+      "lang": {
+        "vn": "Đây là số nông sản mà cháu đã tham gia cuộc thi nông sản ở Hội Chợ Bốn Mùa vừa rồi. Vì cháu đã không hoàn thành cuộc thi nên họ đã hoàn lại cho cháu số nông sản này. Hãy cố gắng hơn trong lần sau nhé!",
+        "en": "These are the crops you brought to the Crop Contest at the Four Seasons Fair. As you didn't complete the contest, these crops are returned to you. Try harder next time!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, Voici les cultures que tu as apportées au Concours de cultures de la Foire des quatre saisons. Comme tu n'as pas terminé le concours, je te les renvoie. Essaie de faire mieux la prochaine fois !",
+        "pt": "Aqui estão as plantas que você inscreveu no Concurso de Plantações na Feira das Quatro Estações. Como você não completou o concurso, eles devolveram suas plantações. Se esforce mais na próxima!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_Test_Content",
+      "lang": {
+        "vn": "Đây là một thư kiểm tra từ <Npc:Robert>. Hãy kiểm tra nó và trả lời cho tôi.",
+        "en": "This is a test mail from <Npc:Robert>. Please check it and reply to me.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ceci est un courrier de test de <Npc:Robert>. Merci de le lire et de me répondre.",
+        "pt": "Essa é uma carta de teste de <Npc:Robert>. Dê uma olhada e encaminhe de volta pra mim.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Grocery_NewStock_Content",
+      "lang": {
+        "vn": "Ta mới nhập thêm một số mặt hàng mới vào cửa hàng. Khi nào rãnh, cháu hãy ghé qua xem nhé, Hô hô!",
+        "en": "I've just added some new items to the store. Drop by when you have time, Ho ho!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Salut <P> ! Je vends de nouveaux articles. Passe à l'épicerie quand tu auras le temps, ho ho !",
+        "pt": "Acabei de adicionar algumas coisas novas à loja. Apareça qualquer hora, he he!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Blacksmith_NewStock_Content",
+      "lang": {
+        "vn": "Umm... ta có một số mặt hàng mới muốn cháu xem, hãy ghé qua cửa hàng ta khi rảnh nhé.",
+        "en": "Umm... I have some new items. Wanna take a look? Come by my shop when you have time.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai quelques nouveaux articles. Tu veux y jeter un œil ? Passe à la forge quand tu auras le temps.",
+        "pt": "Hmm... Tô com algumas coisas novas que você precisa dar uma olhada, passe na minha loja quando tiver tempo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Carpenter_NewStock_Content",
+      "lang": {
+        "vn": "Chào, <P>. Khi nào rảnh, hãy ghé qua để xem những thứ mới ở cửa hàng của ta nhé, đảm bảo cháu sẽ thích đấy.",
+        "en": "Hello, <P>. When you have time, come by to see the new things in my shop, I'm sure you'll like it.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour, <P>. J'ai quelques nouveautés dans mon atelier. Quand tu auras le temps, passe me voir, je pense que ça te plaira.",
+        "pt": "Olá, <P>. Quando puder, venha ver as novas adições da minha loja, tenho certeza que vai gostar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Clinic_NewStock_Content",
+      "lang": {
+        "vn": "Hey, tôi vừa mới thêm một số mặt hàng mới. Ghé qua nếu có thời gian nhé!",
+        "en": "Hey, I've just added some new items. Stop by if you have time!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Salut <P>, je viens de recevoir de nouveaux articles. Passe à la clinique si tu as le temps !",
+        "pt": "Ei, acabei de adicionar umas coisas novas. Apareça se tiver tempo!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Orchard_NewStock_Content",
+      "lang": {
+        "vn": "Chào cháu, ta vừa mới bổ sung một số mặt hàng thú vị. Khi nào xong việc nhớ ghé qua đấy nhé!",
+        "en": "Hello, I've just added some interesting items. When you're done, remember to stop by!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, je viens d'ajouter des articles intéressants. Quand tu auras le temps, n'oublie pas de passer au Verger !",
+        "pt": "Olá, acabei de adicionar umas coisas bem interessantes. Quando puder, lembre-se de dar uma passada!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "FishShop_NewStock_Content",
+      "lang": {
+        "vn": "Konnichiwa, ta vừa mới có thêm một lô hàng mới. Ghé qua nếu có thời gian nhé!",
+        "en": "Konnichiwa, I've just got something new at the store. Stop by if you have time!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Konnichiwa <P>, j'ai reçu des nouveautés en boutique. Passe si tu as le temps !",
+        "pt": "Konnichiwa, acabei de adicionar mais coisas à loja. Apareça se tiver tempo!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LivestockShop_NewStock_Content",
+      "lang": {
+        "vn": "Halo, cửa hàng chúng tôi mới có thêm một số mặt hàng mới. Hãy ghé qua xem nhé!",
+        "en": "Halo, our store has just added some new items. Stop by to see!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Hola <P>, Le Ranch des Mouettes vient d'ajouter de nouveaux articles. Passe voir !",
+        "pt": "Halo, nossa loja acabou de adicionar algumas coisas novas. Apareça pra dar uma olhada!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Bar_NewStock_Content",
+      "lang": {
+        "vn": "Chào cháu, quán của ta mới nhập thêm một số loại đồ uống mới. Khi nào rảnh, hãy ghé qua nhé!",
+        "en": "Hello, my bar has just added some new drinks. When you have time, come by!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, j'ai ajouté de nouvelles boissons au bar. Passe quand tu auras le temps !",
+        "pt": "Olá, meu bar está oferecendo bebidas novas. Quando quiser, venha experimentar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Restaurant_NewStock_Content",
+      "lang": {
+        "vn": "Chào cháu, nhà hàng của ta vừa mới thêm một số món mới. Khi nào rảnh, hãy ghé qua nhé!",
+        "en": "Hello, my restaurant has just added some new dishes. When you have time, come by!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, j'ai ajouté de nouveaux plats au menu du restaurant. Passe quand tu auras le temps !",
+        "pt": "Olá, meu restaurante está cozinhando alguns pratos novos. Quando quiser, venha experimentar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "FestivalTokenShop_NewStock_Content",
+      "lang": {
+        "vn": "Chào <P>, có một mặt hàng mới có thể đổi thưởng mà cháu có thể xem qua. Hãy ghé qua Toà thị chính khi nào cháu có thời gian nhé!",
+        "en": "Hello <P>, there is a new item available for exchange that you can take a look at. Please stop by the Town Hall when you have time!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour <P>, un nouvel objet est disponible à l'échange. Passe à la Mairie quand tu auras le temps !",
+        "pt": "Olá <P>, tenho coisas novas pra trocar que você pode querer dar uma olhada. Por favor, passe na prefeitura quando tiver tempo!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Hector_HammerQuest_Content",
+      "lang": {
+        "vn": "Chào cháu, ta đang có thừa một cây búa. Ta nghĩ rằng cháu sẽ cần nó trong thời gian tới. Hãy đến nhà của ta và lấy nó nhé.",
+        "en": "Hello, I have an extra hammer. I think you'll need it soon. Come to my house and take it.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, j'ai un marteau en rab. Je pense que tu en auras bientôt besoin. Viens le récupérer à la forge.",
+        "pt": "Olá, eu tenho uma marreta extra. Acho que você precisar. Venha busca na minha casa.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Hector_Furnace_Content",
+      "lang": {
+        "vn": "Chào cháu, chiếc lò nung của ta đang có một chút vấn đề. Ta cần cháu giúp ta sửa nó. Ta đang có rất nhiều đơn hàng nên không thể tự kiếm nguyên liệu được. Hãy tìm kiếm một số nguyên liệu và mang chúng đến cho ta nhé. Ta sẽ hướng dẫn cháu cách để làm một chiếc lò nung mới thay cho phần thưởng. À, cháu có thể tìm thấy chúng dễ dàng ở hầm mỏ hoặc bằng cách sử dụng Cuốc lên các ô đất tối màu mà cháu thấy trên đường đi.",
+        "en": "Hello, my furnace is having some issues. I need your help to fix it. I have many orders to fulfill and can't gather the materials myself. Please find some materials and bring them to me. I will guide you on how to make a new furnace as a reward. Oh, you can easily find them in the mines or by using your Hoe on the dark soil tiles you see on the roads.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, mon fourneau a des soucis. J'ai besoin de ton aide pour le réparer. J'ai beaucoup de commandes à honorer et je ne peux pas rassembler les matériaux moi-même. Trouve des matériaux et apporte-les-moi. Je te montrerai comment fabriquer un nouveau fourneau en récompense. Au fait, tu peux trouver des matériaux dans les mines ou en utilisant ta houe sur les dalles de terre sombre que tu vois sur les chemins.",
+        "pt": "Olá, meu forno está com algum problema. Gostaria da sua ajuda pra consertar. Tenho muitas encomendas para entregar e não consigo reunir os materiais sozinho. Por favor, encontre alguns dos materiais e traga pra mim. Em troca posso te ajudar a fazer uma fornalha novinha em folha. Ah, você pode encontrar os materiais nas minas ou cavando com sua enxada nas manchas escuras que você vê no chão.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_PayingLandDebt_Content",
+      "lang": {
+        "vn": "Có một số chuyện ta cần bàn bạc với cháu. Hãy đến toà thị chính để gặp ta sớm nhé!",
+        "en": "There are some matters I need to discuss with you. Please come to the Town Hall to meet me soon!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai des choses à voir avec toi. Viens à la Mairie dès que possible !",
+        "pt": "Há algumas questões que gostaria de discutir com você. Por favor, venha à prefeitura me encontrar assim que possível!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FixingFences_Content",
+      "lang": {
+        "vn": "Ta đã lên kế hoạch cho việc tu sửa thị trấn. Hãy đến toà thị chính để gặp ta và bàn bạc về việc này nhé.",
+        "en": "I have plans for repairing the town. Please come to the Town Hall to meet me and discuss this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai des idées pour réparer la ville. Viens à la Mairie pour en discuter.",
+        "pt": "Tenho planos para restaurar a cidade. Por favor, me encontre na prefeitura para discutirmos sobre.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FixingLampposts_Content",
+      "lang": {
+        "vn": "Ta đang có kết hoạc cho việc sữa chữa các cột đèn trong thị trấn. Hãy đến toà thị chính để gặp ta và bàn bạc về việc này nhé.",
+        "en": "I have plans for repairing the lampposts in the town. Please come to the Town Hall to meet me and discuss this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai des idées pour réparer les lampadaires de la ville. Viens à la Mairie pour en discuter.",
+        "pt": "Tenho planos de restaurar os postes de luz da cidade. Por favor, me encontre na prefeitura para discutirmos sobre.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FixingTruck_Content",
+      "lang": {
+        "vn": "Chiếc xe tải của bưu điện đang gặp vấn đề. Cháu có thể đến gặp ta để bàn bạc về việc sửa chữa nó không?",
+        "en": "The post office truck is having issues. Can you come to meet me to discuss repairing it?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, Le camion de la poste a des problèmes. Peux-tu venir me voir pour discuter de sa réparation ?",
+        "pt": "O caminhão dos correios está com problemas. Você poderia vir me encontrar para discutirmos como consertá-lo?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FixExhibitionRoom_Content",
+      "lang": {
+        "vn": "Ta đang cần cháu giúp sữa chữa phòng triễn lãm. Hãy đến toà thị chính để gặp ta và bàn bạc về việc này nhé.",
+        "en": "I need your help to repair the exhibition room. Please come to the Town Hall to meet me and discuss this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai besoin de ton aide pour rénover la Galerie. Viens à la Mairie pour en discuter.",
+        "pt": "Gostaria da sua ajuda pra consertar a sala de exposição. Por favor, me encontre na prefeitura para discutirmos sobre.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_ContributionQuest_Content",
+      "lang": {
+        "vn": "Ta đã mở cửa trở lại phòng triễn lãm. Hãy đến gặp ta để bàn bạc thêm về việc này nhé.",
+        "en": "I have reopened the exhibition room. Please come to meet me to discuss this further.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai rouvert la Galerie. Viens me voir pour en parler.",
+        "pt": "Reabri a sala de exposição. Me encontre para discutirmos mais sobre isso.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_InnRenovationQuest_Content",
+      "lang": {
+        "vn": "Ta đã lên kế hoạch cho việc cải tạo lại nhà trọ của thị trấn. Hãy đến toà thị chính để gặp ta và bàn bạc về việc này nhé.",
+        "en": "I have plans for renovating the town inn. Please come to the Town Hall to meet me and discuss this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai des idées pour rénover l'auberge de la ville. Viens à la Mairie pour en discuter.",
+        "pt": "Tenho planos de renovar a pousada da cidade. Por favor, me encontre na prefeitura para discutirmos sobre.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Fah_InnRenovationCompleted_Content",
+      "lang": {
+        "vn": "Ta gửi thư để cảm ơn cháu đã giúp ta hoàn thành việc cải tạo nhà trọ và thông báo rằng ta đã hoàn tất công việc của mình! Giờ đây thị trấn của chúng ta có thể sẵn sàng để chào đón khách du lịch rồi!",
+        "en": "I'm sending this letter to thank you for helping me complete the inn renovation and to inform you that I have finished my work! Now our town is ready to welcome tourists!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, Je t'écris pour te remercier de m'avoir aidée à terminer la rénovation de l'auberge et pour t'informer que j'ai fini mon travail ! Notre ville est prête à accueillir des touristes !",
+        "pt": "Estou te enviando essa carta pra agradecer por me ajudar a terminar a reforma da pousada e informar que já terminei meu trabalho! Agora nossa cidade está pronta para receber turistas!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_TownReopenningCeremony_Content",
+      "lang": {
+        "vn": "Ta có một thông báo quan trọng. Hãy đến quảng trường ngay khi cháu có thể nhé!",
+        "en": "I have an important announcement. Please come to the square as soon as you can!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai une annonce importante. Viens sur la place dès que possible !",
+        "pt": "Tenho um anúncio importante a fazer. Por favor, venha à praça assim que puder!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_BrokenGenerator_Content",
+      "lang": {
+        "vn": "Có vẻ như nguồn điện của thị trấn đang gặp vấn đề. Hãy đến toà thị chính để gặp ta và bàn bạc về việc này nhé.",
+        "en": "It seems the town's power supply is having issues. Please come to the Town Hall to meet me and discuss this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, Il semble que l'alimentation électrique de la ville ait des problèmes. Viens à la Mairie pour en discuter.",
+        "pt": "Parece que o fornecimento de energia da cidade está com problemas. Por favor, me encontre na prefeitura para discutirmos sobre.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FixBrokenGenerator_Content",
+      "lang": {
+        "vn": "Ta đã nhận được thư phản hồi từ <Npc:Charles> rồi. Hãy đến toà thị chính để gặp ta và bàn bạc về việc này nhé.",
+        "en": "I have received a response from <Npc:Charles>. Please come to the Town Hall to meet me and discuss this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai reçu une réponse de <Npc:Charles>. Viens à la Mairie pour en discuter.",
+        "pt": "Recebi uma resposta de <Npc:Charles>. Por favor, me encontre na prefeitura para discutirmos sobre.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Hector_UpgradeFurnace_Content",
+      "lang": {
+        "vn": "Chiếc lò rèn của ta đã đạt đến giới hạn rồi. Dạo này ta đang có rất nhiều đơn đặt hàng cần hoàn thành. Ta hi vọng cháu có thể ghé ngang để trao đổi về việc nâng cấp nó.",
+        "en": "My furnace has reached its limit. Lately, I have many orders to fulfill. I hope you can drop by to discuss upgrading it.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mon fourneau a atteint sa limite. Maintenant, j'ai beaucoup plus de commandes à honorer. Passe quand tu peux, on discutera des moyens possibles pour l'améliorer.",
+        "pt": "Minha fornalha chegou ao limite. Ultimamente tenho recebido muitas encomendas. Dê uma passada qualquer dia pra vermos como podemos melhorá-la.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_UpgradeChengStorage_Content",
+      "lang": {
+        "vn": "Ta có một việc muốn nhờ cháu giúp. Hiện nay công việc phục hưng thị trấn của chúng ta đang diễn ra tốt đẹp. Có một người luôn ở sau thầm lặng giúp đỡ chúng ta đó là <Npc:Cheng>. Sắp đến có nhiều dự án cần đến ông ấy, cháu có thể giúp đỡ ông ấy nâng cấp kho chứa gỗ không? Đây là danh sách nguyên liệu mà ông ấy sẽ cần, hãy mang đến cho ông ấy nhé. Ta sẽ gửi cho cháu chi tiết nhiệm vụ này!",
+        "en": "I have a favor to ask of you. The town's restoration work is going well. There is someone who has been quietly helping us, <Npc:Cheng>. Soon there will be many projects that need him, can you help him upgrade the wood storage? Here is the list of materials he will need, please bring them to him. I will send you the details of this task!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai un service à te demander. La restauration de la ville avance bien. Quelqu'un nous aide discrètement, <Npc:Cheng>. Bientôt, de nombreux projets auront besoin de lui : peux-tu l'aider à améliorer l'aire de stockage du bois ? Voici la liste des matériaux dont il aura besoin, apporte-les-lui. Je t'enverrai les détails de cette tâche !",
+        "pt": "Eu tenho um favor pra te pedir. O trabalho de restauração da cidade está indo muito bem. Na verdade, há alguém que tem nos ajudado por baixo dos panos, <Npc:Cheng>. Em breve vai haver muitos projetos que precisam dele, você poderia ajudá-lo a melhorar o armazenamento de madeira? Aqui está a lista de materiais que ele precisa, por favor, traga assim que possível. Vou te enviar os detalhes dessa tarefa!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Frank_SignboardFixed_Content",
+      "lang": {
+        "vn": "Tấm bảng hiệu mới đã được lắp đặt xong. Cảm ơn cháu đã giúp đỡ! Đây là một phần thưởng của ta dành cho cháu. Chiếc máy này có thể giúp cháu tách hạt giống từ các loại nông sản. Hãy sử dụng nó một cách khôn ngoan nhé!",
+        "en": "The new signboard has been installed. Thank you for your help! Here is a reward for you. This machine can help you extract seeds from crops. Use it wisely!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, La nouvelle enseigne est installée. Merci pour ton aide ! Voici une récompense. Cette machine peut t'aider à extraire les graines de tes cultures. Utilise-la judicieusement !",
+        "pt": "A nova placa foi instalada. Agradecemos sua ajuda! Aqui está uma recompensa para você. Essa máquina pode ajudá-lo a extrair sementes de plantas. Use com sabedoria!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Charles_Sprinkler_Content",
+      "lang": {
+        "vn": "Chào cháu, theo như yêu cầu của cháu thì đây là các bản vẽ thiết kế cho hệ thống tưới nước tự động. Hệ thống này sẽ giúp cháu tiết kiệm rất nhiều thời gian và công sức trong việc tưới nước cho cây trồng. Hãy sử dụng nó một cách khôn ngoan nhé!",
+        "en": "Hello, as per your request, here are the design blueprints for the automatic watering system. This system will save you a lot of time and effort in watering your crops. Use it wisely!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, comme convenu, voici les plans du système d'arrosage automatique. Ce système te fera gagner beaucoup de temps et d'efforts pour arroser tes cultures. Utilise-le à bon escient !",
+        "pt": "Olá, conforme seu pedido, aqui está o desenho das plantas para o sistema de rega automática. Este sistema economizará muito tempo e esforço na rega de suas plantações. Use com sabedoria!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_RenovateTheClinic_Content",
+      "lang": {
+        "vn": "Chào cháu, ta đã lên kế hoạch cho việc cải tạo lại phòng khám của thị trấn. Hãy đến toà thị chính để gặp ta và bàn bạc về việc này nhé.",
+        "en": "Hello, I have plans for renovating the town clinic. Please come to the Town Hall to meet me and discuss this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, j'ai des idées pour rénover la clinique de la ville. Viens à la Mairie pour en discuter.",
+        "pt": "Olá, tenho planos de renovar a clínica da cidade. Por favor, me encontre na prefeitura para discutirmos sobre.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Veronica_FixTheFermenterThankYou_Content",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn đã giúp ta sửa chữa máy lên men lần nữa. Đây là số phô mai ta đã hứa sẽ tặng cho cháu. Chiếc máy chạy rất ổn định, ta sẽ không bao giờ quên ơn của cháu.",
+        "en": "Hello <P>! Thank you for helping me fix the fermenter again. Here is the cheeses I promised to give you. The machine is running very smoothly, I will never forget your kindness.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, Merci de m'avoir aidée à réparer le fermenteur. Voilà les fromages que je t'avais promis. La machine tourne très bien, je n'oublierai jamais ton aide.",
+        "pt": "Olá, <P>! Obrigado por me ajudar a consertar o fermentador de novo. Aqui estão os queijos que tinha te prometido. Está tudo funcionando muito bem, nunca esquecerei sua gentileza.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Scott_RenovateTheBarThankYou_Content",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn một lần nữa vì đã giúp ta cải tạo lại quán rượu. Ta đã đặt thêm một chiếc máy chơi game thùng riêng cho cháu, cháu có thể chơi nó bất cứ lúc nào cháu muốn. Ta rất vui vì đã có thể giúp đỡ cháu trong việc này.",
+        "en": "Hello <P>! Thank you once again for helping me renovate the bar. I have order an extra arcade machine just for you, you can play it anytime you want. I'm glad I could assist you with this.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Salut <P> ! Merci encore de m'avoir aidé à rénover le bar. J'ai commandé une borne d'arcade supplémentaire rien que pour toi, tu peux y jouer quand tu veux. Ça me fait plaisir d'avoir pu t'aider.",
+        "pt": "Olá, <P>! Obrigado mais uma vez por me ajudar a renovar o bar. Eu encomendei um fliperama novo só pra você, pode vir jogar quando quiser. Fico feliz em poder te ajudar com isso.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Mail_Scott_ChickyFlapMastered_Content",
+      "lang": {
+        "vn": "Chào <P>! Ta rất vui khi thấy cháu đã trở thành bậc thầy trong trò chơi Chicky Flap. Đây là phần thưởng dành cho cháu. Hãy tiếp tục luyện tập để trở thành người giỏi nhất nhé!",
+        "en": "Hello <P>! I'm glad to see you have mastered the Chicky Flap game. Here is a reward for you. Keep practicing to become the best!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Salut <P> ! Je suis ravi de voir que tu maîtrises Chicky Flap. Voici une récompense pour toi. Continue à t'entraîner pour devenir le meilleur !",
+        "pt": "Olá, <P>! Fico feliz em ver que você zerou o jogo Voa Pintinho. Aqui está uma recompensa para você. Continue praticando para se tornar cada vez melhor!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Mail_Jason_ElectricGuitarGift_Content",
+      "lang": {
+        "vn": "Chào cậu, <P>! Tớ rất vui vì cậu đã giúp tớ giải thích cho bố mẹ về ước mơ của tớ. Đây là món quà nhỏ tớ muốn tặng cậu. Hy vọng cậu sẽ thích nó!",
+        "en": "Hello, <P>! I'm glad you helped me explain my dreams to my parents. Here is a small gift I want to give you. Hope you like it!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Salut, <P> ! Merci de m'avoir aidé à expliquer mes rêves à mes parents. Voici un petit cadeau pour toi. J'espère qu'il te plaira !",
+        "pt": "Olá,<P>! Estou muito feliz que você me ajudou as explicar meus sonhos pros meus velhos. Aqui está um pequeno presente que quero te dar. Espero que goste!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Mail_Dev_VietnamIndependenceDay_Content",
+      "lang": {
+        "vn": "Nhân ngày Quốc Khánh Việt Nam 2/9, chúc bạn một ngày vui vẻ và hạnh phúc bên gia đình và bạn bè! Cảm ơn bạn đã ủng hộ trò chơi của chúng tôi. Chúng tôi hy vọng bạn sẽ tiếp tục tận hưởng những trải nghiệm tuyệt vời trong trò chơi. Chúc bạn có những khoảnh khắc đáng nhớ và thành công trong cuộc sống!",
+        "en": "On the occasion of Vietnam's National Day 2/9, I wish you a happy and joyful day with your family and friends! Thank you for supporting our game. We hope you will continue to enjoy wonderful experiences in the game. Wishing you memorable moments and success in life!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour, À l'occasion de la Fête nationale du Vietnam, le 2 septembre, je te souhaite une magnifique journée avec ta famille et tes amis ! Merci de soutenir notre jeu. Nous espérons que tu continueras à passer de très bons moments dans le jeu. Nous te souhaitons de beaux moments et du succès dans la vie !",
+        "pt": "Por ocasião do Dia Nacional do Vietnã, 2 de setembro, desejo-lhe um feliz dia com sua família e amigos! Obrigado por apoiar nosso jogo. Esperamos que continue a desfrutar de experiências maravilhosas em nosso jogo. Lhe desejo momentos memoráveis e sucesso em sua vida!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_MedalOfHonor_Content",
+      "lang": {
+        "vn": "Ta muốn thông báo cho cháu một tin vui. Hãy đến toà thị chính để gặp ta sớm nhé!",
+        "en": "I have some good news to share with you. Please come to the Town Hall to meet me soon!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai une bonne nouvelle à te partager. Viens à la Mairie dès que possible !",
+        "pt": "Tenho boas notícias para compartilhar. Por favor, venha à prefeitura me encontrar assim que possível!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Dylan_BoatFixed_Content",
+      "lang": {
+        "vn": "Chào <P>! Ta đã sửa xong chiếc thuyền. Hãy đến bến tàu để xem nhé!",
+        "en": "Hello <P>! I have fixed the boat. Come to the dock to see it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Salut <P> ! J'ai réparé le bateau. Viens au quai pour le voir !",
+        "pt": "Olá, <P>! Consertei o barco. Venha ao cais dar uma olhada!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_GabrielCutscene_Content",
+      "lang": {
+        "vn": "Ta có một chuyện quan trọng cần nói với cháu. Hãy đến toà thị chính để gặp ta nhé!",
+        "en": "I have something important to tell you. Please come to the Town Hall to meet me!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P>, J'ai quelque chose d'important à te dire. Viens à la Mairie me voir !",
+        "pt": "Tenho algo importante para te dizer. Por favor, venha à prefeitura me encontrar assim que possível!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Charles_FinalMail_Content",
+      "lang": {
+        "vn": "Chào <P>! Ta là <Npc:Charles>, nhà phát minh của thị trấn Aurora này! <Npc:Robert> đã nói cho ta biết về những gì cháu đã làm được cho thị trấn này. Ta rất vui khi có thêm một thành viên mới trong đội ngũ của chúng ta. Nếu cháu đọc được bức thư này, nghĩa là chắc ta cũng đang bị chúng bắt giữ. Cháu có thể đến để giải cứu ta không? Ta đoán chắc chúng sẽ nhốt ta lại ngay chính căn phòng của ta. Mật khẩu để mở cửa sẽ theo cấu trúc: Số lượng cửa lỗ thông hơi trong các tầng 40, 50, 60 rồi đến giờ hiện tại rồi đến ngày hiện tại rồi đến thứ trong tuần hiện tại. Ví dụ: 20061002. Có một cánh cửa phụ vào bên trong tập đoàn ở hầm mỏ. Cháu hãy cố gắng tìm nó. Ta mong rằng cháu sẽ đến kịp lúc. Chúng đang âm mưu một kế hoạch xấu xa và ta cần cháu giúp đỡ để ngăn chặn chúng. Hãy đến nhanh nhé!",
+        "en": "Hello <P>! I am <Npc:Charles>, the inventor of this town Aurora! <Npc:Robert> has told me about what you have done for this town. I am very happy to have a new member in our team. If you are reading this letter, it means I am probably being held captive. Can you come to rescue me? I guess they will lock me in my own room. The password to open the door will follow the structure: Number of ventilation holes on floors 40, 50, 60 then current hour then current day then current weekday. For example: 20061002. There is a side door into the corporation in the mine. Please try to find it. I hope you will arrive in time. They are plotting an evil plan and I need your help to stop them. Come quickly!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P> ! Je suis <Npc:Charles>, l'inventeur d'Aurora ! <Npc:Robert> m'a parlé de tout ce que tu as fait pour cette ville. Je suis très heureux d'accueillir un nouveau membre dans notre équipe. Si tu lis cette lettre, c'est que je suis probablement retenu prisonnier. Peux-tu venir me sauver ? Je suppose qu'ils m'enfermeront dans mon propre bureau... Le mot de passe suivra la structure suivante : nombre de bouches d'aération aux étages 40, 50, 60, puis l'heure actuelle, puis le jour actuel, puis le jour de la semaine. Par exemple : 20061002. Il y a une porte latérale pour entrer dans la corporation depuis la mine. Essaie de la trouver. J'espère que tu arriveras à temps. Ils préparent un mauvais coup et j'ai besoin de ton aide pour les arrêter. Viens vite !",
+        "pt": "Olá, <P>! Me chamo <Npc:Charles>, o inventor da cidade Aurora! <Npc:Robert> me contou o tanto que você fez por esta cidade. Estou muito feliz por ter um novo membro em nossa equipe. Se estiver lendo esta carta, significa que provavelmente estou sendo mantido em cativeiro. Poderia vir me resgatar? Acredito que me trancaram na minha própria sala. A senha para abrir a porta seguirá a estrutura: número de aberturas de ventilação nos andares 40, 50 e 60, depois a hora atual, depois o dia atual, depois o dia da semana atual. Por exemplo: 20061002. Há uma porta lateral que dá acesso à corporação na mina. Por favor, tente encontrar. Espero que você chegue a tempo. Estão tramando um plano maligno e preciso da sua ajuda para detê-los. Venha o mais rápido que puder!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FlowerFestivalReward_Content",
+      "lang": {
+        "vn": "Chào <P>! Ta rất vui vì cháu đã tham gia Lễ Hội Hoa của thị trấn chúng ta. Đây là phần thưởng vì sự cống hiến của cháu trong lễ hội này. Hãy tiếp tục phát huy trong tương lai nhé!",
+        "en": "Hello <P>! I am very happy that you participated in our town's Flower Festival. Here is a reward for your contribution to this festival. Keep up the good work in the future!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P> ! Je suis très heureux que tu aies participé au Festival des fleurs de notre ville. Voici une récompense pour ta contribution à ce festival. Continue comme ça !",
+        "pt": "Olá, <P>! Estou muito feliz que tenha participado do Festival das Flores da nossa cidade. Aqui está uma recompensa por sua contribuição para este festival. Continue com o bom trabalho!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_LanternFestivalReward_Content",
+      "lang": {
+        "vn": "Chào <P>! Ta rất vui vì cháu đã tham gia Lễ Hội Đèn Lồng của thị trấn chúng ta. Đây là phần thưởng vì cháu đã dành chút thời gian cho lễ hội này. Hãy tiếp tục phát huy trong tương lai nhé!",
+        "en": "Hello <P>! I am very happy that you participated in our town's Lantern Festival. Here is a reward for taking some time for this festival. Keep up the good work in the future!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P> ! Je suis très heureux que tu aies participé au Festival des lanternes. Voici une récompense pour le temps que tu y as consacré. Continue comme ça !",
+        "pt": "Olá, <P>! Estou muito feliz que tenha participado do Festival das Lanternas da nossa cidade. Aqui está uma recompensa por dedicar tempo para este festival. Continue com o bom trabalho!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FishingFestivalReward_Content",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu đã tham gia Cuộc Thi Câu Cá của thị trấn. Đây là kết quả của cuộc thi. Người đứng thứ nhất là {0} với {1} cá bắt được, người đứng thứ hai là {2} với {3} cá bắt được, và người đứng thứ ba là {4} với {5} cá bắt được. Đây là phần thưởng cho cháu vì đã tham gia cuộc thi này. Hãy tiếp tục phát huy trong tương lai nhé!",
+        "en": "Hello <P>! Thank you for participating in our town's Fishing Contest. Here are the results of the contest. The first place is {0} with {1} fish caught, the second place is {2} with {3} fish caught, and the third place is {4} with {5} fish caught. Here is a reward for you for participating in this contest. Keep up the good work in the future!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P> ! Merci d'avoir participé au Concours de pêche de notre ville. Voici les résultats : la première place est {0} avec {1} poissons pêchés, la deuxième est {2} avec {3} poissons, et la troisième est {4} avec {5} poissons. Voici une récompense pour ta participation. Continue comme ça !",
+        "pt": "Olá, <P>! Obrigado por participar do Concurso de Pesca da nossa cidade. Aqui estão os resultados do concurso. Em primeiro lugar ficou {0}, pescou {1} peixes, em segundo lugar {2}, pescou {3} peixes, e em terceiro lugar {4}, pescou {5} peixes. Aqui está uma recompensa por participar deste concurso. Continue com o bom trabalho!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_FireworksFestivalReward_Content",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu vì hôm qua đã tham gia Lễ Hội Pháo Hoa của thị trấn chúng ta. Đây là phần thưởng vì cháu đã dành chút thời gian cho lễ hội này. Hãy tiếp tục phát huy trong tương lai nhé!",
+        "en": "Hello <P>! Thank you for participating in our town's Fireworks Festival yesterday. Here is a reward for taking some time for this festival. Keep up the good work in the future!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P> ! Merci d'avoir participé hier au Festival des feux d'artifice. Voici une récompense pour le temps que tu y as consacré. Continue comme ça !",
+        "pt": "Olá, <P>! Obrigado por participar do Festival de Fogos de Artifício da nossa cidade ontem. Aqui está uma recompensa por dedicar tempo para este festival. Continue com o bom trabalho!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_AnimalFestivalReward_Content",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu vì đã tham gia Lễ Hội Thú Cưng của thị trấn chúng ta. Đây là phần thưởng vì cháu đã dành chút thời gian cho lễ hội này. Hãy tiếp tục phát huy trong tương lai nhé!",
+        "en": "Hello <P>! Thank you for participating in our town's Animal Festival. Here is a reward for taking some time for this festival. Keep up the good work in the future!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <P> ! Merci d'avoir participé au Festival des animaux. Voici une récompense pour le temps que tu y as consacré. Continue comme ça !",
+        "pt": "Olá, <P>! Obrigado por participar do Festival de Animais da nossa cidade. Aqui está uma recompensa por dedicar tempo para este festival. Continue com o bom trabalho!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_HarvestDayReward_Content",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu đã giúp đỡ chúng ta trong Ngày Thu Hoạch hôm qua. Đây là phần thưởng cho sự cống hiến của cháu. Hãy tiếp tục phát huy trong tương lai nhé!",
+        "en": "Hello <P>! Thank you for helping us during the Harvest Day yesterday. Here is a reward for your contribution. Keep up the good work in the future!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour <P> ! Merci de nous avoir aidés durant le Jour de la récolte hier. Voici une récompense pour ta contribution. Continue comme ça !",
+        "pt": "Olá, <P>! Obrigado por nos ajudar durante o Dia da Colheita de ontem. Aqui está uma recompensa por sua contribuição. Continue com o bom trabalho!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_SnowDayReward_Content_Win",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu đã tham gia cuộc thi Ném Tuyết hôm qua. Đội của cháu đã dành chiến thắng và đây là phần thưởng cho chiến thắng của cháu.",
+        "en": "Hello <P>! Thank you for participating in the snowball fight yesterday. Your team won, and here is a reward for your victory.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour <P> ! Merci d'avoir participé à la bataille de boules de neige hier. Ton équipe a gagné, et voici une récompense pour ta victoire.",
+        "pt": "Olá, <P>! Obrigado por participar da batalha de bolas de neve ontem. Sua equipe venceu, e aqui está uma recompensa pela vitória.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_SnowDayReward_Content_Lose",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu đã tham gia cuộc thi Ném Tuyết hôm qua. Mặc dù đội của cháu không thắng, nhưng đây là phần thưởng cho sự tham gia của cháu.",
+        "en": "Hello <P>! Thank you for participating in the snowball fight yesterday. Although your team didn't win, here is a reward for your participation.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour <P> ! Merci d'avoir participé à la bataille de boules de neige hier. Même si ton équipe n'a pas gagné, voici une récompense pour ta participation.",
+        "pt": "Olá, <P>! Obrigado por participar da batalha de bolas de neve ontem. Embora sua equipe não tenha vencido, aqui está uma recompensa por sua participação.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_SnowDayReward_Content_Draw",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu đã tham gia cuộc thi Ném Tuyết hôm qua. Kết quả hoà rất đáng tiếc, nhưng đây là phần thưởng cho sự tham gia của cháu.",
+        "en": "Hello <P>! Thank you for participating in the snowball fight yesterday. It's unfortunate that the result was a draw, but here is a reward for your participation.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour <P> ! Merci d'avoir participé à la bataille de boules de neige hier. Dommage que ce soit un match nul, mais voici une récompense pour ta participation.",
+        "pt": "Olá, <P>! Obrigado por participar da batalha de bolas de neve ontem. Infelizmente o resultado foi um empate, mas aqui está uma recompensa por sua participação.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Mail_Robert_ChristmasDayReward_Content",
+      "lang": {
+        "vn": "Chào <P>! Cảm ơn cháu đã tham gia Lễ Hội Giáng Sinh của thị trấn chúng ta. Đây là phần thưởng vì cháu đã dành chút thời gian cho lễ hội này. Hãy tiếp tục phát huy trong tương lai nhé!",
+        "en": "Hello <P>! Thank you for participating in our town's Christmas Festival. Here is a reward for taking some time for this festival. Keep up the good work in the future!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour <P> ! Merci d'avoir participé au Festival de Noël de notre ville. Voici une récompense pour le temps que tu y as consacré. Continue comme ça !",
+        "pt": "Olá, <P>! Obrigado por participar do Festival de Natal da nossa cidade. Aqui está uma recompensa por dedicar tempo para este festival. Continue com o bom trabalho!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Mail_Stella_HeartEvent3_Content",
+      "lang": {
+        "vn": "Chào <P>! Tớ đang muốn nhờ cậu giúp một việc. Bà tớ có để lại công thức chế tạo Chuồng Nuôi Ong, tớ muốn tự làm một chiếc để ong có thể thụ phấn cho hoa trong vườn. Cậu có thể giúp mình thu thập nguyên liệu và mang chúng tới cho tớ được không? Cảm ơn cậu trước nhé!",
+        "en": "Hi <P>! I need your help with something. My grandmother left me a recipe for a Beehive, and I want to make one myself so the bees can pollinate the flowers in my garden. Can you help me gather the materials and bring them to me? Thank you in advance!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Salut <P> ! J'ai besoin de ton aide. Ma grand-mère m'a laissé une recette pour une ruche, et je veux en fabriquer une moi-même pour que les abeilles puissent polliniser les fleurs de mon jardin. Peux-tu m'aider à rassembler les matériaux et me les apporter ? Merci d'avance !",
+        "pt": "Oi <P>! Preciso de sua ajuda com algo. Minha avó me deixou uma receita de uma Colmeia, e queria fazer uma sozinha pra que as abelhas possam polinizar as flores do meu jardim. Você pode me ajudar a reunir os materiais e trazer pra mim? Obrigado desde já!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Mail_Robert_AboutFinalCeremony_Content",
+      "lang": {
+        "vn": "Chào <P>! Ta đã nghe <Npc:Charles> bảo cháu đã cùng ông ấy đã chấm dứt được hoạt động của tập đoàn Radiant. Ta thật sự không biết phải nói sao để cảm ơn cháu nữa. Chúng ta sẽ tổ chức một buổi lễ vinh danh cho cháu tại trung tâm thị trấn sớm thôi. Hi vọng cháu có thể tham dự.",
+        "en": "Hello <P>! I heard from <Npc:Charles> that you helped him put an end to the activities of the Radiant Corporation. I truly don't know how to thank you anymore. We will organize a ceremony to honor you at the town center soon. I hope you can attend.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour <P> ! <Npc:Charles> m'a dit que tu avais mis fin aux activités de la Radiant Corporation. Je ne sais pas comment te remercier. Nous organiserons bientôt une cérémonie en ton honneur au centre-ville. J'espère que tu pourras venir.",
+        "pt": "Olá, <P>! <Npc:Charles> me contou que você o ajudou a acabar com as atividades da Corporação Radiante. Eu realmente não sei mais como te agradecer. Em breve vamos organizar uma cerimônia para te homenagear no centro da cidade. Espero que você possa vir.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Mail_Haruto_HeartEvent5_Content",
+      "lang": {
+        "vn": "...Tôi đã sửa xong chiếc thuyền rồi. Nếu cậu muốn, chúng ta có thể ra khơi cùng nhau. Hãy đến gặp tôi nhé!",
+        "en": "...I've fixed the boat. If you want, we can go out to sea together. Come find me!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Salut, ... J'ai réparé le bateau. Si tu veux, on peut partir en mer ensemble. Viens me voir !",
+        "pt": "...Consertei o barco. Se quiser, podemos ir pro mar juntos. Me procura!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Mail_SupporterPackDCL_Content",
+      "lang": {
+        "vn": "Cảm ơn bạn đã ủng hộ. Tôi thật sự rất biết ơn vì sự giúp đỡ này. Hy vọng bạn sẽ tiếp tục tận hưởng những trải nghiệm tuyệt vời trong trò chơi.",
+        "en": "Thank you for your support. I truly appreciate this help. I hope you will continue to enjoy wonderful experiences in the game.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bonjour, Merci pour ton soutien. J'apprécie sincèrement ton aide. J'espère que tu continueras à passer de très bons moments dans le jeu.",
+        "pt": "Obrigado pelo seu apoio. Agradeço muito essa ajuda. Espero que continue a desfrutar de experiências maravilhosas em nosso jogo.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

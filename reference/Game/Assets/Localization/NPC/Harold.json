@@ -1,0 +1,103 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Harold",
+      "en": "Harold",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Harold",
+      "pt": "Harold",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "HitTheBellFairTent_Intro",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Xin chào! Tôi là <Npc:Harold>!<Page>Tôi là người đảm nhiệm khu vực trò chơi Rung Chuông ở hội chợ này!<Page>Hãy đến đây nếu bạn muốn chơi trò chơi nhé!",
+      "en": "Hello! I am <Npc:Harold>!<Page>I'm the one running the Bell-Ringer game here at the fair!<Page>Come on over if you'd like to play!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut ! Moi, c'est <Npc:Harold> !<Page>Je m'occupe du jeu du marteau à la foire !<Page>Viens tenter ta chance, tu verras, c'est amusant !",
+      "pt": "Olá! Eu sou o <Npc:Harold>!<Page>Eu cuido do jogo Toque o Sino aqui na feira!<Page>Pode vir jogar se quiser!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "HitTheBellFairTent_Ask",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Để chiến thắng trò chơi này, bạn cần phải canh chuẩn thời điểm để có thể làm rung chiếc chuông ở trên cao!<Page>Hãy thử sức mình nhé!<Page>Mỗi lượt chơi sẽ tốn 60G, nếu chiến thắng bạn sẽ nhận được 3 Token!",
+      "en": "To win, you need to time your swing just right to ring that bell up high!<Page>Give it your best shot!<Page>Each play costs 60G, and if you win, you'll get 3 Tokens!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Le but du jeu est simple : frappe au bon moment pour faire sonner la cloche !<Page>Donne tout ce que tu as !<Page>Chaque partie coûte 60G. Si tu gagnes, tu remportes 3 jetons !",
+      "pt": "Para vencer, acerte o momento do golpe e toque o sino o mais alto possível!<Page>Faça o seu melhor!<Page>É 60G por partida. Se vencer, você receberá 3 fichas!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Animal_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Tôi đã thay mặt bố của tôi để tham gia cuộc thi lần này!<Page>Hi vọng có thể giành chiến thắng!",
+      "en": "I'm taking my father's place in the competition this year! <Page>I really hope I can win!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Cette année, c'est moi qui participe à la compétition à la place de mon père !<Page>J'espère bien décrocher la victoire !",
+      "pt": "Esse ano estou no lugar do meu pai para essa competição! <Page>Espero muito conseguir vencer!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Thỉnh thoảng đến đây để du lịch cũng thú vị đấy chứ nhỉ.<Page>Tôi tin là khoản thời gian ở đây sẽ rất tuyệt vời!",
+      "en": "It's nice to come here for a little trip once in a while, isn't it?<Page>I'm sure the time you spend here will be wonderful!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Ça fait du bien de se détendre un peu, pas vrai ?<Page>Je suis sûr que tu vas passer un super moment !",
+      "pt": "É agradável passar aqui de vez em quando, não acha?<Page>Tenho certeza de que você vai achar ótimo viver aqui!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Tôi có món quà nhỏ này dành cho bạn đây, hãy nhận lấy nhé!",
+      "en": "I've got a small gift for you. Please, take it!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Tiens, j'ai un petit cadeau pour toi.<Page>Allez, prends-le !",
+      "pt": "Eu tenho um pequeno presente para você. Por favor, aceite!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

@@ -1,0 +1,210 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "carpenter_shop",
+    "StartPosition": {
+        "X": 24,
+        "Y": 17
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "carpenter_shop",
+            "Comment": "He will start walking to the counter table.",
+            "Position": {
+                "X": 22,
+                "Y": 22
+            },
+            "Direction": "left",
+            "Time": "6:55",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "He will start walking to town square to rest.",
+            "Position": {
+                "X": 61,
+                "Y": 58
+            },
+            "Direction": "down",
+            "Time": "17:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather_NonMonday",
+            "MapId": "bar",
+            "Comment": "He will start walking to bar.",
+            "Position": {
+                "X": 28,
+                "Y": 28
+            },
+            "Direction": "down",
+            "Time": "17:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather_Monday",
+            "MapId": "town_center",
+            "Comment": "He will start walking out his home.",
+            "Position": {
+                "X": 63,
+                "Y": 14
+            },
+            "Direction": "down",
+            "Time": "17:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2",
+            "MapId": "carpenter_shop",
+            "Comment": "Walk back to home and stand next to his work table.",
+            "Position": {
+                "X": 30,
+                "Y": 22
+            },
+            "Direction": "down",
+            "Time": "19:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "town_hall",
+            "Comment": "Walk to town hall to meet the mayor.",
+            "Position": {
+                "X": 16,
+                "Y": 26
+            },
+            "Direction": "left",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Thursday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to town square to rest.",
+            "Position": {
+                "X": 61,
+                "Y": 58
+            },
+            "Direction": "down",
+            "Time": "9:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Thursday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1_BadWeather",
+            "MapId": "post_office",
+            "Comment": "Walk to post office.",
+            "Position": {
+                "X": 30,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "9:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Thursday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "Walk to the restaurant to eat lunch.",
+            "Position": {
+                "X": 24,
+                "Y": 23
+            },
+            "Direction": "left",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Thursday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "forest",
+            "Comment": "Walk to the forest.",
+            "Position": {
+                "X": 15,
+                "Y": 68
+            },
+            "Direction": "down",
+            "Time": "14:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Thursday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "carpenter_shop",
+            "Comment": "Walk back to home.",
+            "Position": {
+                "X": 20,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Thursday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "carpenter_shop",
+            "Comment": "Stand next to his work table.",
+            "Position": {
+                "X": 30,
+                "Y": 22
+            },
+            "Direction": "down",
+            "Time": "20:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Thursday"
+            ]
+        }
+    ]
+}

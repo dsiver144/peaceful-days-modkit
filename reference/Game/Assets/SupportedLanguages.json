@@ -1,0 +1,38 @@
+[
+	{
+		"Key": "vn",
+		"Font": "res://Game/Assets/Fonts/OpenSans-SemiBold.ttf",
+		"Hidden": false
+	},
+	{
+		"Key": "en",
+		"Font": "res://Game/Assets/Fonts/OpenSans-SemiBold.ttf",
+		"Hidden": false
+	},
+	{
+		"Key": "fr",
+		"Font": "res://Game/Assets/Fonts/OpenSans-SemiBold.ttf",
+		"Hidden": false
+	},
+	{
+		"Key": "pt",
+		"Font": "res://Game/Assets/Fonts/OpenSans-SemiBold.ttf",
+		"Hidden": false
+	},
+	{
+		"Key": "cn",
+		"Font": "res://Game/Assets/Fonts/Source Han Sans CN Bold.otf",
+		"Hidden": true
+	},
+	{
+		"Key": "jp",
+		"Font": "res://Game/Assets/Fonts/Source Han Sans CN Bold.otf",
+		"Hidden": true
+	},
+	{
+		"Key": "ru",
+		"Font": "res://Game/Assets/Fonts/OpenSans-SemiBold.ttf",
+		"Hidden": true,
+		"UnlockedByCommandLine": true
+	}
+]

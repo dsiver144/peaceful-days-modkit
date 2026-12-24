@@ -1,0 +1,37 @@
+[
+  {
+    "MachineType": "Sprinkler",
+    "EnergyCost": 10,
+    "RunPriority": 5
+  },
+  {
+    "MachineType": "EnhancedSprinkler",
+    "EnergyCost": 20,
+    "RunPriority": 5
+  },
+  {
+    "MachineType": "WaterPumper",
+    "EnergyCost": 40,
+    "RunPriority": 1
+  },
+  {
+    "MachineType": "HelpingDrone",
+    "EnergyCost": 50,
+    "RunPriority": 6
+  },
+  {
+    "MachineType": "RecordPlayer",
+    "EnergyCost": 10,
+    "RunPriority": 2
+  },
+  {
+    "MachineType": "WaterContainer",
+    "EnergyCost": 0,
+    "RunPriority": 2
+  },
+  {
+    "MachineType": "EnergyGenerator",
+    "EnergyCost": 0,
+    "RunPriority": 0
+  }
+]

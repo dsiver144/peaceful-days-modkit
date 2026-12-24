@@ -1,0 +1,86 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Nash",
+      "en": "Nash",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Nash",
+      "pt": "Nash",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FourSeasonsFair_Greeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Gia đình em ở một thị trấn gần đây, họ thường dẫn em qua đây chơi những lúc có hội chợ diễn ra!<Page>Thật là thú vị!",
+      "en": "My family lives in a nearby town, they used to bring me here whenever there was a fair!<Page>It's so exciting!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je vis dans la ville voisine avec ma famille. On vient ici à chaque foire !<Page>C'est tellement excitant !",
+      "pt": "Minha família mora em uma cidade próxima. Costumamos vir para cá sempre que há alguma feira!<Page>É tão divertido!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Animal_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Tụi em đã dành nhiều thời gian để đến đây!<Page>Em khá là vui khi được tham gia lễ hội lần này!",
+      "en": "We spent quite a while getting here!<Page>I'm really happy to be part of this festival!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "On met pas mal de temps pour venir, mais ça vaut le coup !<Page>J'adore participer à ce festival !",
+      "pt": "Foi um pouco demorado para chegar aqui!<Page>Estou muito feliz por estar nesse festival!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Có quá nhiều thứ để khám phá ở đây!<Page>Em rất vui khi được đến đây chơi.<Page>Em nghĩ mình sẽ lại ghé thăm nơi này thêm nhiều lần nữa.",
+      "en": "There are so many things to explore here!<Page>I'm having so much fun visiting here.<Page>I think I'll visit this place many more times.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Il y a plein de choses à découvrir à Aurora !<Page>Je m'amuse toujours quand je viens ici.<Page>J'ai toujours hâte de revenir.",
+      "pt": "Têm tantas coisas para conhecer por aqui!<Page>Estou me divertindo muito visitando essa cidade.<Page>Acho que vou vir pra cá muitas outras vezes.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Em có thứ này muốn tặng cho <Pro:anh,chị>!<Page>Hãy nhận lấy nhé!",
+      "en": "I have something I want to give you!<Page>Please take it!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'ai quelque chose pour toi !<Page>Vas-y, prends-le !",
+      "pt": "Tem algo que quero te dar!<Page>Quero que aceite isso!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

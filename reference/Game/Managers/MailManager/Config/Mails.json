@@ -1,0 +1,682 @@
+[
+    {
+        "MailId": "mail_robert_shippment",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_Shippment_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_flowerFestivalReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FlowerFestivalReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_lanternFestivalReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_LanternFestivalReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_fishingFestivalReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FishingFestivalReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_fireworkFestivalReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FireworksFestivalReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_animalFestivalReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_AnimalFestivalReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_harvestDayReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_HarvestDayReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_snowDayReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_SnowDayReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robert_christmasDayReward",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_ChristmasDayReward_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_crop_contest_refund",
+        "Sender": "Jack",
+        "ContentKey": "Lb_Mail_Jack_CropContestRefund_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_hammerQuest",
+        "Sender": "Hector",
+        "ContentKey": "Lb_Mail_Hector_HammerQuest_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "AboutRequestBoardCutsceneCompleted"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_hammerQuest_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_hectorFurnace",
+        "Sender": "Hector",
+        "ContentKey": "Lb_Mail_Hector_Furnace_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "Date": "3-Spr-1",
+        "RequireFlags": [
+            "mainquest_hammerQuest_completed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_hectorFurnace_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_payingLandDebt",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_PayingLandDebt_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "mainquest_hectorFurnace_completed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_payingDebt_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_fixingFences",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FixingFences_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "AboutAuroraTownCutsceneCompleted"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_fixingFences_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_fixingLampposts",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FixingLampposts_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "mainquest_fixingFences_completed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_fixingLampposts_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_fixingTruck",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FixingTruck_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "mainquest_fixingLampposts_completed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_fixingTruck_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_fixingExhibitionRoom",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FixExhibitionRoom_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "mainquest_fixingTruck_completed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_fixExhibitionRoom_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_contributionQuest",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_ContributionQuest_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "mainquest_fixExhibitionRoom_completed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_contributionQuest_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_innRenovationQuest",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_InnRenovationQuest_Content",
+        "SendType": "OnNewDay",
+        "Unique": true,
+        "RequireFlags": [
+            "mainquest_contributionQuest_accepted"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_innRenovation_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_innRenovationCompleted",
+        "Sender": "Fah",
+        "ContentKey": "Lb_Mail_Fah_InnRenovationCompleted_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "InnFixed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_townReopenningCeremony",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_TownReopenningCeremony_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "ReopenningTownCeremony"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_brokenGenerator",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_BrokenGenerator_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "BrokenGeneratorMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_brokenGenerator_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_fixBrokenGenerator",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_FixBrokenGenerator_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "FixBrokenGeneratorMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_fixBrokenGenerator_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_upgrageHectorFurnace",
+        "Sender": "Hector",
+        "ContentKey": "Lb_Mail_Hector_UpgradeFurnace_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "UpgradeHectorFurnaceMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_upgradeHectorFurnace_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_upgradeChengStorage",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_UpgradeChengStorage_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "UpgradeChengStorageMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_upgradeChengStorage_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_signboardFixed",
+        "Sender": "Frank",
+        "ContentKey": "Lb_Mail_Frank_SignboardFixed_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "GroceryStoreSignboardFixed"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "unlock_seed_extractor"
+        ],
+        "Attachments": [
+            {
+                "ItemId": "SeedExtractor",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "MailId": "mail_charlesSprinkler",
+        "Sender": "Charles",
+        "ContentKey": "Lb_Mail_Charles_Sprinkler_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "CharlesSprinklerMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "unlock_sprinkler"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_renovateTheClinic",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_RenovateTheClinic_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "RenovateTheClinicMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "mainquest_renovateTheClinic_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_fixTheFermenterThankYou",
+        "Sender": "Veronica",
+        "ContentKey": "Lb_Mail_Veronica_FixTheFermenterThankYou_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "FixTheFermenterThankYouMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "Animal_HolsteincowUnlocked"
+        ],
+        "Attachments": [
+            {
+                "ItemId": "Cheese",
+                "Amount": 10
+            }
+        ]
+    },
+    {
+        "MailId": "mail_renovateTheBarThankYou",
+        "Sender": "Scott",
+        "ContentKey": "Lb_Mail_Scott_RenovateTheBarThankYou_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "RenovateTheBarThankYouMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "Attachments": [
+            {
+                "ItemId": "ArcadeMachine",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "MailId": "mail_medalOfHonor",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_MedalOfHonor_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "MedalOfHonorMail"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "MedalOfHonorCutscene"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_boatFixed",
+        "Sender": "Dylan",
+        "ContentKey": "Lb_Mail_Dylan_BoatFixed_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "OldBoatRepairCutscene"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_robertAndGabrielCutscene",
+        "Sender": "Robert",
+        "ContentKey": "Lb_Mail_Robert_GabrielCutscene_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "RobertAndGabrielCutscene",
+            "MedalOfHonorRecieved"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_charlesFinalMail",
+        "Sender": "Charles",
+        "ContentKey": "Lb_Mail_Charles_FinalMail_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "CharlesFinalMail"
+        ],
+        "RemoveType": "OnFlagAdded",
+        "OnRemoveFlags": [
+            "GuardianStoryCompleted"
+        ],
+        "OnReadFlags": [
+            "mainquest_finalMission_activated"
+        ],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_finalCeremony",
+        "Sender": "Robert",
+        "ContentKey": "Mail_Robert_AboutFinalCeremony_Content",
+        "SendType": "OnFlagAdded",
+        "Unique": true,
+        "RequireFlags": [
+            "GuardianStoryCompleted"
+        ],
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "Grocery_NewStock",
+        "Sender": "Frank",
+        "ContentKey": "Grocery_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "Blacksmith_NewStock",
+        "Sender": "Hector",
+        "ContentKey": "Blacksmith_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "Carpenter_NewStock",
+        "Sender": "Cheng",
+        "ContentKey": "Carpenter_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "Clinic_NewStock",
+        "Sender": "Nora",
+        "ContentKey": "Clinic_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "Orchard_NewStock",
+        "Sender": "Jack",
+        "ContentKey": "Orchard_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "FishShop_NewStock",
+        "Sender": "Taro",
+        "ContentKey": "FishShop_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "LivestockShop_NewStock",
+        "Sender": "Veronica",
+        "ContentKey": "LivestockShop_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "Bar_NewStock",
+        "Sender": "Scott",
+        "ContentKey": "Bar_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "Restaurant_NewStock",
+        "Sender": "Nam",
+        "ContentKey": "Restaurant_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "FestivalTokenShop_NewStock",
+        "Sender": "Robert",
+        "ContentKey": "FestivalTokenShop_NewStock_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_stella_heartEvent3",
+        "Sender": "Stella",
+        "ContentKey": "Mail_Stella_HeartEvent3_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "heartEventQuest_stellaGatheringForBeeHive_activated"
+        ],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_haruto_heartEvent5",
+        "Sender": "Haruto",
+        "ContentKey": "Mail_Haruto_HeartEvent5_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+            "HarutoHeartEvent5CutsceneActivated",
+            "HarutoBoatFinalVersion"
+        ],
+        "RequireFlags": [],
+        "Attachments": []
+    },
+    {
+        "MailId": "mail_scott_chickyFlapMastered",
+        "Sender": "Scott",
+        "ContentKey": "Mail_Scott_ChickyFlapMastered_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+
+        ],
+        "RequireFlags": ["ChickyFlapMastered"],
+        "Attachments": [
+            {
+                "ItemId": "ChickyFlapArcadeMachine",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "MailId": "mail_jason_electricGuitarGift",
+        "Sender": "Jason",
+        "ContentKey": "Mail_Jason_ElectricGuitarGift_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [
+
+        ],
+        "RequireFlags": ["NpcHeartEvent(Jason):3"],
+        "Attachments": [
+            {
+                "ItemId": "ElectricGuitar",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "MailId": "mail_dev_vietnamIndependenceDay",
+        "Sender": "Dev",
+        "ContentKey": "Mail_Dev_VietnamIndependenceDay_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": [
+            {
+                "ItemId": "Banner6",
+                "Amount": 2
+            }
+        ]
+    },
+    {
+        "MailId": "mail_supporterPack_dlc",
+        "Sender": "Dev",
+        "ContentKey": "Mail_SupporterPackDCL_Content",
+        "SendType": "Manual",
+        "RemoveType": "OnRead",
+        "OnReadFlags": [],
+        "RequireFlags": [],
+        "Attachments": [
+            {
+                "ItemId": "RingOfHope",
+                "Amount": 1
+            },
+            {
+                "ItemId": "SymbolOfHopePainting",
+                "Amount": 1
+            },
+            {
+                "ItemId": "LargeEnergyBooster",
+                "Amount": 5
+            }
+        ]
+    }
+]

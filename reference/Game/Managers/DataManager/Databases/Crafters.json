@@ -1,0 +1,79 @@
+[
+  {
+    "CrafterType": "handcraft",
+    "EnergyCostType": "stamina",
+    "Amount": 15,
+    "CharcoalSupport": false,
+    "CharcoalEnergySupplyAmount": 0
+  },
+  {
+    "CrafterType": "campfire",
+    "EnergyCostType": "none",
+    "Amount": 0,
+    "CharcoalSupport": false,
+    "CharcoalEnergySupplyAmount": 0
+  },
+  {
+    "CrafterType": "furnace",
+    "EnergyCostType": "none",
+    "Amount": 0,
+    "CharcoalSupport": false,
+    "CharcoalEnergySupplyAmount": 0
+  },
+  {
+    "CrafterType": "machinePartMaker",
+    "EnergyCostType": "energy",
+    "Amount": 5,
+    "CharcoalSupport": true,
+    "CharcoalEnergySupplyAmount": 10
+  },
+  {
+    "CrafterType": "fermenter",
+    "EnergyCostType": "energy",
+    "Amount": 5,
+    "CharcoalSupport": true,
+    "CharcoalEnergySupplyAmount": 10
+  },
+  {
+    "CrafterType": "windmill",
+    "EnergyCostType": "none",
+    "Amount": 0,
+    "CharcoalSupport": false,
+    "CharcoalEnergySupplyAmount": 0
+  },
+  {
+    "CrafterType": "loom",
+    "EnergyCostType": "energy",
+    "Amount": 5,
+    "CharcoalSupport": true,
+    "CharcoalEnergySupplyAmount": 10
+  },
+  {
+    "CrafterType": "seedExtractor",
+    "EnergyCostType": "energy",
+    "Amount": 5,
+    "CharcoalSupport": true,
+    "CharcoalEnergySupplyAmount": 10
+  },
+  {
+    "CrafterType": "recycleMachine",
+    "EnergyCostType": "energy",
+    "Amount": 2,
+    "CharcoalSupport": true,
+    "CharcoalEnergySupplyAmount": 10
+  },
+  {
+    "CrafterType": "kitchen",
+    "EnergyCostType": "energy",
+    "Amount": 5,
+    "CharcoalSupport": true,
+    "CharcoalEnergySupplyAmount": 10
+  },
+  {
+    "CrafterType": "forge",
+    "EnergyCostType": "energy",
+    "Amount": 10,
+    "CharcoalSupport": true,
+    "CharcoalEnergySupplyAmount": 10
+  }
+]

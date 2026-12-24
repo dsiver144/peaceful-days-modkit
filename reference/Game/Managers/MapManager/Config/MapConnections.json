@@ -1,0 +1,973 @@
+[
+    {
+        "sourceMapId": "player_farm",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 0,
+            "y": 18
+        },
+        "targetPosition": {
+            "x": 150,
+            "y": 60
+        },
+        "sourceDirection": "right",
+        "targetDirection": "left",
+        "targetTriggerDirection": "right",
+        "sourceTriggerDirection": "left",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "player_farm",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 0,
+            "y": 19
+        },
+        "targetPosition": {
+            "x": 150,
+            "y": 61
+        },
+        "sourceDirection": "right",
+        "targetDirection": "left",
+        "targetTriggerDirection": "right",
+        "sourceTriggerDirection": "left",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "player_farm",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 0,
+            "y": 20
+        },
+        "targetPosition": {
+            "x": 150,
+            "y": 62
+        },
+        "sourceDirection": "right",
+        "targetDirection": "left",
+        "targetTriggerDirection": "right",
+        "sourceTriggerDirection": "left",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "player_home",
+        "targetMapId": "player_farm",
+        "sourcePosition": {
+            "x": 15,
+            "y": 25
+        },
+        "targetPosition": {
+            "x": 6,
+            "y": 14
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerDirection": "down",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "player_home",
+        "targetMapId": "player_farm",
+        "sourcePosition": {
+            "x": 16,
+            "y": 25
+        },
+        "targetPosition": {
+            "x": 6,
+            "y": 14
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerDirection": "down",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": false,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "player_farm",
+        "targetMapId": "town_northeast",
+        "sourcePosition": {
+            "x": 26,
+            "y": 0
+        },
+        "targetPosition": {
+            "x": 26,
+            "y": 69
+        },
+        "sourceDirection": "down",
+        "targetDirection": "up",
+        "targetTriggerDirection": "down",
+        "sourceTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "player_farm",
+        "targetMapId": "town_northeast",
+        "sourcePosition": {
+            "x": 25,
+            "y": 0
+        },
+        "targetPosition": {
+            "x": 25,
+            "y": 69
+        },
+        "sourceDirection": "down",
+        "targetDirection": "up",
+        "targetTriggerDirection": "down",
+        "sourceTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "player_farm",
+        "targetMapId": "town_northeast",
+        "sourcePosition": {
+            "x": 27,
+            "y": 0
+        },
+        "targetPosition": {
+            "x": 27,
+            "y": 69
+        },
+        "sourceDirection": "down",
+        "targetDirection": "up",
+        "targetTriggerDirection": "down",
+        "sourceTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "town_northeast",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 0,
+            "y": 21
+        },
+        "targetPosition": {
+            "x": 150,
+            "y": 21
+        },
+        "sourceDirection": "right",
+        "targetDirection": "left",
+        "targetTriggerDirection": "right",
+        "sourceTriggerDirection": "left",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "town_northeast",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 0,
+            "y": 22
+        },
+        "targetPosition": {
+            "x": 150,
+            "y": 22
+        },
+        "sourceDirection": "right",
+        "targetDirection": "left",
+        "targetTriggerDirection": "right",
+        "sourceTriggerDirection": "left",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "goddess_summit",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 32,
+            "y": 42
+        },
+        "targetPosition": {
+            "x": 53,
+            "y": 0
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerDirection": "down",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "goddess_summit",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 31,
+            "y": 42
+        },
+        "targetPosition": {
+            "x": 52,
+            "y": 0
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerDirection": "down",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "goddess_summit",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 33,
+            "y": 42
+        },
+        "targetPosition": {
+            "x": 54,
+            "y": 0
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerDirection": "down",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "grocery_store",
+        "targetMapId": "town_center",
+        "targetPosition": {
+            "x": 98,
+            "y": 47
+        },
+        "sourcePosition": {
+            "x": 20,
+            "y": 27
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "town_hall",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 18,
+            "y": 30
+        },
+        "targetPosition": {
+            "x": 57,
+            "y": 41
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "town_hall",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 19,
+            "y": 30
+        },
+        "targetPosition": {
+            "x": 58,
+            "y": 41
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "exhibition_room",
+        "targetMapId": "town_hall",
+        "sourcePosition": {
+            "x": 23,
+            "y": 27
+        },
+        "targetPosition": {
+            "x": 18,
+            "y": 24
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "exhibition_room",
+        "targetMapId": "town_hall",
+        "sourcePosition": {
+            "x": 24,
+            "y": 27
+        },
+        "targetPosition": {
+            "x": 18,
+            "y": 24
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "restaurant",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 19,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 40,
+            "y": 42
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "restaurant",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 20,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 40,
+            "y": 42
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "restaurant_f2",
+        "targetMapId": "restaurant",
+        "sourcePosition": {
+            "x": 25,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 20,
+            "y": 15
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": true,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "restaurant_f2",
+        "targetMapId": "restaurant",
+        "sourcePosition": {
+            "x": 26,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 21,
+            "y": 15
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "bar",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 18,
+            "y": 32
+        },
+        "targetPosition": {
+            "x": 32,
+            "y": 63
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "bar",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 19,
+            "y": 32
+        },
+        "targetPosition": {
+            "x": 32,
+            "y": 63
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "clinic",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 22,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 72,
+            "y": 41
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "clinic",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 23,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 73,
+            "y": 41
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "carpenter_shop",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 20,
+            "y": 25
+        },
+        "targetPosition": {
+            "x": 59,
+            "y": 14
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "post_office",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 28,
+            "y": 20
+        },
+        "targetPosition": {
+            "x": 41,
+            "y": 18
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "post_office",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 29,
+            "y": 20
+        },
+        "targetPosition": {
+            "x": 41,
+            "y": 18
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "sapling_shop",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 33,
+            "y": 29
+        },
+        "targetPosition": {
+            "x": 15,
+            "y": 35
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "powerplant",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 20,
+            "y": 26
+        },
+        "targetPosition": {
+            "x": 112,
+            "y": 11
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "fishing_shop",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 23,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 41,
+            "y": 106
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "livestock_shop",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 26,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 19,
+            "y": 85
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "livestock_shop",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 27,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 19,
+            "y": 85
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door"
+    },
+    {
+        "sourceMapId": "charles_family_house",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 32,
+            "y": 23
+        },
+        "targetPosition": {
+            "x": 97,
+            "y": 23
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "dylan_ship",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 24,
+            "y": 22
+        },
+        "targetPosition": {
+            "x": 97,
+            "y": 102
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "nora_house",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 19,
+            "y": 23
+        },
+        "targetPosition": {
+            "x": 8,
+            "y": 60
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "blacksmith_shop",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 28,
+            "y": 28
+        },
+        "targetPosition": {
+            "x": 145,
+            "y": 18
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "lighthouse",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 23,
+            "y": 23
+        },
+        "targetPosition": {
+            "x": 66,
+            "y": 96
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": false,
+        "bidirectional": true,
+        "transferSfxType": "door",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "forest",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 30,
+            "y": 90
+        },
+        "targetPosition": {
+            "x": 71,
+            "y": 0
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": true,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "forest",
+        "targetMapId": "town_center",
+        "sourcePosition": {
+            "x": 31,
+            "y": 90
+        },
+        "targetPosition": {
+            "x": 72,
+            "y": 0
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    },
+    {
+        "sourceMapId": "forest_guardian_place",
+        "targetMapId": "forest",
+        "sourceFromX": 19,
+        "sourceEndX": 22,
+        "sourceFromY": 28,
+        "targetFromX": 142,
+        "targetEndX": 145,
+        "targetFromY": 0,
+        "targetEndY": 0,
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": true,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": true,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabledIndex": 1
+    },
+    {
+        "sourceMapId": "mine_top_floor",
+        "targetMapId": "town_northeast",
+        "sourcePosition": {
+            "x": 20,
+            "y": 23
+        },
+        "targetPosition": {
+            "x": 33,
+            "y": 5
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": true,
+        "bidirectional": true,
+        "transferSfxType": "warp",
+        "pathfindingEnabled": true
+    },
+    {
+        "sourceMapId": "mine_top_floor",
+        "targetMapId": "town_northeast",
+        "sourcePosition": {
+            "x": 21,
+            "y": 23
+        },
+        "targetPosition": {
+            "x": 33,
+            "y": 5
+        },
+        "sourceDirection": "up",
+        "targetDirection": "down",
+        "sourceTriggerDirection": "down",
+        "targetTriggerDirection": "up",
+        "sourceTriggerSpawn": true,
+        "targetTriggerSpawn": false,
+        "sourceSpawnOffset": true,
+        "targetSpawnOffset": true,
+        "bidirectional": true,
+        "transferSfxType": "warp"
+    }
+]

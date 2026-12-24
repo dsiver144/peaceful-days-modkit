@@ -1,0 +1,180 @@
+[
+  {
+    "FishId": "Sardine",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 3,
+    "ProductDays": 5,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "FishId": "Salmon",
+    "Type": "both",
+    "ProductId": "FishEgg",
+    "GrowthDays": 4,
+    "ProductDays": 5,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "FishId": "Catfish",
+    "Type": "freshwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 5,
+    "ProductDays": 5,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "FishId": "Carp",
+    "Type": "none",
+    "ProductId": "FishEgg",
+    "GrowthDays": 5,
+    "ProductDays": 5,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "FishId": "Tilapia",
+    "Type": "freshwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 5,
+    "ProductDays": 5,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "FishId": "Trout",
+    "Type": "freshwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 5,
+    "ProductDays": 5,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "FishId": "Tuna",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 4,
+    "ProductDays": 5,
+    "Min": 2,
+    "Max": 4
+  },
+  {
+    "FishId": "Clownfish",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 4,
+    "ProductDays": 5,
+    "Min": 2,
+    "Max": 4
+  },
+  {
+    "FishId": "Lobster",
+    "Type": "saltwater",
+    "GrowthDays": 5,
+    "ProductDays": 0,
+    "Min": 0,
+    "Max": 0
+  },
+  {
+    "FishId": "Mackerel",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 6,
+    "ProductDays": 5,
+    "Min": 3,
+    "Max": 5
+  },
+  {
+    "FishId": "Amberjack",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 6,
+    "ProductDays": 5,
+    "Min": 3,
+    "Max": 5
+  },
+  {
+    "FishId": "Cod",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 6,
+    "ProductDays": 7,
+    "Min": 4,
+    "Max": 6
+  },
+  {
+    "FishId": "SeaBream",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 5,
+    "ProductDays": 4,
+    "Min": 2,
+    "Max": 4
+  },
+  {
+    "FishId": "PearlMussel",
+    "Type": "saltwater",
+    "ProductId": "Pearl",
+    "GrowthDays": 5,
+    "ProductDays": 7,
+    "Min": 1,
+    "Max": 1
+  },
+  {
+    "FishId": "PinkSalmon",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 6,
+    "ProductDays": 8,
+    "Min": 4,
+    "Max": 6
+  },
+  {
+    "FishId": "Oarfish",
+    "Type": "saltwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 7,
+    "ProductDays": 8,
+    "Min": 5,
+    "Max": 10
+  },
+  {
+    "FishId": "Sturgeon",
+    "Type": "none",
+    "OverrideType": "freshwater",
+    "ProductId": "Caviar",
+    "GrowthDays": 14,
+    "ProductDays": 14,
+    "Min": 1,
+    "Max": 1
+  },
+  {
+    "FishId": "KingCrab",
+    "Type": "none",
+    "OverrideType": "saltwater",
+    "GrowthDays": 14
+  },
+  {
+    "FishId": "AlligatorGar",
+    "Type": "none",
+    "OverrideType": "freshwater",
+    "ProductId": "FishEgg",
+    "GrowthDays": 14,
+    "ProductDays": 2,
+    "Min": 5,
+    "Max": 10
+  },
+  {
+    "FishId": "Clam",
+    "Type": "saltwater",
+    "ProductId": "Pearl",
+    "GrowthDays": 3,
+    "ProductDays": 15,
+    "Min": 1,
+    "Max": 1
+  }
+]

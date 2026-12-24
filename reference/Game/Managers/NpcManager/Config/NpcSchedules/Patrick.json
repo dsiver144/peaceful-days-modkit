@@ -1,0 +1,343 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "livestock_shop",
+    "StartPosition": {
+        "X": 25,
+        "Y": 13
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "town_center",
+            "Comment": "Walk outside to look for his animal.",
+            "Position": {
+                "X": 11,
+                "Y": 82
+            },
+            "Direction": "left",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1",
+            "MapId": "town_center",
+            "Comment": "Change position on his ranch.",
+            "Position": {
+                "X": 7,
+                "Y": 74
+            },
+            "Direction": "down",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_NonTuesday",
+            "MapId": "restaurant",
+            "Comment": "Go to restaurant.",
+            "Position": {
+                "X": 19,
+                "Y": 24
+            },
+            "Direction": "left",
+            "Time": "11:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3_NonTuesday",
+            "MapId": "livestock_shop",
+            "Comment": "Bring food back to his wife.",
+            "Position": {
+                "X": 23,
+                "Y": 22
+            },
+            "Direction": "up",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_Tuesday",
+            "MapId": "livestock_shop",
+            "Comment": "Go back to the livestock shop.",
+            "Position": {
+                "X": 29,
+                "Y": 20
+            },
+            "Direction": "right",
+            "Time": "11:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3_Tuesday",
+            "MapId": "livestock_shop",
+            "Comment": "Go back to counter.",
+            "Position": {
+                "X": 21,
+                "Y": 20
+            },
+            "Direction": "down",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4",
+            "MapId": "town_center",
+            "Comment": "Go back to the ranch.",
+            "Position": {
+                "X": 1,
+                "Y": 93
+            },
+            "Direction": "up",
+            "Time": "15:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_5_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Go to rest at the bench near his home with his wife",
+            "Position": {
+                "X": 37,
+                "Y": 83
+            },
+            "Direction": "down",
+            "Time": "17:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_5_BadWeather",
+            "MapId": "livestock_shop",
+            "Comment": "Go back to the shop.",
+            "Position": {
+                "X": 17,
+                "Y": 24
+            },
+            "Direction": "up",
+            "Time": "17:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_6",
+            "MapId": "livestock_shop",
+            "Comment": "Go to his room.",
+            "Position": {
+                "X": 28,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "20:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "town_center",
+            "Comment": "Walk outside to check his ranch.",
+            "Position": {
+                "X": 11,
+                "Y": 82
+            },
+            "Direction": "left",
+            "Time": "6:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "town_hall",
+            "Comment": "Walk to town hall with his wife.",
+            "Position": {
+                "X": 25,
+                "Y": 28
+            },
+            "Direction": "up",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "Walk to the restaurant.",
+            "Position": {
+                "X": 19,
+                "Y": 24
+            },
+            "Direction": "left",
+            "Time": "11:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "grocery_store",
+            "Comment": "Walk to grocery store.",
+            "Position": {
+                "X": 23,
+                "Y": 18
+            },
+            "Direction": "right",
+            "Time": "14:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4_GoodWeather",
+            "MapId": "goddess_summit",
+            "Comment": "Walk to goddess_summit.",
+            "Position": {
+                "X": 5,
+                "Y": 29
+            },
+            "Direction": "right",
+            "Time": "16:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Saturday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4_BadWeather",
+            "MapId": "livestock_shop",
+            "Comment": "Go back to their house.",
+            "Position": {
+                "X": 18,
+                "Y": 20
+            },
+            "Direction": "up",
+            "Time": "16:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Saturday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "bar",
+            "Comment": "Go to the bar with his wife.",
+            "Position": {
+                "X": 20,
+                "Y": 27
+            },
+            "Direction": "down",
+            "Time": "19:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "livestock_shop",
+            "Comment": "Go back to their room.",
+            "Position": {
+                "X": 25,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "22:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday"
+            ],
+            "Partners": [
+                "Veronica"
+            ]
+        }
+    ]
+}

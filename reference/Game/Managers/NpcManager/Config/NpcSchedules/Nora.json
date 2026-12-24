@@ -1,0 +1,129 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "nora_house",
+    "StartPosition": {
+        "X": 25,
+        "Y": 20
+    },
+    "StartDirection": "down",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "clinic",
+            "Comment": "Go to the clinic to work.",
+            "Position": {
+                "X": 23,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "6:20",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Go outside to take a break.",
+            "Position": {
+                "X": 82,
+                "Y": 43
+            },
+            "Direction": "down",
+            "Time": "18:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather_NonMonday",
+            "MapId": "bar",
+            "Comment": "Go to the bar.",
+            "Position": {
+                "X": 29,
+                "Y": 30
+            },
+            "Direction": "up",
+            "Time": "18:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather_Monday",
+            "MapId": "nora_house",
+            "Comment": "Go back home to Watch TV.",
+            "Position": {
+                "X": 19,
+                "Y": 19
+            },
+            "Direction": "up",
+            "Time": "18:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_GoodWeather_NonMonday",
+            "MapId": "bar",
+            "Comment": "Go to bar.",
+            "Position": {
+                "X": 29,
+                "Y": 30
+            },
+            "Direction": "up",
+            "Time": "19:15",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "nora_house",
+            "Comment": "Go back to her room.",
+            "Position": {
+                "X": 25,
+                "Y": 20
+            },
+            "Direction": "down",
+            "Time": "21:10",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        }
+    ]
+}

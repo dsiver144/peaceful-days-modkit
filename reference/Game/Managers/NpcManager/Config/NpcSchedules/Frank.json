@@ -1,0 +1,196 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "grocery_store",
+    "StartPosition": {
+        "X": 25,
+        "Y": 18
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "grocery_store",
+            "Comment": "He will walk to the counter to work.",
+            "Position": {
+                "X": 18,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "7:20",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Frank go outsite to take a break.",
+            "Position": {
+                "X": 96,
+                "Y": 65
+            },
+            "Direction": "down",
+            "Time": "17:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather",
+            "MapId": "grocery_store",
+            "Comment": "Frank will stay inside the store.",
+            "Position": {
+                "X": 30,
+                "Y": 18
+            },
+            "Direction": "up",
+            "Time": "17:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2",
+            "MapId": "grocery_store",
+            "Comment": "Frank will go back to his room.",
+            "Position": {
+                "X": 21,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "20:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Frank will go to stand on the bridge near player farm.",
+            "Position": {
+                "X": 116,
+                "Y": 64
+            },  
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Wednesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_BadWeather",
+            "MapId": "sapling_shop",
+            "Comment": "Frank will go to sapling shop.",
+            "Position": {
+                "X": 25,
+                "Y": 27
+            },
+            "Direction": "up",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Wednesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "town_hall",
+            "Comment": "Frank will go to the town hall.",
+            "Position": {
+                "X": 15,
+                "Y": 27
+            },
+            "Direction": "up",
+            "Time": "9:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Wednesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "Frank will go to the restaurant.",
+            "Position": {
+                "X": 23,
+                "Y": 18
+            },
+            "Direction": "down",
+            "Time": "12:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Wednesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "town_center",
+            "Comment": "Frank will go to the his wife tombstone.",
+            "Position": {
+                "X": 70,
+                "Y": 80
+            },
+            "Direction": "up",
+            "Time": "15:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Wednesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "bar",
+            "Comment": "Frank will go to the bar.",
+            "Position": {
+                "X": 21,
+                "Y": 22
+            },
+            "Direction": "down",
+            "Time": "17:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Wednesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "grocery_store",
+            "Comment": "Frank will go back to home.",
+            "Position": {
+                "X": 18,
+                "Y": 22
+            },
+            "Direction": "up",
+            "Time": "20:55",
+            "Weather": "any",
+            "Weekdays": [
+                "Wednesday"
+            ]
+        }
+    ]
+}

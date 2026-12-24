@@ -1,0 +1,1652 @@
+[
+    {
+        "QuestId": "mainquest_tutorial",
+        "NameKey": "Lb_MainQuest_Tutorial_Name",
+        "DescriptionKey": "Lb_MainQuest_Tutorial_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": false,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "MainQuestStarted"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_tutorial_0",
+                "ContentKey": "Lb_MainQuest_Tutorial_Obj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_tutorial_1",
+                "ContentKey": "Lb_MainQuest_Tutorial_Obj1",
+                "Type": "Flag",
+                "RequiredFlag": "tutorial_finished",
+                "Hidden": true
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_signingContract",
+        "NameKey": "Lb_MainQuest_SigningContract_Name",
+        "DescriptionKey": "Lb_MainQuest_SigningContract_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": false,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_tutorial_completed"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_signingContract_0",
+                "ContentKey": "Lb_MainQuest_SigningContract_Obj0",
+                "Type": "Flag",
+                "RequiredFlag": "obj_mainquest_signingContract_0_done",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": []
+    },
+    {
+        "QuestId": "mainquest_meetingFolks",
+        "NameKey": "Lb_MainQuest_MeetingFolks_Name",
+        "DescriptionKey": "Lb_MainQuest_MeetingFolks_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_signingContract_completed"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_meetingFolks_0",
+                "ContentKey": "Lb_MainQuest_MeetingFolks_Obj0",
+                "Type": "Counter",
+                "OnCompleteNotification": "Lb_MainQuest_Notif_MeetingFolks_Obj0_Completed",
+                "RequiredAmount": 26,
+                "DefaultAmount": 2,
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_meetingFolks_1",
+                "ContentKey": "Lb_MainQuest_MeetingFolks_Obj1",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_MeetingFolks_Obj1",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "FriendshipCandy",
+                "Amount": 5,
+                "Quality": 0
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_fixingWorkbench",
+        "NameKey": "Lb_MainQuest_FixingWorkbench_Name",
+        "DescriptionKey": "Lb_MainQuest_FixingWorkbench_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_signingContract_completed"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_fixingWorkbench_0",
+                "ContentKey": "Lb_MainQuest_FixingWorkbench_Obj0",
+                "OnCompleteFlag": "obj_mainquest_fixingWorkbench_0_done",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingWorkbench_1",
+                "ContentKey": "Lb_MainQuest_FixingWorkbench_Obj1",
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingWorkbench_2",
+                "ContentKey": "Lb_MainQuest_FixingWorkbench_Obj2",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Lumber",
+                        "Amount": 20
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_hammerQuest",
+        "NameKey": "Lb_MainQuest_HammerQuest_Name",
+        "DescriptionKey": "Lb_MainQuest_HammerQuest_Description",
+        "Requester": "Hector",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_hammerQuest_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_hammerQuest_0",
+                "ContentKey": "Lb_MainQuest_HammerQuest_Obj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_hammerQuest_1",
+                "ContentKey": "Lb_MainQuest_HammerQuest_Obj1",
+                "OnCompleteNotification": "Lb_MainQuest_Notif_HammerQuest_Obj1_Completed",
+                "Type": "Counter",
+                "RequiredAmount": 8,
+                "DefaultAmount": 0,
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_hammerQuest_2",
+                "ContentKey": "Lb_MainQuest_HammerQuest_Obj2",
+                "Type": "Talk",
+                "TargetNpcId": "Hector",
+                "TalkDialogueKey": "MainQuest_HammerQuest_Obj2",
+                "Hidden": true
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_hectorFurnace",
+        "NameKey": "Lb_MainQuest_HectorFurnace_Name",
+        "DescriptionKey": "Lb_MainQuest_HectorFurnace_Description",
+        "Requester": "Hector",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_hectorFurnace_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_hectorFurnace_0",
+                "ContentKey": "Lb_MainQuest_HectorFurnace_Obj0",
+                "Type": "Manual",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Charcoal",
+                        "Amount": 10
+                    },
+                    {
+                        "ItemId": "Stone",
+                        "Amount": 30
+                    },
+                    {
+                        "ItemId": "SoftSoil",
+                        "Amount": 20
+                    }
+                ],
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_hectorFurnace_1",
+                "ContentKey": "Lb_MainQuest_HectorFurnace_Obj1",
+                "Type": "Manual",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "Gold",
+                "Amount": 500
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_payingDebt",
+        "NameKey": "Lb_MainQuest_PayingDebt_Name",
+        "DescriptionKey": "Lb_MainQuest_PayingDebt_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_payingDebt_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_payingDebt_0",
+                "ContentKey": "Lb_MainQuest_PayingDebt_Obj0",
+                "OnCompleteFlag": "obj_mainquest_payingDebt_0_done",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_payingDebt_1",
+                "ContentKey": "Lb_MainQuest_PayingDebt_Obj1",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_fixingFences",
+        "NameKey": "Lb_MainQuest_FixingFences_Name",
+        "DescriptionKey": "Lb_MainQuest_FixingFences_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_fixingFences_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_fixingFences_0",
+                "ContentKey": "Lb_MainQuest_FixingFences_Obj0",
+                "OnCompleteFlag": "obj_mainquest_fixingFences_0_done",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingFences_1",
+                "ContentKey": "Lb_MainQuest_FixingFences_Obj1",
+                "OnCompleteFlag": "obj_mainquest_fixingFences_1_done",
+                "OnCompleteNotification": "Lb_MainQuest_Notif_FixingFences_Obj1_Completed",
+                "Type": "Counter",
+                "RequiredAmount": 15,
+                "DefaultAmount": 0,
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "Lb_MainQuest_FixingFences_Obj2",
+                "ContentKey": "Lb_MainQuest_FixingFences_Obj2",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_FixingFences_Obj2",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "Gold",
+                "Amount": 800
+            },
+            {
+                "Type": "Item",
+                "ItemId": "SmallEnergyBooster",
+                "Amount": 5,
+                "Quality": 0
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_fixingLampposts",
+        "NameKey": "Lb_MainQuest_FixingLampposts_Name",
+        "DescriptionKey": "Lb_MainQuest_FixingLampposts_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_fixingLampposts_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_fixingLampposts_0",
+                "ContentKey": "Lb_MainQuest_FixingLampposts_Obj0",
+                "OnCompleteFlag": "obj_mainquest_fixingLampposts_0_done",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingLampposts_0.5",
+                "ContentKey": "Lb_MainQuest_FixingLampposts_Obj0.5",
+                "OnCompleteFlag": "obj_mainquest_fixingLampposts_0.5_done",
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingLampposts_1",
+                "ContentKey": "Lb_MainQuest_FixingLampposts_Obj1",
+                "OnCompleteFlag": "obj_mainquest_fixingLampposts_1_done",
+                "OnCompleteNotification": "Lb_MainQuest_Notif_FixingLampposts_Obj1_Completed",
+                "Type": "Counter",
+                "RequiredAmount": 24,
+                "DefaultAmount": 0,
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingLampposts_2",
+                "ContentKey": "Lb_MainQuest_FixingLampposts_Obj2",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_FixingLampposts_Obj2",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "Gold",
+                "Amount": 1000
+            },
+            {
+                "Type": "Item",
+                "ItemId": "SmallEnergyBooster",
+                "Amount": 5,
+                "Quality": 0
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_fixingTruck",
+        "NameKey": "Lb_MainQuest_FixingTruck_Name",
+        "DescriptionKey": "Lb_MainQuest_FixingTruck_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_fixingTruck_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_fixingTruck_0",
+                "ContentKey": "Lb_MainQuest_FixingTruck_Obj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingTruck_1",
+                "ContentKey": "Lb_MainQuest_FixingTruck_Obj1",
+                "PostCompleteFlag": "obj_mainquest_fixingTruck_1_done",
+                "Type": "Talk",
+                "TargetNpcId": "Jack",
+                "TalkDialogueKey": "MainQuest_FixingTruck_Obj1",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingTruck_2",
+                "ContentKey": "Lb_MainQuest_FixingTruck_Obj2",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Rubber",
+                        "Amount": 20
+                    },
+                    {
+                        "ItemId": "BigMotor",
+                        "Amount": 1
+                    },
+                    {
+                        "ItemId": "Gear",
+                        "Amount": 5
+                    },
+                    {
+                        "ItemId": "Screw",
+                        "Amount": 10
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingTruck_3",
+                "ContentKey": "Lb_MainQuest_FixingTruck_Obj3",
+                "OnCompleteFlag": "obj_mainquest_fixingTruck_3_done",
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixingTruck_4",
+                "ContentKey": "Lb_MainQuest_FixingTruck_Obj4",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_FixingTruck_Obj4",
+                "Hidden": true
+            }
+        ],
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "SmallEnergyBooster",
+                "Amount": 5,
+                "Quality": 0
+            },
+            {
+                "Type": "Item",
+                "ItemId": "Gold",
+                "Amount": 2500
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_fixExhibitionRoom",
+        "NameKey": "Lb_MainQuest_FixingExhibitionRoom_Name",
+        "DescriptionKey": "Lb_MainQuest_FixingExhibitionRoom_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_fixExhibitionRoom_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_fixExhibitionRoom_0",
+                "ContentKey": "Lb_MainQuest_FixExhibitionRoom_Obj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixExhibitionRoom_1",
+                "ContentKey": "Lb_MainQuest_FixExhibitionRoom_Obj1",
+                "OnCompleteNotification": "Lb_MainQuest_Notif_FixExhibitionRoom_Obj1_Completed",
+                "Type": "Counter",
+                "RequiredAmount": 20,
+                "DefaultAmount": 0,
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixExhibitionRoom_2",
+                "ContentKey": "Lb_MainQuest_FixExhibitionRoom_Obj2",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_FixExhibitionRoom_Obj2",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 3000
+            },
+            {
+                "ItemId": "SpecialVoucher",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_contributionQuest",
+        "NameKey": "Lb_MainQuest_ContributionQuest_Name",
+        "DescriptionKey": "Lb_MainQuest_ContributionQuest_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_contributionQuest_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_contributionQuest_0",
+                "ContentKey": "Lb_MainQuest_ContributionQuestObj0",
+                "OnCompleteFlag": "obj_mainquest_contributionQuest_0_done",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_contributionQuest_1",
+                "ContentKey": "Lb_MainQuest_ContributionQuestObj1",
+                "Type": "Manual",
+                "Hidden": false
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_innRenovation",
+        "NameKey": "Lb_MainQuest_InnRenovation_Name",
+        "DescriptionKey": "Lb_MainQuest_InnRenovation_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_innRenovation_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_innRenovation_0",
+                "ContentKey": "Lb_MainQuest_InnRenovationObj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_innRenovation_1",
+                "ContentKey": "Lb_MainQuest_InnRenovationObj1",
+                "Type": "Talk",
+                "TargetNpcId": "Veronica",
+                "TalkDialogueKey": "MainQuest_InnRenovation_Obj1",
+                "PostCompleteFlag": "obj_mainquest_innRenovation_1_done",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_innRenovation_2",
+                "ContentKey": "Lb_MainQuest_InnRenovationObj2",
+                "DisplayItems": [
+                    {
+                        "ItemId": "SheepYarnBall",
+                        "Amount": 10
+                    },
+                    {
+                        "ItemId": "Latex",
+                        "Amount": 10
+                    },
+                    {
+                        "ItemId": "Lumber",
+                        "Amount": 50
+                    },
+                    {
+                        "ItemId": "Stone",
+                        "Amount": 50
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_innRenovation_3",
+                "ContentKey": "Lb_MainQuest_InnRenovationObj3",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "AgilityBoots",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_brokenGenerator",
+        "NameKey": "Lb_MainQuest_BrokenGenerator_Name",
+        "DescriptionKey": "Lb_MainQuest_BrokenGenerator_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_brokenGenerator_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_brokenGenerator_0",
+                "OnCompleteFlag": "obj_mainquest_brokenGenerator_0_done",
+                "ContentKey": "Lb_MainQuest_BrokenGeneratorObj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_brokenGenerator_1",
+                "ContentKey": "Lb_MainQuest_BrokenGeneratorObj1",
+                "OnCompleteFlag": "obj_mainquest_brokenGenerator_1_done",
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_brokenGenerator_2",
+                "ContentKey": "Lb_MainQuest_BrokenGeneratorObj2",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_BrokenGenerator_Obj2",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_brokenGenerator_3",
+                "ContentKey": "Lb_MainQuest_BrokenGeneratorObj3",
+                "Type": "Talk",
+                "TargetNpcId": "Darius",
+                "TalkDialogueKey": "MainQuest_BrokenGenerator_Obj3",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_brokenGenerator_4",
+                "ContentKey": "Lb_MainQuest_BrokenGeneratorObj4",
+                "Type": "GiveItem",
+                "ItemTags": [
+                    "coffee",
+                    "tea"
+                ],
+                "TargetNpcId": "Darius",
+                "CompleteDialogueKey": "MainQuest_BrokenGenerator_Obj4",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_brokenGenerator_5",
+                "ContentKey": "Lb_MainQuest_BrokenGeneratorObj5",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_BrokenGenerator_Obj5",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "Gold",
+                "Amount": 3000
+            },
+            {
+                "Type": "Item",
+                "ItemId": "MediumEnergyBooster",
+                "Amount": 5
+            }
+        ]
+    },
+    {
+        "QuestId": "mainquest_fixBrokenGenerator",
+        "NameKey": "Lb_MainQuest_FixBrokenGenerator_Name",
+        "DescriptionKey": "Lb_MainQuest_FixBrokenGenerator_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_fixBrokenGenerator_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_fixBrokenGenerator_0",
+                "OnCompleteFlag": "obj_mainquest_fixBrokenGenerator_0_done",
+                "ContentKey": "Lb_MainQuest_FixBrokenGeneratorObj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixBrokenGenerator_1",
+                "ContentKey": "Lb_GenericGatherMaterialsObjective",
+                "LinkedObjectiveId": "obj_mainquest_fixBrokenGenerator_2",
+                "DisplayItems": [
+                    {
+                        "ItemId": "BigMotor",
+                        "Amount": 2
+                    },
+                    {
+                        "ItemId": "SmallMotor",
+                        "Amount": 1
+                    },
+                    {
+                        "ItemId": "Wire",
+                        "Amount": 30
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixBrokenGenerator_2",
+                "ContentKey": "Lb_GenericGatherMaterialsObjective",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Gear",
+                        "Amount": 5
+                    },
+                    {
+                        "ItemId": "Belt",
+                        "Amount": 10
+                    },
+                    {
+                        "ItemId": "AuroraCrystal",
+                        "Amount": 10
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixBrokenGenerator_3",
+                "ContentKey": "Lb_MainQuest_FixBrokenGeneratorObj3",
+                "OnCompleteFlag": "obj_mainquest_fixBrokenGenerator_3_done",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "Gold",
+                "Amount": 5000
+            },
+            {
+                "Type": "Item",
+                "ItemId": "SpecialVoucher",
+                "Amount": 1
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_upgradeHectorFurnace",
+        "NameKey": "Lb_MainQuest_UpgradeHectorFurnace_Name",
+        "DescriptionKey": "Lb_MainQuest_UpgradeHectorFurnace_Description",
+        "Requester": "Hector",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_upgradeHectorFurnace_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_upgradeHectorFurnace_Init",
+                "ContentKey": "Lb_MainQuest_UpgradeHectorFurnaceObjInit",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_upgradeHectorFurnace_0",
+                "ContentKey": "Lb_GenericGatherMaterialsObjective",
+                "LinkedObjectiveId": "obj_mainquest_upgradeHectorFurnace_1",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Clay",
+                        "Amount": 25
+                    },
+                    {
+                        "ItemId": "Stone",
+                        "Amount": 50
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_upgradeHectorFurnace_1",
+                "ContentKey": "Lb_GenericGatherMaterialsObjective",
+                "DisplayItems": [
+                    {
+                        "ItemId": "SoftSoil",
+                        "Amount": 25
+                    },
+                    {
+                        "ItemId": "Limestone",
+                        "Amount": 25
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_upgradeHectorFurnace_2",
+                "ContentKey": "Lb_MainQuest_UpgradeHectorFurnaceObj2",
+                "Type": "Manual",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "Type": "Item",
+                "ItemId": "GoldBar",
+                "Amount": 2
+            },
+            {
+                "Type": "Item",
+                "ItemId": "PlatinumBar",
+                "Amount": 2
+            },
+            {
+                "Type": "Item",
+                "ItemId": "SilverBar",
+                "Amount": 2
+            },
+            {
+                "Type": "Item",
+                "ItemId": "CopperBar",
+                "Amount": 2
+            },
+            {
+                "Type": "Item",
+                "ItemId": "Amethyst",
+                "Amount": 8
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_upgradeChengStorage",
+        "NameKey": "Lb_MainQuest_UpgradeChengStorage_Name",
+        "DescriptionKey": "Lb_MainQuest_UpgradeChengStorage_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_upgradeChengStorage_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_upgradeChengStorage_0",
+                "ContentKey": "Lb_GenericGatherMaterialsObjective",
+                "LinkedObjectiveId": "obj_mainquest_upgradeChengStorage_1",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Lumber",
+                        "Amount": 50
+                    },
+                    {
+                        "ItemId": "HardwoodLumber",
+                        "Amount": 25
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_upgradeChengStorage_1",
+                "ContentKey": "Lb_GenericGatherMaterialsObjective",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Stone",
+                        "Amount": 50
+                    },
+                    {
+                        "ItemId": "Cobblestone",
+                        "Amount": 25
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_upgradeChengStorage_2",
+                "ContentKey": "Lb_MainQuest_UpgradeChengStorageObj2",
+                "Type": "Manual",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 3500
+            },
+            {
+                "Type": "Item",
+                "ItemId": "SpecialVoucher",
+                "Amount": 1
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_rebuildTheOnsen",
+        "NameKey": "Lb_MainQuest_RebuildTheOnsen_Name",
+        "DescriptionKey": "Lb_MainQuest_RebuildTheOnsen_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_rebuildTheOnsen_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_rebuildTheOnsen_0",
+                "ContentKey": "Lb_MainQuest_RebuildTheOnsenObj0",
+                "OnCompleteNotification": "Lb_MainQuest_Notif_RebuildTheOnsen_Obj0_Completed",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Lumber",
+                        "Amount": 60
+                    },
+                    {
+                        "ItemId": "HardwoodLumber",
+                        "Amount": 30
+                    },
+                    {
+                        "ItemId": "Stone",
+                        "Amount": 60
+                    },
+                    {
+                        "ItemId": "Clay",
+                        "Amount": 30
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_rebuildTheOnsen_1",
+                "ContentKey": "Lb_MainQuest_RebuildTheOnsenObj1",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_RebuildTheOnsen_Obj1",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 3500
+            },
+            {
+                "ItemId": "MediumEnergyBooster",
+                "Amount": 5
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_buildTheFountain",
+        "NameKey": "Lb_MainQuest_BuildTheFountain_Name",
+        "DescriptionKey": "Lb_MainQuest_BuildTheFountain_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_buildTheFountain_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_buildTheFountain_0",
+                "ContentKey": "Lb_MainQuest_BuildTheFountainObj0",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Stone",
+                        "Amount": 100
+                    },
+                    {
+                        "ItemId": "Cobblestone",
+                        "Amount": 50
+                    },
+                    {
+                        "ItemId": "Clay",
+                        "Amount": 50
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_buildTheFountain_1",
+                "ContentKey": "Lb_MainQuest_BuildTheFountainObj1",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_buildTheFountain_2",
+                "ContentKey": "Lb_MainQuest_BuildTheFountainObj2",
+                "Type": "Talk",
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_BuildTheFountain_Obj2",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 4000
+            },
+            {
+                "ItemId": "MediumEnergyBooster",
+                "Amount": 5
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_newSignboardForGeneralStore",
+        "NameKey": "Lb_MainQuest_NewSignboardForGeneralStore_Name",
+        "DescriptionKey": "Lb_MainQuest_NewSignboardForGeneralStore_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_newSignboardForGeneralStore_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_newSignboardForGeneralStore_0",
+                "ContentKey": "Lb_MainQuest_NewSignboardForGeneralStoreObj0",
+                "Type": "Talk",
+                "TalkRequiredItems": [
+                    "HardwoodLumber:60",
+                    "Sapphire:5",
+                    "Topaz:5"
+                ],
+                "TargetNpcId": "Robert",
+                "TalkDialogueKey": "MainQuest_NewSignboardForGeneralStore_Obj0",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 5000
+            },
+            {
+                "ItemId": "MediumEnergyBooster",
+                "Amount": 5
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_helpJackOrchard",
+        "NameKey": "Lb_MainQuest_HelpJackOrchard_Name",
+        "DescriptionKey": "Lb_MainQuest_HelpJackOrchard_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_helpJackOrchard_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_helpJackOrchard_0",
+                "ContentKey": "Lb_MainQuest_HelpJackOrchardObj0",
+                "Type": "Talk",
+                "TargetNpcId": "Darius",
+                "TalkDialogueKey": "MainQuest_HelpJackOrchard_Obj0",
+                "OnCompleteFlag": "obj_mainquest_helpJackOrchard_0_done",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_helpJackOrchard_1",
+                "ContentKey": "Lb_MainQuest_HelpJackOrchardObj1",
+                "Type": "Talk",
+                "TalkRequiredItems": [
+                    "Sprinkler:4",
+                    "WaterContainer:1"
+                ],
+                "TargetNpcId": "Jack",
+                "TalkDialogueKey": "MainQuest_HelpJackOrchard_Obj1",
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 4500
+            },
+            {
+                "ItemId": "MiracleSapling",
+                "Amount": 5
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_renovateTheClinic",
+        "NameKey": "Lb_MainQuest_RenovateTheClinic_Name",
+        "DescriptionKey": "Lb_MainQuest_RenovateTheClinic_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_renovateTheClinic_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_renovateTheClinic_0",
+                "ContentKey": "Lb_MainQuest_RenovateTheClinicObj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_renovateTheClinic_1",
+                "ContentKey": "Lb_MainQuest_RenovateTheClinicObj1",
+                "Type": "Talk",
+                "TargetNpcId": "Nora",
+                "TalkDialogueKey": "MainQuest_RenovateTheClinic_Obj1",
+                "TalkRequiredItems": [
+                    "HardwoodLumber:40",
+                    "SheepYarnBall:10",
+                    "SilverBar:8",
+                    "Screw:20"
+                ],
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 4500
+            },
+            {
+                "ItemId": "MedicatedOil",
+                "Amount": 1
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_fixTheFermenter",
+        "NameKey": "Lb_MainQuest_FixTheFermenter_Name",
+        "DescriptionKey": "Lb_MainQuest_FixTheFermenter_Description",
+        "Requester": "Robert",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_fixTheFermenter_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_fixTheFermenter_0",
+                "ContentKey": "Lb_MainQuest_FixTheFermenterObj0",
+                "OnCompleteFlag": "obj_mainquest_fixTheFermenter_0_done",
+                "OnCompleteNotification": "Lb_MainQuest_Notif_FixTheFermenter_Obj0_Completed",
+                "DisplayItems": [
+                    {
+                        "ItemId": "BigMotor",
+                        "Amount": 2
+                    },
+                    {
+                        "ItemId": "Gear",
+                        "Amount": 2
+                    },
+                    {
+                        "ItemId": "Tube",
+                        "Amount": 1
+                    },
+                    {
+                        "ItemId": "Belt",
+                        "Amount": 1
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_fixTheFermenter_1",
+                "ContentKey": "Lb_MainQuest_FixTheFermenterObj1",
+                "Type": "Talk",
+                "TargetNpcId": "Veronica",
+                "TalkDialogueKey": "MainQuest_FixTheFermenter_Obj1",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 10000
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_renovateTheBar",
+        "NameKey": "Lb_MainQuest_RenovateTheBar_Name",
+        "DescriptionKey": "Lb_MainQuest_RenovateTheBar_Description",
+        "Requester": "Scott",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_renovateTheBar_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_renovateTheBar_0",
+                "ContentKey": "Lb_MainQuest_RenovateTheBarObj0",
+                "Type": "Talk",
+                "TargetNpcId": "Scott",
+                "TalkDialogueKey": "MainQuest_RenovateTheBar_Obj0",
+                "TalkRequiredItems": [
+                    "HardwoodLumber:60",
+                    "Lumber:120",
+                    "Stone:120",
+                    "GoldBar:10"
+                ],
+                "Hidden": false
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "Gold",
+                "Amount": 10000
+            },
+            {
+                "ItemId": "BlackCoffee",
+                "Amount": 10
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "mainquest_aquariumForTaro",
+        "NameKey": "Lb_MainQuest_AquariumForTaro_Name",
+        "DescriptionKey": "Lb_MainQuest_AquariumForTaro_Description",
+        "Requester": "Taro",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_aquariumForTaro_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_aquariumForTaro_0",
+                "ContentKey": "Lb_MainQuest_AquariumForTaroObj0",
+                "Type": "Talk",
+                "TargetNpcId": "Cheng",
+                "TalkDialogueKey": "MainQuest_AquariumForTaro_Obj0",
+                "PostCompleteFlag": "unlock_aquarium",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_aquariumForTaro_1",
+                "ContentKey": "Lb_MainQuest_AquariumForTaroObj1",
+                "Type": "Talk",
+                "TargetNpcId": "Taro",
+                "TalkRequiredItems": [
+                    "Aquarium:1"
+                ],
+                "TalkDialogueKey": "MainQuest_AquariumForTaro_Obj1",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "GoldenHookRecipe",
+                "Amount": 1
+            }
+        ],
+        "CompleteReputationPoints": 50
+    },
+    {
+        "QuestId": "guardianQuest_earthGuardianQuest",
+        "NameKey": "Lb_GuardianQuest_EarthGuardianQuest_Name",
+        "DescriptionKey": "Lb_GuardianQuest_EarthGuardianQuest_Description",
+        "Requester": "EarthGuardian",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_earthGuardianQuest_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_earthGuardianQuest_0",
+                "ContentKey": "Lb_GuardianQuest_EarthGuardianQuestObj0",
+                "Type": "Manual",
+                "Hidden": false
+            }
+        ]
+    },
+    {
+        "QuestId": "guardianQuest_beaverHouseQuest",
+        "NameKey": "Lb_GuardianQuest_BeaverHouseQuest_Name",
+        "DescriptionKey": "Lb_GuardianQuest_BeaverHouseQuest_Description",
+        "Requester": "Beaver",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_beaverHouseQuest_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_beaverHouseQuest_0",
+                "ContentKey": "Lb_GuardianQuest_BeaverHouseQuestObj0",
+                "DisplayItems": [
+                    {
+                        "ItemId": "HardwoodLumber",
+                        "Amount": 30
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_beaverHouseQuest_1",
+                "ContentKey": "Lb_GuardianQuest_BeaverHouseQuestObj1",
+                "Type": "Manual",
+                "Hidden": false
+            }
+        ]
+    },
+    {
+        "QuestId": "guardianQuest_rabbitCarrot",
+        "NameKey": "Lb_GuardianQuest_RabbitCarrot_Name",
+        "DescriptionKey": "Lb_GuardianQuest_RabbitCarrot_Description",
+        "Requester": "Rabbit",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_rabbitCarrot_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_rabbitCarrot_0",
+                "ContentKey": "Lb_GuardianQuest_RabbitCarrotObj0",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Carrot",
+                        "Amount": 10
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_rabbitCarrot_1",
+                "ContentKey": "Lb_GuardianQuest_RabbitCarrotObj1",
+                "Type": "Manual",
+                "Hidden": false
+            }
+        ]
+    },
+    {
+        "QuestId": "guardianQuest_heronQuest",
+        "NameKey": "Lb_GuardianQuest_HeronQuest_Name",
+        "DescriptionKey": "Lb_GuardianQuest_HeronQuest_Description",
+        "Requester": "Heron",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_heronQuest_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_heronQuest_0",
+                "ContentKey": "Lb_GuardianQuest_HeronQuestObj0",
+                "Type": "Talk",
+                "TargetNpcId": "Veronica",
+                "TalkDialogueKey": "GuardianQuest_HeronQuest_Obj0",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_heronQuest_1",
+                "ContentKey": "Lb_GuardianQuest_HeronQuestObj1",
+                "Type": "Talk",
+                "TargetNpcId": "Veronica",
+                "TalkDialogueKey": "GuardianQuest_HeronQuest_Obj1",
+                "PostCompleteFlag": "guardianQuest_heronQuest_1_done",
+                "TalkRequiredItems": [
+                    "WildHoney:10",
+                    "GreenHerb:20",
+                    "PurpleHerb:20",
+                    "Clover:4",
+                    "ForestWaterJar:1"
+                ],
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_heronQuest_2",
+                "ContentKey": "Lb_GuardianQuest_HeronQuestObj2",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "HeronEgg",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "QuestId": "guardianQuest_capybaraQuest",
+        "NameKey": "Lb_GuardianQuest_CapybaraQuest_Name",
+        "DescriptionKey": "Lb_GuardianQuest_CapybaraQuest_Description",
+        "Requester": "Capybara",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_capybaraQuest_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_capybaraQuest_0",
+                "ContentKey": "Lb_GuardianQuest_CapybaraQuestObj0",
+                "OnCompleteNotification": "Lb_GuardianQuest_Notif_CapybaraQuest_Obj0_Completed",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_capybaraQuest_1",
+                "ContentKey": "Lb_GuardianQuest_CapybaraQuestObj1",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ]
+    },
+    {
+        "QuestId": "guardianQuest_fixingLighthouse",
+        "NameKey": "Lb_GuardianQuest_FixingLighthouse_Name",
+        "DescriptionKey": "Lb_GuardianQuest_FixingLighthouse_Description",
+        "Requester": "Taro",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_fixingLighthouse_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_fixingLighthouse_0",
+                "ContentKey": "Lb_GuardianQuest_FixingLighthouseObj0",
+                "OnCompleteFlag": "obj_guardianQuest_fixingLighthouse_0_done",
+                "OnCompleteNotification": "Lb_GuardianQuest_Notif_FixingLighthouse_Obj0_Completed",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_fixingLighthouse_1",
+                "ContentKey": "Lb_GuardianQuest_FixingLighthouseObj1",
+                "OnCompleteFlag": "obj_guardianQuest_fixingLighthouse_1_done",
+                "DisplayItems": [
+                    {
+                        "ItemId": "Wire",
+                        "Amount": 30
+                    },
+                    {
+                        "ItemId": "Screw",
+                        "Amount": 20
+                    },
+                    {
+                        "ItemId": "Glass",
+                        "Amount": 30
+                    },
+                    {
+                        "ItemId": "AuroraCrystal",
+                        "Amount": 10
+                    }
+                ],
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ]
+    },
+    {
+        "QuestId": "guardianQuest_findingWayToTheIsland",
+        "NameKey": "Lb_GuardianQuest_FindingWayToTheIsland_Name",
+        "DescriptionKey": "Lb_GuardianQuest_FindingWayToTheIsland_Description",
+        "Requester": "Goddess",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_findingWayToTheIsland_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_findingWayToTheIsland_0",
+                "ContentKey": "Lb_GuardianQuest_FindingWayToTheIslandObj0",
+                "OnCompleteFlag": "obj_guardianQuest_findingWayToTheIsland_0_done",
+                "Type": "Talk",
+                "TargetNpcId": "Dylan",
+                "TalkDialogueKey": "GuardianQuest_FindingWayToTheIsland_Obj0",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_findingWayToTheIsland_1",
+                "ContentKey": "Lb_GuardianQuest_FindingWayToTheIslandObj1",
+                "OnCompleteFlag": "obj_guardianQuest_findingWayToTheIsland_1_done",
+                "Type": "Talk",
+                "TalkRequiredItems": [
+                    "HardwoodLumber:50",
+                    "Lumber:50",
+                    "Screw:30"
+                ],
+                "TargetNpcId": "Dylan",
+                "TalkDialogueKey": "GuardianQuest_FindingWayToTheIsland_Obj1",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_findingWayToTheIsland_2",
+                "ContentKey": "Lb_GuardianQuest_FindingWayToTheIslandObj2",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ]
+    },
+    {
+        "QuestId": "guardianQuest_pearlOfSeaGuardian",
+        "NameKey": "Lb_GuardianQuest_PearlOfSeaGuardian_Name",
+        "DescriptionKey": "Lb_GuardianQuest_PearlOfSeaGuardian_Description",
+        "Requester": "SeaGuardian",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "guardianQuest_pearlOfSeaGuardian_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_guardianQuest_pearlOfSeaGuardian_0",
+                "ContentKey": "Lb_GuardianQuest_PearlOfSeaGuardianObj0",
+                "OnCompleteFlag": "obj_guardianQuest_pearlOfSeaGuardian_0_done",
+                "OnCompleteNotification": "Lb_GuardianQuest_Notif_PearlOfSeaGuardian_Obj0_Completed",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_pearlOfSeaGuardian_1",
+                "ContentKey": "Lb_GuardianQuest_PearlOfSeaGuardianObj1",
+                "OnCompleteFlag": "obj_guardianQuest_pearlOfSeaGuardian_1_done",
+                "OnCompleteNotification": "Lb_GuardianQuest_Notif_PearlOfSeaGuardian_Obj1_Completed",
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_guardianQuest_pearlOfSeaGuardian_2",
+                "ContentKey": "Lb_GuardianQuest_PearlOfSeaGuardianObj2",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": [
+            {
+                "ItemId": "MysticStone",
+                "Amount": 1
+            },
+            {
+                "ItemId": "MagicStoneRecipe",
+                "Amount": 1
+            }
+        ]
+    },
+    {
+        "QuestId": "heartEventQuest_stellaGatheringForBeeHive",
+        "NameKey": "Lb_HeartEventQuest_StellaGatheringForBeeHive_Name",
+        "DescriptionKey": "Lb_HeartEventQuest_StellaGatheringForBeeHive_Description",
+        "Requester": "Stella",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "heartEventQuest_stellaGatheringForBeeHive_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_heartEventQuest_stellaGatheringForBeeHive_0",
+                "ContentKey": "Lb_HeartEventQuest_StellaGatheringForBeeHiveObj0",
+                "Type": "Talk",
+                "TalkRequiredItems": [
+                    "Lumber:60",
+                    "HardwoodLumber:10"
+                ],
+                "TargetNpcId": "Stella",
+                "TalkDialogueKey": "HeartEventQuest_StellaGatheringForBeeHive_Obj0",
+                "PostCompleteFlag": "obj_heartEventQuest_stellaGatheringForBeeHive_0_done"
+            },
+            {
+                "ObjectiveId": "obj_heartEventQuest_stellaGatheringForBeeHive_1",
+                "ContentKey": "Lb_HeartEventQuest_StellaGatheringForBeeHiveObj1",
+                "Type": "Manual"
+            }
+        ],
+        "RewardHidden": false,
+        "Rewards": []
+    },
+    {
+        "QuestId": "mainquest_finalMission",
+        "NameKey": "Lb_MainQuest_FinalMission_Name",
+        "DescriptionKey": "Lb_MainQuest_FinalMission_Description",
+        "Requester": "Charles",
+        "QuestLogVisible": true,
+        "ShowAcceptNotification": true,
+        "AcceptType": "OnFlagAdded",
+        "RequiredFlags": [
+            "mainquest_finalMission_activated"
+        ],
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_mainquest_finalMission_0",
+                "ContentKey": "Lb_MainQuest_FinalMissionObj0",
+                "Type": "Manual",
+                "Hidden": false
+            },
+            {
+                "ObjectiveId": "obj_mainquest_finalMission_1",
+                "ContentKey": "Lb_MainQuest_FinalMissionObj1",
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_finalMission_2",
+                "ContentKey": "Lb_MainQuest_FinalMissionObj2",
+                "Type": "Manual",
+                "Hidden": true
+            },
+            {
+                "ObjectiveId": "obj_mainquest_finalMission_3",
+                "ContentKey": "Lb_MainQuest_FinalMissionObj3",
+                "Type": "Manual",
+                "Hidden": true
+            }
+        ],
+        "RewardHidden": true,
+        "Rewards": []
+    }
+]

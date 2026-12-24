@@ -1,0 +1,18 @@
+[
+  {
+    "ItemId": "SakuraMochi",
+    "Level": 0,
+    "Exp": 3,
+    "Duration": 60,
+    "Number": 1,
+    "Utensils": "Oven",
+    "Comp1": "RicePack:1",
+    "Comp2": "SakuraBlossom:1",
+    "Comp3": "SugarPack:1",
+    "QualityIndex": 1,
+    "Stamina": 220,
+    "Worth": 240,
+    "BuyRequired": false,
+    "Type": "Food"
+  }
+]

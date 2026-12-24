@@ -1,0 +1,251 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "clinic",
+    "StartPosition": {
+        "X": 25,
+        "Y": 14
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_EvenDay_0",
+            "MapId": "clinic",
+            "Comment": "Go to the clinic to work.",
+            "Position": {
+                "X": 18,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "7:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Go to the area near player farm.",
+            "Position": {
+                "X": 147,
+                "Y": 42
+            },
+            "Direction": "left",
+            "Time": "9:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_1_BadWeather",
+            "MapId": "town_hall",
+            "Comment": "Go to town hall.",
+            "Position": {
+                "X": 27,
+                "Y": 26
+            },
+            "Direction": "left",
+            "Time": "9:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_2",
+            "MapId": "restaurant",
+            "Comment": "Go to restaurant.",
+            "Position": {
+                "X": 24,
+                "Y": 24
+            },
+            "Direction": "left",
+            "Time": "11:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_3",
+            "MapId": "town_northeast",
+            "Comment": "Go to town northest.",
+            "Position": {
+                "X": 8,
+                "Y": 18
+            },
+            "Direction": "down",
+            "Time": "15:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_4_NonMonday",
+            "MapId": "clinic",
+            "Comment": "Go back to clinic.",
+            "Position": {
+                "X": 28,
+                "Y": 14
+            },
+            "Direction": "up",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_4_Monday",
+            "MapId": "bar",
+            "Comment": "Go to the bar.",
+            "Position": {
+                "X": 29,
+                "Y": 28
+            },
+            "Direction": "down",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_5",
+            "MapId": "clinic",
+            "Comment": "Go back to home.",
+            "Position": {
+                "X": 26,
+                "Y": 14
+            },
+            "Direction": "up",
+            "Time": "22:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_0",
+            "MapId": "clinic",
+            "Comment": "Go to the clinic counter.",
+            "Position": {
+                "X": 22,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "7:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_1",
+            "MapId": "forest",
+            "Comment": "Go to the forest.",
+            "Position": {
+                "X": 57,
+                "Y": 79
+            },
+            "Direction": "right",
+            "Time": "9:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_2",
+            "MapId": "post_office",
+            "Comment": "Go to post office.",
+            "Position": {
+                "X": 30,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "13:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_3",
+            "MapId": "clinic",
+            "Comment": "Go to his clinic.",
+            "Position": {
+                "X": 18,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "17:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_4",
+            "MapId": "bar",
+            "Comment": "Go to the bar.",
+            "Position": {
+                "X": 29,
+                "Y": 28
+            },
+            "Direction": "down",
+            "Time": "19:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_5",
+            "MapId": "bar",
+            "Comment": "Go to his room.",
+            "Position": {
+                "X": 25,
+                "Y": 14
+            },
+            "Direction": "up",
+            "Time": "21:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        }
+    ]
+}

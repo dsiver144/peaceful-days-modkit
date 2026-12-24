@@ -1,0 +1,308 @@
+[
+  {
+    "ItemId": "AlpacaWool",
+    "AnimalType": "alpaca",
+    "Type": "fur",
+    "Multiplier": 1,
+    "BasePrice": 2050,
+    "FinalPrice": 2050,
+    "Raw": true
+  },
+  {
+    "ItemId": "AlpacaYarnBall",
+    "AnimalType": "alpaca",
+    "Type": "fur",
+    "Multiplier": 1.25,
+    "BasePrice": 2050,
+    "FinalPrice": 2565,
+    "Raw": false
+  },
+  {
+    "ItemId": "AngoraRabbitWool",
+    "AnimalType": "angoraRabbit",
+    "Type": "fur",
+    "Multiplier": 1,
+    "BasePrice": 2065,
+    "FinalPrice": 2065,
+    "Raw": true
+  },
+  {
+    "ItemId": "AngoraRabbitYarnBall",
+    "AnimalType": "angoraRabbit",
+    "Type": "fur",
+    "Multiplier": 1.25,
+    "BasePrice": 2065,
+    "FinalPrice": 2585,
+    "Raw": false
+  },
+  {
+    "ItemId": "AustraEgg",
+    "AnimalType": "austraChicken",
+    "Type": "egg",
+    "Multiplier": 1,
+    "BasePrice": 2900,
+    "FinalPrice": 2900,
+    "Raw": true
+  },
+  {
+    "ItemId": "AustraMayo",
+    "AnimalType": "austraChicken",
+    "Type": "egg",
+    "Multiplier": 1.75,
+    "BasePrice": 2900,
+    "FinalPrice": 5075,
+    "Raw": false
+  },
+  {
+    "ItemId": "ChickenEgg",
+    "AnimalType": "chicken",
+    "Type": "egg",
+    "Multiplier": 1,
+    "BasePrice": 200,
+    "FinalPrice": 200,
+    "Raw": true
+  },
+  {
+    "ItemId": "ChickenMayo",
+    "AnimalType": "chicken",
+    "Type": "egg",
+    "Multiplier": 1.25,
+    "BasePrice": 200,
+    "FinalPrice": 250,
+    "Raw": false
+  },
+  {
+    "ItemId": "Cheese",
+    "AnimalType": "cow",
+    "Type": "milk",
+    "Multiplier": 1.25,
+    "BasePrice": 700,
+    "FinalPrice": 875,
+    "Raw": false
+  },
+  {
+    "ItemId": "CowMilk",
+    "AnimalType": "cow",
+    "Type": "milk",
+    "Multiplier": 1,
+    "BasePrice": 700,
+    "FinalPrice": 700,
+    "Raw": true
+  },
+  {
+    "ItemId": "DuckEgg",
+    "AnimalType": "duck",
+    "Type": "egg",
+    "Multiplier": 1,
+    "BasePrice": 400,
+    "FinalPrice": 400,
+    "Raw": true
+  },
+  {
+    "ItemId": "DuckMayo",
+    "AnimalType": "duck",
+    "Type": "egg",
+    "Multiplier": 1.25,
+    "BasePrice": 400,
+    "FinalPrice": 500,
+    "Raw": false
+  },
+  {
+    "ItemId": "GoatMilk",
+    "AnimalType": "goat",
+    "Type": "milk",
+    "Multiplier": 1,
+    "BasePrice": 600,
+    "FinalPrice": 600,
+    "Raw": true
+  },
+  {
+    "ItemId": "GoatMilkCheese",
+    "AnimalType": "goat",
+    "Type": "milk",
+    "Multiplier": 1.5,
+    "BasePrice": 600,
+    "FinalPrice": 900,
+    "Raw": false
+  },
+  {
+    "ItemId": "GoldenEgg",
+    "AnimalType": "goldenChicken",
+    "Type": "egg",
+    "Multiplier": 0.6,
+    "BasePrice": 8700,
+    "FinalPrice": 5220,
+    "Raw": true
+  },
+  {
+    "ItemId": "GoldenMayo",
+    "AnimalType": "goldenChicken",
+    "Type": "egg",
+    "Multiplier": 1.75,
+    "BasePrice": 8700,
+    "FinalPrice": 15225,
+    "Raw": false
+  },
+  {
+    "ItemId": "LeghornEgg",
+    "AnimalType": "leghornChicken",
+    "Type": "egg",
+    "Multiplier": 1,
+    "BasePrice": 4100,
+    "FinalPrice": 4100,
+    "Raw": true
+  },
+  {
+    "ItemId": "LeghornMayo",
+    "AnimalType": "leghornChicken",
+    "Type": "egg",
+    "Multiplier": 1.5,
+    "BasePrice": 4100,
+    "FinalPrice": 6150,
+    "Raw": false
+  },
+  {
+    "ItemId": "MerinoSheepWool",
+    "AnimalType": "merinoSheep",
+    "Type": "fur",
+    "Multiplier": 1,
+    "BasePrice": 7300,
+    "FinalPrice": 7300,
+    "Raw": true
+  },
+  {
+    "ItemId": "MerinoSheepYarnBall",
+    "AnimalType": "merinoSheep",
+    "Type": "fur",
+    "Multiplier": 1.5,
+    "BasePrice": 7300,
+    "FinalPrice": 10950,
+    "Raw": false
+  },
+  {
+    "ItemId": "MerinoSheepMilk",
+    "AnimalType": "merinoSheep",
+    "Type": "milk",
+    "Multiplier": 0.75,
+    "BasePrice": 4300,
+    "FinalPrice": 3225,
+    "Raw": true
+  },
+  {
+    "ItemId": "MerinoSheepMilkCheese",
+    "AnimalType": "merinoSheep",
+    "Type": "milk",
+    "Multiplier": 1,
+    "BasePrice": 4300,
+    "FinalPrice": 4300,
+    "Raw": false
+  },
+  {
+    "ItemId": "OstrichEgg",
+    "AnimalType": "ostrich",
+    "Type": "egg",
+    "Multiplier": 1,
+    "BasePrice": 1600,
+    "FinalPrice": 1600,
+    "Raw": true
+  },
+  {
+    "ItemId": "OstrichMayo",
+    "AnimalType": "ostrich",
+    "Type": "egg",
+    "Multiplier": 1.5,
+    "BasePrice": 1600,
+    "FinalPrice": 2400,
+    "Raw": false
+  },
+  {
+    "ItemId": "SheepMilk",
+    "AnimalType": "sheep",
+    "Type": "milk",
+    "Multiplier": 1,
+    "BasePrice": 600,
+    "FinalPrice": 600,
+    "Raw": true
+  },
+  {
+    "ItemId": "SheepMilkCheese",
+    "AnimalType": "sheep",
+    "Type": "milk",
+    "Multiplier": 1.25,
+    "BasePrice": 600,
+    "FinalPrice": 750,
+    "Raw": false
+  },
+  {
+    "ItemId": "SheepWool",
+    "AnimalType": "sheep",
+    "Type": "fur",
+    "Multiplier": 1,
+    "BasePrice": 1750,
+    "FinalPrice": 1750,
+    "Raw": true
+  },
+  {
+    "ItemId": "SheepYarnBall",
+    "AnimalType": "sheep",
+    "Type": "fur",
+    "Multiplier": 1.5,
+    "BasePrice": 1750,
+    "FinalPrice": 2625,
+    "Raw": false
+  },
+  {
+    "ItemId": "StorkEgg",
+    "AnimalType": "stork",
+    "Type": "egg",
+    "Multiplier": 1,
+    "BasePrice": 1000,
+    "FinalPrice": 1000,
+    "Raw": true
+  },
+  {
+    "ItemId": "StorkMayo",
+    "AnimalType": "stork",
+    "Type": "egg",
+    "Multiplier": 1.5,
+    "BasePrice": 1000,
+    "FinalPrice": 1500,
+    "Raw": false
+  },
+  {
+    "ItemId": "HolsteinCowMilk",
+    "AnimalType": "holsteinCow",
+    "Type": "milk",
+    "Multiplier": 1.25,
+    "BasePrice": 2200,
+    "FinalPrice": 2750,
+    "Raw": true
+  },
+  {
+    "ItemId": "HolsteinMilkCheese",
+    "AnimalType": "holsteinCow",
+    "Type": "milk",
+    "Multiplier": 1.5,
+    "BasePrice": 2200,
+    "FinalPrice": 3300,
+    "Raw": false
+  },
+  {
+    "ItemId": "HeronEgg",
+    "AnimalType": "heron",
+    "Type": "egg",
+    "Multiplier": 1,
+    "BasePrice": 3450,
+    "FinalPrice": 3450,
+    "Raw": true
+  },
+  {
+    "ItemId": "HeronMayo",
+    "AnimalType": "heron",
+    "Type": "egg",
+    "Multiplier": 1.5,
+    "BasePrice": 3450,
+    "FinalPrice": 5175,
+    "Raw": false
+  }
+]

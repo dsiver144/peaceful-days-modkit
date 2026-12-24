@@ -1,0 +1,30 @@
+<Project>
+  <!--
+    Every mod project under ModKit/ gets this by itself. It makes the build output a finished mod: manifest.json, the
+    assembly, data/ and pack/. What becomes of pack/ is up to the mod's project file:
+
+      <ResourcePack>folder</ResourcePack>   (default) Copied as it is. For images, sounds and fonts.
+      <ResourcePack>zip</ResourcePack>      Zipped into <Name>.zip. Also for Godot scenes and resources, and any other
+                                            file that is to be at a res:// path.
+  -->
+  <PropertyGroup>
+    <ResourcePack Condition=" '$(ResourcePack)' == '' ">folder</ResourcePack>
+    <_ModPackFolder>$(MSBuildProjectDirectory)/pack</_ModPackFolder>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="manifest.json;data/**" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="pack/**" CopyToOutputDirectory="PreserveNewest" Condition=" '$(ResourcePack)' == 'folder' " />
+  </ItemGroup>
+
+  <Target Name="CheckMod" BeforeTargets="Build">
+    <Error Condition="!Exists('$(MSBuildThisFileDirectory)libs/Game.Contracts.dll')"
+           Text="libs/ is empty. Download the Mod Kit again. In the game's own repository, build the game once: that fills it." />
+    <Error Condition=" '$(ResourcePack)' != 'folder' and '$(ResourcePack)' != 'zip' "
+           Text="ResourcePack is '$(ResourcePack)'. Use folder or zip." />
+  </Target>
+
+  <Target Name="ZipResourcePack" AfterTargets="Build" Condition=" '$(ResourcePack)' == 'zip' and Exists('$(_ModPackFolder)') ">
+    <ZipDirectory SourceDirectory="$(_ModPackFolder)" DestinationFile="$(OutDir)$(AssemblyName).zip" Overwrite="true" />
+  </Target>
+</Project>

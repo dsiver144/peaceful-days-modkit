@@ -1,0 +1,380 @@
+{
+  "name": "Sub Quest Loc",
+  "data": [
+    {
+      "key": "Lb_Obj_RequestBoard_GiveItemFormater",
+      "lang": {
+        "vn": "Tìm và mang {ItemNum} <Item:{ItemId}> đến cho <Npc:{Requester}>",
+        "en": "Find and bring {ItemNum} <Item:{ItemId}>(s) to <Npc:{Requester}>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Trouve {ItemNum} <Item:{ItemId}> et apporte-les à <Npc:{Requester}>.",
+        "pt": "Encontre e leve {ItemNum} <Item:{ItemId}>(s) para <Npc:{Requester}>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Obj_RequestBoard_DeliverGift0Formater",
+      "lang": {
+        "vn": "Đến gặp và nhận quà từ <Npc:{Requester}>",
+        "en": "Go meet and receive a gift from <Npc:{Requester}>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:{Requester}> pour récupérer le cadeau à livrer.",
+        "pt": "Vá ao encontro e receba um presente de <Npc:{Requester}>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Obj_RequestBoard_DeliverGift1Formater",
+      "lang": {
+        "vn": "Mang quà đến cho <Npc:{NpcId}>",
+        "en": "Bring the gift to <Npc:{NpcId}>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Livre le cadeau à <Npc:{NpcId}>.",
+        "pt": "Leve o presente para <Npc:{NpcId}>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Obj_RequestBoard_DeliverItem0Formater",
+      "lang": {
+        "vn": "Hãy giúp <Npc:{Requester}> tìm và mang đến {ItemNum} <Item:{ItemId}> cho <Npc:{NpcId}>",
+        "en": "Help <Npc:{Requester}> find and bring {ItemNum} <Item:{ItemId}>(s) to <Npc:{NpcId}>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Aide <Npc:{Requester}> en trouvant {ItemNum} <Item:{ItemId}> et livre-les à <Npc:{NpcId}>.",
+        "pt": "Ajude <Npc:{Requester}> a encontrar e levar {ItemNum} <Item:{ItemId}>(s) para <Npc:{NpcId}>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Obj_RequestBoard_DeliverItem1Formater",
+      "lang": {
+        "vn": "Hãy đến để thông báo cho <Npc:{Requester}> về công việc đã hoàn thành.",
+        "en": "Come to inform <Npc:{Requester}> about the completed task.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:{Requester}> pour lui dire que c'est fait.",
+        "pt": "Informe <Npc:{Requester}> sobre a tarefa concluída.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+      "lang": {
+        "vn": "Hãy đến gặp <Npc:{Requester}> để nhận công việc bán thời gian trong thời gian làm việc của họ.",
+        "en": "Come meet <Npc:{Requester}> to get a part-time job during their working hours.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:{Requester}> pendant ses heures de travail pour commencer le boulot.",
+        "pt": "Encontre com <Npc:{Requester}> durante o horário de trabalho para conseguir um emprego de meio período.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Title_GiveItem_Formater",
+      "lang": {
+        "vn": "Tôi cần ai đó giúp tôi tìm một số thứ.",
+        "en": "I need someone to help me find me stuff.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Besoin d'un coup de main pour trouver des objets",
+        "pt": "Preciso de alguém pra me ajudar a encontrar algumas coisas.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Desc_GiveItem_Formater",
+      "lang": {
+        "vn": "Có vẻ như <Npc:{Requester}> cần bạn giúp tìm {ItemNum} <Item:{ItemId}>. Hãy tìm nó và mang đến cho <Npc:{Requester}>.",
+        "en": "It seems that <Npc:{Requester}> needs your help to find {ItemNum} <Item:{ItemId}>(s). Find it and bring it to <Npc:{Requester}>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:{Requester}> cherche {ItemNum} <Item:{ItemId}>.\nTrouve-les et rapporte-les-lui.",
+        "pt": "Parece que <Npc:{Requester}> precisa da sua ajuda para encontrar {ItemNum} <Item:{ItemId}>(s). Encontre e leve para <Npc:{Requester}>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Title_DeliverGift_Formater",
+      "lang": {
+        "vn": "Tôi cần ai đó giúp tôi chuyển quà cho một người bạn.",
+        "en": "I need someone to help me deliver a gift to a friend.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "J'ai besoin d'aide pour livrer un cadeau.",
+        "pt": "Preciso de alguém pra me ajudar a entregar um presente pra um amigo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Desc_DeliverGift_Formater",
+      "lang": {
+        "vn": "Có vẻ như <Npc:{Requester}> cần bạn giúp chuyển quà cho <Npc:{NpcId}>. Hãy đến gặp <Npc:{Requester}> để nhận quà.",
+        "en": "It seems that <Npc:{Requester}> needs your help to deliver a gift to <Npc:{NpcId}>. Come meet <Npc:{Requester}> to receive the gift.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:{Requester}> a un cadeau pour <Npc:{NpcId}>.\nPasse le récupérer.",
+        "pt": "Parece que <Npc:{Requester}> precisa da sua ajuda para entregar um presente para <Npc:{NpcId}>. Se encontre com <Npc:{Requester}> para receber o presente.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Title_DeliverItem_Formater",
+      "lang": {
+        "vn": "Tôi cần ai đó giúp tìm và chuyển một số thứ cho một người bạn",
+        "en": "I need someone to help find and deliver something to a friend",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Besoin d'aide pour une livraison",
+        "pt": "Preciso de alguém pra ajudar a encontrar e entregar algo pra um amigo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Desc_DeliverItem_Formater",
+      "lang": {
+        "vn": "Có vẻ như <Npc:{Requester}> cần bạn tìm {ItemNum} <Item:{ItemId}> và mang chúng đến cho <Npc:{NpcId}>.",
+        "en": "It seems that <Npc:{Requester}> needs you to find {ItemNum} <Item:{ItemId}>(s) and bring them to <Npc:{NpcId}>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:{Requester}> cherche quelqu'un pour trouver {ItemNum} <Item:{ItemId}> et les livrer à <Npc:{NpcId}>.",
+        "pt": "Parece que <Npc:{Requester}> precisa que você encontre {ItemNum} <Item:{ItemId}>(s) e entregue para <Npc:{NpcId}>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Title_PartTimeJob_Formater",
+      "lang": {
+        "vn": "Tôi cần ai đó đến làm việc bán thời gian.",
+        "en": "Part-time job available here.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Petit boulot disponible",
+        "pt": "Temos vaga para trabalho de meio período.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Desc_Chat_Formater",
+      "lang": {
+        "vn": "Đến gặp và trò chuyện với <Npc:{NpcId}>.",
+        "en": "Come meet and chat with <Npc:{NpcId}>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va parler à <Npc:{NpcId}>.",
+        "pt": "Encontre e converse com <Npc:{NpcId}>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Desc_PartTimeJob_Formater",
+      "lang": {
+        "vn": "Có vẻ như <Npc:{Requester}> đang cần người phụ giúp. Hãy đến gặp <Npc:{Requester}> để nhận công việc.",
+        "en": "It seems that <Npc:{Requester}> needs help. Come meet <Npc:{Requester}> to get the job.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:{Requester}> à besoin d'un coup de main.\nVa lui parler pour en savoir plus.",
+        "pt": "Parece que <Npc:{Requester}> precisa de ajuda. Encontre-se com <Npc:{Requester}> para pegar o trabalho.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Notification_GiveItem_Formater",
+      "lang": {
+        "vn": "Đã hoàn thành nhiệm vụ tìm kiếm vật phẩm cho {Requester}!",
+        "en": "Completed the task of finding items for {Requester}!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as terminé la livraison d'objets pour {Requester} !",
+        "pt": "Você concluiu a tarefa de encontrar algo para {Requester}!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Notification_DeliverGift_Formater",
+      "lang": {
+        "vn": "Đã hoàn thành nhiệm vụ giao quà giúp {Requester}!",
+        "en": "Completed the task of delivering gift for {Requester}!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as livré le cadeau de {Requester} !",
+        "pt": "Você concluiu a tarefa de entregar um presente para {Requester}!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Notification_DeliverItem_Formater",
+      "lang": {
+        "vn": "Đã hoàn thành nhiệm vụ giao hàng giúp {Requester}!",
+        "en": "Completed the task of delivering items for {Requester}!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La mission de livraison pour {Requester} est terminée !",
+        "pt": "Você concluiu a tarefa de entregar algo para {Requester}!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RequestBoard_Notification_PartTimeJob_Formater",
+      "lang": {
+        "vn": "Đã hoàn thành công việc bán thời gian của {Requester}!",
+        "en": "Completed the part-time job for {Requester}!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Petit boulot pour {Requester} terminé !",
+        "pt": "Você concluiu o trabalho de meio período para {Requester}!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Obj_RequestBoard_PackageDelivery_PartTimeJobFormater",
+      "lang": {
+        "vn": "Đưa bưu kiện đến với {Names}. ({CurrentAmount}/{RequiredAmount})",
+        "en": "Deliver the package to {Names}. ({CurrentAmount}/{RequiredAmount})",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Livre le colis à {Names}. ({CurrentAmount}/{RequiredAmount})",
+        "pt": "Entregue a encomenda para {Names}. ({CurrentAmount}/{RequiredAmount})",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Obj_RequestBoard_PackageDeliveryDone_PartTimeJobFormater",
+      "lang": {
+        "vn": "Quay về báo cáo với <Npc:{Requester}> về việc đã giao bưu kiện.",
+        "en": "Return to <Npc:{Requester}> to report the package delivery.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:{Requester}> pour confirmer que tu as tout bien livré.",
+        "pt": "Encontre-se novamente com <Npc:{Requester}> para confirmar a entrega da encomenda.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_SubQuest_Vicente_PartTimeJob_Obj0_Completed",
+      "lang": {
+        "vn": "Đã nhận bưu kiện từ Vicente.\nXem Menu Nhiệm Vụ để biết thêm chi tiết.",
+        "en": "Received the package from Vicente.\nCheck the Quest Menu for more details.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as récupéré le colis auprès de Vicente.\nConsulte le menu Quêtes pour plus de détails.",
+        "pt": "Recebeu a encomenda de Vicente.\nConfira o menu de missões para obter mais detalhes.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_SubQuest_Vicente_PartTimeJob_Obj1_Completed",
+      "lang": {
+        "vn": "Đã giao toàn bộ bưu kiện!\nQuay lại gặp Vicente để báo cáo!",
+        "en": "Delivered all packages!\nReturn to Vicente to report!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tous les colis ont été livrés !\nRetourne voir Vicente pour lui faire ton rapport !",
+        "pt": "Entregou todas as encomendas!\nAvise para Vicente!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_SubQuest_Vicente_PackageDeliverFormater",
+      "lang": {
+        "vn": "Đã giao bưu kiện cho {0}!\nBạn đang làm tốt lắm!",
+        "en": "Delivered the package to {0}!\nYou're doing great!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Colis livré à {0} !\nContinue comme ça !",
+        "pt": "Entregou a encomenda para {0}!\nVocê está se saindo muito bem! ",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GiftCollected",
+      "lang": {
+        "vn": "Đã thu thập quà Giáng Sinh!\nSố lượng quà đã thu thập: {0}",
+        "en": "Christmas gift collected!\nTotal gifts collected: {0}",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Cadeau de Noël récupéré !\nNombre total de cadeaux collectés : {0}",
+        "pt": "Recebeu o presente de Natal!\nPresentes recebidos: {0}",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

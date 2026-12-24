@@ -1,0 +1,103 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Thần Bảo Hộ Đất Đai",
+      "en": "Guardian of the Land",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Gardien de la Terre",
+      "pt": "Guardião da Terra",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step10",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Trước khi gặp người này, em cũng đã nghĩ như anh rằng con người không thể nào tin tưởng được nữa...<Page>Nhưng em đã sai, không phải tất cả con người đều xấu xa!<Page>Có những người vẫn luôn muốn đem lại sự bình yên cho vùng đất này!<Page>Và em tin rằng người này là người mà chúng ta luôn tìm kiếm!",
+      "en": "Before meeting this person, I thought the same as you, that people could no longer be trusted...<Page>But I was wrong. Not all humans are evil!<Page>There are still those who want to bring peace to this land.<Page>And I believe this person is the one we've always been searching for!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Avant de rencontrer <P>, je pensais comme toi, qu'on ne pouvait plus faire confiance aux gens...<Page>Mais je me trompais. Tous les humains ne sont pas mauvais !<Page>Il y en a encore qui veulent ramener la paix sur ces terres.<Page>Et je crois que <P> est <Pro:celui,celle> que nous cherchons depuis toujours !",
+      "pt": "Antes de encontrar essa pessoa, eu pensava o mesmo que você, que as pessoas não eram mais confiáveis…<Page>Mas eu estava errado. Nem todos os humanos são maus!<Page>Ainda existem aqueles que querem trazer paz para esta terra.<Page>E eu acredito que essa pessoa é quem nós sempre estivemos procurando!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step18",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Có vẻ chúng ta đã xong việc ở đây rồi!<Page>Hãy cùng nhau trở về và sống một cuộc sống bình yên nhé mọi người!",
+      "en": "It looks like we're done here!<Page>Let's head back and live a peaceful life together, everyone!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "On dirait que nous n'avons plus rien à faire ici !<Page>Rentrons et vivons enfin en paix, tous ensemble !",
+      "pt": "Parece que terminamos aqui!<Page>Vamos voltar e viver uma vida tranquila juntos, pessoal!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpMainDoorCutscene_Step0",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào <P>!<Page>Ngươi đến đúng lúc lắm!",
+      "en": "We used our power to uncover this door!<Page>It seems to be sealed by my brother's strength..<Page>We're trying to find a way to break the seal!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Nous avons utilisé notre pouvoir pour révéler cette porte !<Page>Elle semble scellée par la force de mon frère...<Page>Nous cherchons un moyen de briser ce sceau !",
+      "pt": "Usamos nosso poder para revelar esta porta!<Page>Parece que ela está selada pela força do meu irmão…<Page>Estamos tentando encontrar uma forma de quebrar o selo!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpMainDoorCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chúng ta đã dùng sức mạnh để phát hiện ra được cánh cửa này!<Page>Dường như nó được phong ấn bởi sức mạnh của anh trai ta.<Page>Chúng ta đang tìm cách để phá vỡ phong ấn này!",
+      "en": "We used our power to uncover this door!<Page>It appears to be sealed by my brother's power.<Page>We are now seeking a way to break this seal!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Nous avons utilisé notre pouvoir pour révéler cette porte !<Page>Elle semble scellée par le pouvoir de mon frère.<Page>Nous cherchons maintenant un moyen de briser ce sceau !",
+      "pt": "Usamos nosso poder para revelar esta porta!<Page>Parece que ela está selada pelo poder do meu irmão.<Page>Agora estamos buscando uma maneira de quebrar esse selo!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpMainDoorCutscene_Step3",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Có vẻ như phong ấn đã được phá, ngươi có thể vào trong rồi!<Page>Hãy cẩn thận nhé, <P>!<Page>Chúng ta trông cậy vào ngươi cả đấy!",
+      "en": "Looks like the seal has been broken, you can go inside now!<Page>Be careful, <P>!<Page>We're all counting on you!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "On dirait que le sceau a été brisé, tu peux entrer maintenant !<Page>Fais attention, <P> !<Page>On compte tous sur toi !",
+      "pt": "Parece que o selo foi quebrado, você já pode entrar!<Page>Tome cuidado, <P>!<Page>Estamos todos contando com você!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

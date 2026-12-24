@@ -1,0 +1,2585 @@
+{
+  "name": "Quest Loc",
+  "data": [
+    {
+      "key": "Lb_MainQuest_Notification_Formater",
+      "lang": {
+        "vn": "Hoàn thành: {QuestName}!",
+        "en": "Completed: {QuestName}!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Terminé : {QuestName} !",
+        "pt": "Concluída: {QuestName}!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Tutorial_Name",
+      "lang": {
+        "vn": "Hướng Dẫn Cơ Bản",
+        "en": "Basic Tutorial",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tutoriel de base",
+        "pt": "Tutorial básico",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Tutorial_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ một người dân trong thị trấn đến hướng dẫn cho bạn những kỹ năng cơ bản để bắt đầu cuộc sống mới ở thị trấn Aurora.",
+        "en": "<Npc:Robert> has requested a town resident to guide you through the basic skills needed to start your new life in Aurora Town",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> a demandé à quelqu'un de te guider pour tes débuts dans la ville d'Aurora.",
+        "pt": "<Npc:Robert> pediu a um morador da cidade para vir e te ensinar algumas habilidades básicas para começar sua nova vida na cidade Aurora.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Tutorial_Obj0",
+      "lang": {
+        "vn": "Ra khỏi nhà và gặp người được chỉ định.",
+        "en": "Exit house and meet the guide.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Sors de la maison et rencontre <Npc:Jack>.",
+        "pt": "Saia de casa e encontre com a pessoa.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Tutorial_Obj1",
+      "lang": {
+        "vn": "Hoàn thành hướng dẫn cơ bản.",
+        "en": "Complete the Basic Tutorial.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Termine le tutoriel de base.",
+        "pt": "Conclua o tutorial básico.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_SigningContract_Name",
+      "lang": {
+        "vn": "Ký Hợp Đồng Sử Dụng Đất",
+        "en": "Sign the Land Use Contract",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Acte de propriété de la ferme",
+        "pt": "Assinatura do contrato de uso da terra",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_SigningContract_Description",
+      "lang": {
+        "vn": "Có vẻ như <Npc:Robert> muốn bạn ký một hợp đồng sử dụng đất.",
+        "en": "It seems <Npc:Robert> wants you to sign a land use contract.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> que que tu signes l'acte de propriété de la ferme.",
+        "pt": "Parece que <Npc:Robert> quer que você assine um contrato de uso da terra.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_SigningContract_Obj0",
+      "lang": {
+        "vn": "Đến Tòa Thị Chính để ký hợp đồng.",
+        "en": "Go to the Town Hall to sign the contract.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va à la Mairie pour signer le contrat.",
+        "pt": "Vá à prefeitura para assinar o contrato.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_MeetingFolks_Name",
+      "lang": {
+        "vn": "Gặp Gỡ Mọi Người",
+        "en": "Meet the Townsfolk",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rencontrer les habitants",
+        "pt": "Conhecendo o pessoal",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_MeetingFolks_Description",
+      "lang": {
+        "vn": "Người dân của thị trấn Aurora rất thân thiện. Hãy gặp gỡ mọi người để tìm hiểu thêm về họ.",
+        "en": "The residents of Aurora Town are very friendly. Go meet everyone to learn more about them.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Les habitants de la ville d'Aurora sont très accueillants. Va te présenter à tout le monde, tu en apprendras peut-être un peu plus sur eux.",
+        "pt": "Os habitantes da cidade Aurora são muito amigáveis. Conheça todos para saber mais sobre eles.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_MeetingFolks_Obj0",
+      "lang": {
+        "vn": "Gặp gỡ tất cả dân trong thị trấn. ({CurrentAmount}/{RequiredAmount})",
+        "en": "Meet all the townsfolk. ({CurrentAmount}/{RequiredAmount})",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rencontre tous les habitants. ({CurrentAmount}/{RequiredAmount})",
+        "pt": "Conheça todos os habitantes da cidade. ({CurrentAmount}/{RequiredAmount})",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_MeetingFolks_Obj1",
+      "lang": {
+        "vn": "Đến gặp <Npc:Robert> để báo cáo lại.",
+        "en": "Go meet <Npc:Robert> to report back.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> pour faire ton rapport.",
+        "pt": "Encontre-se com <Npc:Robert> para informá-lo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Notif_MeetingFolks_Obj0_Completed",
+      "lang": {
+        "vn": "Đã gặp gỡ tất cả dân trong thị trấn!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "Met all townsfolk!!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as rencontré tous les habitants !!\nVa voir le menu Quêtes pour la suite.",
+        "pt": "Conheça todos os habitantes da cidade!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingWorkbench_Name",
+      "lang": {
+        "vn": "Sữa chữa Bàn Làm Việc",
+        "en": "Repair the Workbench",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer l'établi",
+        "pt": "Consertando a bancada de trabalho",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingWorkbench_Description",
+      "lang": {
+        "vn": "Sửa bàn làm việc trên nông trại để có thể chế tạo đồ vật.",
+        "en": "Repair the workbench on the farm to enable crafting.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare l'établi de la ferme pour débloquer l'artisanat.",
+        "pt": "Conserte a bancada de trabalho na fazenda para poder criar objetos.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingWorkbench_Obj0",
+      "lang": {
+        "vn": "Kiểm tra bàn làm việc.",
+        "en": "Check the workbench.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Examine l'établi.",
+        "pt": "Confira a bancada de trabalho.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingWorkbench_Obj1",
+      "lang": {
+        "vn": "Đến Xưởng Mộc để gặp Cheng.",
+        "en": "Go to the Carpenter Shop to meet Cheng.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir Cheng à l'Atelier du charpentier.",
+        "pt": "Vá à carpintaria para encontrar Cheng.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingWorkbench_Obj2",
+      "lang": {
+        "vn": "Sử dụng Rìu để kiếm đủ 20 <Item:Lumber> cho việc sửa chữa.",
+        "en": "Use the Axe to gather 20 <Item:Lumber>s for the repair.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utilise ta hache pour abattre des arbres et récupérer 20 <Item:Lumber> puis répare ton établi.",
+        "pt": "Use o machado para coletar 20 <Item:Lumber>s para o reparo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HammerQuest_Name",
+      "lang": {
+        "vn": "Cây Búa Còn Dư Của Ta",
+        "en": "My Spare Hammer",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Un marteau en rab",
+        "pt": "Minha marreta sobrando",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HammerQuest_Description",
+      "lang": {
+        "vn": "Hector còn dư một cây búa, hãy đến gặp ông ấy để nhận lấy nó.",
+        "en": "Hector has a spare hammer, go meet him to pick it up.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Hector a un marteau en rab. Va le voir pour le récupérer.",
+        "pt": "Hector tem uma marreta sobrando, vá encontrá-lo para pegar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HammerQuest_Obj0",
+      "lang": {
+        "vn": "Đến gặp <Npc:Hector> ở Tiệm Rèn.",
+        "en": "Go meet <Npc:Hector> at the Blacksmith Shop.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Hector> à la Forge.",
+        "pt": "Encontre-se com <Npc:Hector> na ferraria.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HammerQuest_Obj1",
+      "lang": {
+        "vn": "Dọn dẹp đá ở trước Tiệm Rèn. ({CurrentAmount}/{RequiredAmount})",
+        "en": "Clear the rocks in front of the Blacksmith Shop. ({CurrentAmount}/{RequiredAmount})",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Dégage les rochers devant la Forge à l'aide de ton marteau. ({CurrentAmount}/{RequiredAmount})",
+        "pt": "Quebre as pedras em frente à ferraria. ({CurrentAmount}/{RequiredAmount})",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Notif_HammerQuest_Obj1_Completed",
+      "lang": {
+        "vn": "Đã đập hết đá ở trước Tiệm Rèn!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "Stones Cleared!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rochers dégagés !\nVa voir le menu Quêtes pour la suite.",
+        "pt": "Quebrou todas as pedras em frente à ferraria!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HammerQuest_Obj2",
+      "lang": {
+        "vn": "Báo cáo lại với <Npc:Hector>.",
+        "en": "Report back to <Npc:Hector>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Hector>.",
+        "pt": "Avise <Npc:Hector>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HectorFurnace_Name",
+      "lang": {
+        "vn": "Lò Nung Của Hector",
+        "en": "Hector's Furnace",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le fourneau d'Hector",
+        "pt": "Fornalha de Heitor",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HectorFurnace_Description",
+      "lang": {
+        "vn": "Hector đã yêu cầu bạn giúp ông ấy sửa chữa lò nung.",
+        "en": "Hector has asked you to help him repair the furnace.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Hector t'a demandé de l'aider à réparer son fourneau.",
+        "pt": "Hector te pediu para ajudá-lo a consertar a fornalha.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HectorFurnace_Obj0",
+      "lang": {
+        "vn": "Thu thập <Item:Charcoal> (10), <Item:Stone> (30) và <Item:SoftSoil> (10).",
+        "en": "Gather <Item:Charcoal> (10), <Item:Stone> (30), and <Item:SoftSoil> (10).",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:Charcoal> (10), <Item:Stone> (30) et <Item:SoftSoil> (10).",
+        "pt": "Reúna <Item:Charcoal> (10), <Item:Stone> (30) e <Item:SoftSoil> (10).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HectorFurnace_Obj1",
+      "lang": {
+        "vn": "Mang nguyên liệu về Tiệm Rèn cho <Npc:Hector>.",
+        "en": "Bring the materials back to Blacksmith Shop for <Npc:Hector>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les matériaux à la Forge pour <Npc:Hector>.",
+        "pt": "Traga os materiais para <Npc:Hector> na ferraria.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_PayingDebt_Name",
+      "lang": {
+        "vn": "Chuyện Quan Trọng",
+        "en": "Important Matter",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Sujet important",
+        "pt": "Algo importante",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_PayingDebt_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đang có một số chuyện quan trọng cần bàn với bạn.",
+        "en": "<Npc:Robert> has an important matter to discuss with you.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> veut te parler de quelque chose d'important.",
+        "pt": "<Npc:Robert> tem algo importante para discutir com você.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_PayingDebt_Obj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_PayingDebt_Obj1",
+      "lang": {
+        "vn": "Kiếm đủ 8000G để trả nợ cho <Npc:Robert>.",
+        "en": "Earn 8000G to pay off your debt to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte 8000G à <Npc:Robert> pour rembourser ta dette.",
+        "pt": "Junte 8.000G para pagar sua dívida a <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingFences_Name",
+      "lang": {
+        "vn": "Sửa Chữa Hàng Rào",
+        "en": "Repair the Fence",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer les clôtures",
+        "pt": "Consertando cercas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingFences_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đang cần bạn giúp sữa chữa hàng rào quanh thị trấn.",
+        "en": "<Npc:Robert> needs your help repairing the fence around the town.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> a besoin de ton aide pour réparer les clôtures d'Aurora.",
+        "pt": "<Npc:Robert> precisa da sua ajuda para consertar as cercas ao redor da cidade.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingFences_Obj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingFences_Obj1",
+      "lang": {
+        "vn": "Sửa các hàng rào bị hỏng quanh thị trấn. ({CurrentAmount}/{RequiredAmount})",
+        "en": "Repair the damaged fences around the town. ({CurrentAmount}/{RequiredAmount})",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare les clôtures abimée. ({CurrentAmount}/{RequiredAmount})",
+        "pt": "Repare as cercas danificadas ao redor da cidade. ({CurrentAmount}/{RequiredAmount})",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingFences_Obj2",
+      "lang": {
+        "vn": "Báo cáo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Notif_FixingFences_Obj1_Completed",
+      "lang": {
+        "vn": "Đã sửa hết tất cả các hàng rào bị hỏng!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "All damaged fences have been repaired!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Toutes les clôtures ont été réparées !\nVa voir le menu des Quêtes pour la suite.",
+        "pt": "Consertou todas as cercas danificadas!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingLampposts_Name",
+      "lang": {
+        "vn": "Sữa Chữa Cột Đèn",
+        "en": "Fixing the Streetlights",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer les lampadaires",
+        "pt": "Consertando postes de luz",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingLampposts_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đang cần bạn giúp sữa chữa các cột đèn trong thị trấn.",
+        "en": "<Npc:Robert> needs your help repairing the streetlights around the town.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> a besoin de ton aide pour réparer les lampadaires d'Aurora.",
+        "pt": "<Npc:Robert> precisa da sua ajuda para consertar os postes de luz da cidade.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingLampposts_Obj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingLampposts_Obj0.5",
+      "lang": {
+        "vn": "Đến phòng của <Npc:Charles> để tìm hiểu thêm về các cột đèn.",
+        "en": "Go to <Npc:Charles>' room to learn more about the streetlights.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va dans la maison de <Npc:Charles> chercher des infos sur les lampadaires.",
+        "pt": "Vá para a sala de <Npc:Charles> para saber mais sobre os postes de luz.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingLampposts_Obj1",
+      "lang": {
+        "vn": "Sửa chữa các cột đèn bị hỏng trong thị trấn. ({CurrentAmount}/{RequiredAmount})",
+        "en": "Repair the damaged streetlights in town. ({CurrentAmount}/{RequiredAmount})",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare les lampadaires défectueux. ({CurrentAmount}/{RequiredAmount})",
+        "pt": "Repare os postes de luz danificados da cidade. ({CurrentAmount}/{RequiredAmount})",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingLampposts_Obj2",
+      "lang": {
+        "vn": "Báo cáo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Notif_FixingLampposts_Obj1_Completed",
+      "lang": {
+        "vn": "Đã sửa hết tất cả các cột đèn bị hỏng!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "Streetlight Repair Complete!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tous les lampadaires ont été réparés !\nVa voir le menu Quêtes pour la suite.",
+        "pt": "Consertou todos os postes danificados!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingTruck_Name",
+      "lang": {
+        "vn": "Sửa Chữa Xe Tải Của Bưu Điện",
+        "en": "Repair the Post Office Truck",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer le camion de la Poste",
+        "pt": "Consertando o caminhão dos correios",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingTruck_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đang cần bạn giúp sữa chữa xe tải của bưu điện.",
+        "en": "<Npc:Robert> needs your help to repairing the post office truck.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> a besoin de ton aide pour réparer le camion de la poste.",
+        "pt": "<Npc:Robert> precisa da sua ajuda para consertar o caminhão dos correios.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingTruck_Obj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingTruck_Obj1",
+      "lang": {
+        "vn": "Đến gặp <Npc:Jack> để tìm hiểu thêm về cách làm cao su.",
+        "en": "Go meet <Npc:Jack> to find out how to make rubber.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Jack> pour apprendre à fabriquer du caoutchouc.",
+        "pt": "Encontre-se com <Npc:Jack> para saber mais sobre como fazer borracha.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingTruck_Obj2",
+      "lang": {
+        "vn": "Thu Thập <Item:Rubber> (20), <Item:BigMotor> (1), <Item:Gear> (5), <Item:Screw> (10).",
+        "en": "Gather <Item:Rubber> (20), <Item:BigMotor> (1), <Item:Gear> (5), <Item:Screw> (10).",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:Rubber> (20), <Item:BigMotor> (1), <Item:Gear> (5), <Item:Screw> (10).",
+        "pt": "Reúna <Item:Rubber> (20), <Item:BigMotor> (1), <Item:Gear> (5) e <Item:Screw> (10).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingTruck_Obj3",
+      "lang": {
+        "vn": "Mang vật liệu đến cho <Npc:Vicente>",
+        "en": "Bring the materials to <Npc:Vicente>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les matériaux à <Npc:Vicente>.",
+        "pt": "Leve os materiais para <Npc:Vicente>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingTruck_Obj4",
+      "lang": {
+        "vn": "Báo cáo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingExhibitionRoom_Name",
+      "lang": {
+        "vn": "Cải Tạo Phòng Triễn Lãm",
+        "en": "Restore the Exhibition Room",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rénover la Galerie",
+        "pt": "Renovação da sala de exposição",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixingExhibitionRoom_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đang cần bạn giúp sữa chữa phòng triễn lãm.",
+        "en": "<Npc:Robert> needs your help renovating the exhibition room.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> a besoin de ton aide pour rénover la Galerie.",
+        "pt": "<Npc:Robert> precisa da sua ajuda para renovar a sala de exposição.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixExhibitionRoom_Obj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixExhibitionRoom_Obj1",
+      "lang": {
+        "vn": "Sửa chữa những thứ bị hỏng trong phòng trưng bày. ({CurrentAmount}/{RequiredAmount})",
+        "en": "Restore the damaged items in the exhibition room. ({CurrentAmount}/{RequiredAmount})",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare les présentoirs abimés de la Galerie. ({CurrentAmount}/{RequiredAmount})",
+        "pt": "Repare os objetos danificados na sala de exposição. ({CurrentAmount}/{RequiredAmount})",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixExhibitionRoom_Obj2",
+      "lang": {
+        "vn": "Báo cáo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Notif_FixExhibitionRoom_Obj1_Completed",
+      "lang": {
+        "vn": "Đã sửa hết tất cả các vật phẩm trong phòng triễn lãm!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "Fixed all the items in the exhibition room!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tous les présentoirs de la Galerie ont été réparés !\nVa voir le menu des Quêtes pour la suite.",
+        "pt": "Consertou todos os objetos na sala de exposição!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_ContributionQuest_Name",
+      "lang": {
+        "vn": "Đóng Góp Cho Phòng Triễn Lãm",
+        "en": "Exhibition Contribution",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Contribution à la Galerie",
+        "pt": "Contribuição para a sala de exposição",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_ContributionQuest_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã mở cửa trở lại phòng triễn lãm. Hãy đến gặp ông ấy để bàn bạc thêm về việc này.",
+        "en": "<Npc:Robert> has reopened the Exhibition Room. Meet with him for further discussion.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> a rouvert la galerie. Va le voir pour en discuter.",
+        "pt": "<Npc:Robert> reabriu a sala de exposição. Vá encontrá-lo para discutir mais sobre isso.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_ContributionQuestObj0",
+      "lang": {
+        "vn": "Hãy đến Phòng Triễn Lãm để gặp <Npc:Robert>.",
+        "en": "Go to the Exhibition Room to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Galerie.",
+        "pt": "Vá para a sala de exposição para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_ContributionQuestObj1",
+      "lang": {
+        "vn": "Đóng góp các vật phẩm cho Phòng Triễn Lãm.",
+        "en": "Donate items to the Exhibition Room.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fais des dons à la Galerie.",
+        "pt": "Contribua com todos os objetos necessários para a sala de exposição.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_InnRenovation_Name",
+      "lang": {
+        "vn": "Cải Tạo Nhà Trọ",
+        "en": "Restore the Inn",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rénover l'auberge",
+        "pt": "Renovação da pousada",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_InnRenovation_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã lên kế hoạch cho việc cải tạo lại nhà trọ của thị trấn. Hãy đến toà thị chính để gặp ông ấy và bàn bạc về việc này.",
+        "en": "<Npc:Robert> has planned the restoration of the town's inn. Go to the Town Hall to meet him and discuss the details.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> aimerait faire rénover l'auberge de la ville. Va à la Mairie pour en discuter.",
+        "pt": "<Npc:Robert> tem planos de renovar a pousada da cidade. Vá à prefeitura para encontrá-lo e discutir sobre isso.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_InnRenovationObj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_InnRenovationObj1",
+      "lang": {
+        "vn": "Tìm gặp <Npc:Veronica> để tìm hiểu về cách sản xuất các cuộn len.",
+        "en": "Go meet <Npc:Veronica> to learn how to produce yarn balls.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Veronica> pour qu'elle t'apprenne à fabriquer des pelotes de laine.",
+        "pt": "Encontre-se com <Npc:Veronica> para aprender sobre como fazer novelos de lã.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_InnRenovationObj2",
+      "lang": {
+        "vn": "Thu thập <Item:SheepYarnBall> (10), <Item:Latex> (10), <Item:Lumber> (50), <Item:Stone> (50).",
+        "en": "Gather <Item:SheepYarnBall> (10), <Item:Latex> (10), <Item:Lumber> (50), <Item:Stone> (50).",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:SheepYarnBall> (10), <Item:Latex> (10), <Item:Lumber> (50), <Item:Stone> (50).",
+        "pt": "Reúna <Item:SheepYarnBall> (10), <Item:Latex> (10), <Item:Lumber> (50) e <Item:Stone> (50).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_InnRenovationObj3",
+      "lang": {
+        "vn": "Mang vât liệu đến cho <Npc:Fah>.",
+        "en": "Bring the materials to <Npc:Fah>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les matériaux à <Npc:Fah>.",
+        "pt": "Leve os materiais para <Npc:Fah>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGenerator_Name",
+      "lang": {
+        "vn": "Nguồn Điện Trong Thị Trấn Có Vấn Đề",
+        "en": "Town Power Supply Problem",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Problème d'alimentation électrique",
+        "pt": "Fornecimento de energia da cidade com problemas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGenerator_Description",
+      "lang": {
+        "vn": "Có vẻ như nguồn điện trong thị trấn đang gặp vấn đề. Hãy đến gặp <Npc:Robert> để tìm hiểu thêm.",
+        "en": "It seems the town's power supply is having issues. Go see <Npc:Robert> to find out more.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il semble que le réseau électrique de la ville ait des problèmes. Va voir <Npc:Robert> pour en savoir plus.",
+        "pt": "Parece que o fornecimento de energia da cidade está com problemas. Encontre-se com <Npc:Robert> para saber mais.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGeneratorObj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGeneratorObj1",
+      "lang": {
+        "vn": "Đến kiểm tra nhà máy điện.",
+        "en": "Go check the power plant.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va vérifier l'état de la centrale électrique.",
+        "pt": "Vá à usina.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGeneratorObj2",
+      "lang": {
+        "vn": "Báo cáo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGeneratorObj3",
+      "lang": {
+        "vn": "Mang thư của Robert đến cho <Npc:Charles> tại tập đoàn Radiant.",
+        "en": "Deliver Robert's letter to <Npc:Charles> at Radiant Corporation.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Remets la lettre de <Npc:Robert> à <Npc:Charles> à la Radiant Corporation.",
+        "pt": "Leve a carta de Robert para <Npc:Charles> na Corporação Radiante.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGeneratorObj4",
+      "lang": {
+        "vn": "Mang trà hoặc cà phê đến cho <Npc:Darius>.",
+        "en": "Bring tea or coffee to <Npc:Darius>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte du thé ou du café à <Npc:Darius>.",
+        "pt": "Traga chá ou café para <Npc:Darius>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BrokenGeneratorObj5",
+      "lang": {
+        "vn": "Thông báo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixBrokenGenerator_Name",
+      "lang": {
+        "vn": "Sữa Chữa Máy Phát Điện",
+        "en": "Repair the Generator",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer le générateur",
+        "pt": "Consertando o gerador",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixBrokenGenerator_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhận được thư phản hồi từ <Npc:Charles> rồi. Hãy đến toà thị chính để gặp ông ấy và bàn bạc về việc này nhé.",
+        "en": "<Npc:Robert> has received a reply from <Npc:Charles>. Go to the Town Hall to meet him and discuss the matter.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> a reçu une réponse de <Npc:Charles>. Va à la Mairie pour en discuter.",
+        "pt": "<Npc:Robert> recebeu uma resposta de <Npc:Charles>. Vá à prefeitura para encontrá-lo e discutir sobre isso.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixBrokenGeneratorObj0",
+      "lang": {
+        "vn": "Đến Toà Thị Chính để gặp <Npc:Robert>.",
+        "en": "Go to the Town Hall to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la Mairie.",
+        "pt": "Vá à prefeitura para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GenericGatherMaterialsObjective",
+      "lang": {
+        "vn": "Thu thập những vật liệu cần thiết sau đây.",
+        "en": "Gather the following required materials.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble les matériaux requis suivants.",
+        "pt": "Reúna os seguintes materiais necessários.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixBrokenGeneratorObj3",
+      "lang": {
+        "vn": "Sử dụng vật liệu để sửa chữa máy phát điện.",
+        "en": "Repair the generator using the required materials.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare le générateur avec les matériaux requis.",
+        "pt": "Use os materiais para consertar o gerador.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixBrokenGeneratorObj4",
+      "lang": {
+        "vn": "Báo cáo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeHectorFurnace_Name",
+      "lang": {
+        "vn": "Nâng Cấp Lò Nung Của Hector",
+        "en": "Upgrade Hector's Furnace",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Améliorer le fourneau d'Hector",
+        "pt": "Melhorando a fornalha de Hector",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeHectorFurnace_Description",
+      "lang": {
+        "vn": "Hector đã yêu cầu bạn nâng cấp lò nung của ông ấy.",
+        "en": "Hector has asked you to upgrade his furnace.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Hector t'a demandé d'améliorer son fourneau.",
+        "pt": "Hector te pediu para melhorar a fornalha dele.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeHectorFurnaceObjInit",
+      "lang": {
+        "vn": "Đến gặp <Npc:Hector> tại tiệm rèn.",
+        "en": "Go meet <Npc:Hector> at the blacksmith shop.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va parler à <Npc:Hector> à la Forge",
+        "pt": "Encontre-se com <Npc:Hector> na ferraria.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeHectorFurnaceObj2",
+      "lang": {
+        "vn": "Mang vật liệu đến cho <Npc:Hector>",
+        "en": "Bring the materials to <Npc:Hector>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les matériaux à <Npc:Hector> lorqu'il est à la forge.",
+        "pt": "Leve os materiais para <Npc:Hector>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeChengStorage_Name",
+      "lang": {
+        "vn": "Nâng Cấp Kho Của Cheng",
+        "en": "Upgrade Cheng's Storage",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Améliorer le stockage de Cheng",
+        "pt": "Melhorando o armazém de Cheng",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeChengStorage_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ bạn nâng cấp kho chứa gỗ của Cheng.",
+        "en": "<Npc:Robert> has asked you to upgrade Cheng's wood storage.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> t'a demandé d'améliorer l'aire de stockage du bois de Cheng.",
+        "pt": "<Npc:Robert> te pediu para melhorar o armazém de madeira de Cheng.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeChengStorageObj0",
+      "lang": {
+        "vn": "Thu thập <Item:Lumber> (50), <Item:HardwoodLumber> (25)",
+        "en": "Gather <Item:Lumber> (50), <Item:HardwoodLumber> (25)",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:Lumber> (50), <Item:HardwoodLumber> (25).",
+        "pt": "Reúna <Item:Lumber> (50) e <Item:HardwoodLumber> (25).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeChengStorageObj1",
+      "lang": {
+        "vn": "Thu thập <Item:Stone> (50), <Item:Cobblestone> (25)",
+        "en": "Gather <Item:Stone> (50), <Item:Cobblestone> (25)",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:Stone> (50), <Item:Cobblestone> (25).",
+        "pt": "Reúna <Item:Stone> (50) e <Item:Cobblestone> (25).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_UpgradeChengStorageObj2",
+      "lang": {
+        "vn": "Mang vật liệu đến cho <Npc:Cheng>",
+        "en": "Bring the materials to <Npc:Cheng>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les matériaux à <Npc:Cheng>.",
+        "pt": "Leve os materiais para <Npc:Cheng>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RebuildTheOnsen_Name",
+      "lang": {
+        "vn": "Xây Dựng Lại Suối Nước Nóng",
+        "en": "Restore the Onsen",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer l'Onsen",
+        "pt": "Reconstruindo as águas termais",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RebuildTheOnsen_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ bạn giúp xây dựng lại suối nước nóng của thị trấn.",
+        "en": "<Npc:Robert> has asked you to help restore the town's onsen.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> t'a demandé d'aider à restaurer l'Onsen de la ville.",
+        "pt": "<Npc:Robert> te pediu para ajudar a reconstruir as águas termais da cidade.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RebuildTheOnsenObj0",
+      "lang": {
+        "vn": "Xây dựng lại suối nước nóng.",
+        "en": "Restore the onsen.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare l'Onsen.",
+        "pt": "Reconstrua as águas termais.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RebuildTheOnsenObj1",
+      "lang": {
+        "vn": "Thông báo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Notif_RebuildTheOnsen_Obj0_Completed",
+      "lang": {
+        "vn": "Đã xây dựng lại suối nước nóng!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "Onsen Restoration Complete!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as réparé l'Onsen !\nVa voir le menu des Quêtes pour la suite.",
+        "pt": "Reconstruiu as águas termais!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BuildTheFountain_Name",
+      "lang": {
+        "vn": "Xây Dựng Đài Phun Nước",
+        "en": "Build the Fountain",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Construire la fontaine",
+        "pt": "Construindo a fonte",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BuildTheFountain_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ bạn giúp xây dựng đài phun nước của thị trấn.",
+        "en": "<Npc:Robert> has asked you to help build the town's fountain.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> t'a demandé d'aider <Npc:Chen> à construire la fontaine de la ville.",
+        "pt": "<Npc:Robert> te pediu para ajudar a construir a fonte da cidade.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BuildTheFountainObj0",
+      "lang": {
+        "vn": "Thu thập <Item:Stone> (100), Clay (50) và Cobblestone (50).",
+        "en": "Gather <Item:Stone> (100), Clay (50) and Cobblestone (50).",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:Stone> (100), <Item:Clay> (50) et <Item:Cobblestone> (50).",
+        "pt": "Reúna <Item:Stone> (100), Argila (50) e Pedregulho (50).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BuildTheFountainObj1",
+      "lang": {
+        "vn": "Mang vật liệu đến cho <Npc:Cheng> tại Xưởng Mộc.",
+        "en": "Bring the materials to <Npc:Cheng> at the Carpenter Shop.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les matériaux à <Npc:Cheng> à l'atelier de menuiserie.",
+        "pt": "Leve os materiais para <Npc:Cheng> na Carpintaria.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_BuildTheFountainObj2",
+      "lang": {
+        "vn": "Thông báo lại với <Npc:Robert>.",
+        "en": "Report back to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Robert>.",
+        "pt": "Avise <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_NewSignboardForGeneralStore_Name",
+      "lang": {
+        "vn": "Biển Hiệu Mới Cho Cửa Hàng Tạp Hoá",
+        "en": "New Signboard for the General Store",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Nouvelle enseigne pour l'épicerie",
+        "pt": "Nova placa para a mercearia",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_NewSignboardForGeneralStore_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ bạn giúp làm một biển hiệu mới cho cửa hàng tạp hoá.",
+        "en": "<Npc:Robert> has asked you to help make a new signboard for the general store",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> t'a demandé d'aider à fabriquer une nouvelle enseigne pour l'épicerie.",
+        "pt": "<Npc:Robert> te pediu para ajudar a fazer uma nova placa para a mercearia.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_NewSignboardForGeneralStoreObj0",
+      "lang": {
+        "vn": "Thu thập <Item:HardwoodLumber> (60), <Item:Sapphire> (5), <Item:Topaz> (5) và mang chúng đến cho <Npc:Robert>.",
+        "en": "Gather <Item:HardwoodLumber> (60), <Item:Sapphire> (5), <Item:Topaz> (5) and bring them to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:HardwoodLumber> (60), <Item:Sapphire> (5), <Item:Topaz> (5) et apporte-les à <Npc:Robert>.",
+        "pt": "Reúna <Item:HardwoodLumber> (60), <Item:Sapphire> (5), <Item:Topaz> (5) e leve para <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HelpJackOrchard_Name",
+      "lang": {
+        "vn": "Giúp Đỡ Vườn Cây Ăn Quả Của Jack",
+        "en": "Help with Jack's Orchard",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Besoin d'aide au verger de Jack",
+        "pt": "Ajudando o pomar de Jack",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HelpJackOrchard_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã đề xuất làm một hệ thống tưới nước tự động cho vườn cây ăn quả của <Npc:Jack>.",
+        "en": "<Npc:Robert> has proposed creating an automatic watering system for <Npc:Jack>'s orchard.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> voudrait créer un système d'arrosage automatique pour le verger de <Npc:Jack>.",
+        "pt": "<Npc:Robert> sugeriu fazer um sistema de irrigação automática para o pomar de <Npc:Jack>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HelpJackOrchardObj0",
+      "lang": {
+        "vn": "Đến tập đoàn Radiant để chuyển lời nhắn của <Npc:Robert> đến <Npc:Charles>.",
+        "en": "Go to Radiant Corporation to deliver <Npc:Robert>'s message to <Npc:Charles>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va à Radiant Corporation pour transmettre le message de <Npc:Robert> à <Npc:Charles>.",
+        "pt": "Vá para a Corporação Radiante para passar a mensagem de <Npc:Robert> para <Npc:Charles>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_HelpJackOrchardObj1",
+      "lang": {
+        "vn": "Chế tạo <Item:Sprinkler> (4) và <Item:WaterContainer> (1). Mang chúng đến cho <Npc:Jack>.",
+        "en": "Craft <Item:Sprinkler> (4) and <Item:WaterContainer> (1). Bring them to <Npc:Jack>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fabrique <Item:Sprinkler> (4) et <Item:WaterContainer> (1). Apporte-les à <Npc:Jack>.",
+        "pt": "Crie <Item:Sprinkler> (4) e <Item:WaterContainer> (1). Leve para <Npc:Jack>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RenovateTheClinic_Name",
+      "lang": {
+        "vn": "Cải Tạo Phòng Khám",
+        "en": "Restore the Clinic",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Améliorer la clinique",
+        "pt": "Renovação da clínica",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RenovateTheClinic_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ bạn giúp cải tạo phòng khám của thị trấn.",
+        "en": "<Npc:Robert> has asked you to help restore the town clinic.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> t'a demandé d'aider à améliorer la clinique de la ville.",
+        "pt": "<Npc:Robert> te pediu para ajudar a renovar a clínica da cidade.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RenovateTheClinicObj0",
+      "lang": {
+        "vn": "Đến Phòng Khám để gặp <Npc:Robert>.",
+        "en": "Go to the Clinic to meet <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Robert> à la clinique .",
+        "pt": "Vá à clínica para se encontrar com <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RenovateTheClinicObj1",
+      "lang": {
+        "vn": "Thu thập <Item:HardwoodLumber> (40), <Item:SheepYarnBall> (10), <Item:SilverBar> (8), <Item:Scew> (20). Mang chúng đến cho <Npc:Nora>.",
+        "en": "Gather <Item:HardwoodLumber> (40), <Item:SheepYarnBall> (10), <Item:SilverBar> (8), <Item:Screw> (20). Bring them to <Npc:Nora>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:HardwoodLumber> (40), <Item:SheepYarnBall> (10), <Item:SilverBar> (8), <Item:Screw> (20). Apporte-les à <Npc:Nora>.",
+        "pt": "Reúna <Item:HardwoodLumber> (40), <Item:SheepYarnBall> (10), <Item:SilverBar> (8) e <Item:Screw> (20). Leve para <Npc:Nora>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixTheFermenter_Name",
+      "lang": {
+        "vn": "Sữa Chữa Máy Lên Men",
+        "en": "Repair the Fermenter",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer le fermenteur",
+        "pt": "Consertando o fermentador",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixTheFermenter_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ bạn giúp sữa chữa máy lên men của gia đình Veronica.",
+        "en": "<Npc:Robert> has asked you to help repair Veronica's family fermenter.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> t'a demandé de l'aide pour réparer le fermenteur de <Npc:Veronica>.",
+        "pt": "<Npc:Robert> te pediu para ajudar a consertar o fermentador para a família de Veronica.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixTheFermenterObj0",
+      "lang": {
+        "vn": "Sửa chữa máy lên men.",
+        "en": "Repair the fermenter.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare le fermenteur.",
+        "pt": "Repare o fermentador.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FixTheFermenterObj1",
+      "lang": {
+        "vn": "Thông báo lại với <Npc:Veronica>.",
+        "en": "Report back to <Npc:Veronica>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retourne voir <Npc:Veronica>.",
+        "pt": "Avise <Npc:Veronica>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_Notif_FixTheFermenter_Obj0_Completed",
+      "lang": {
+        "vn": "Đã sữa chữa xong máy lên men!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "Fermenter Repair Complete!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as réparé le fermenteur !\nVa voir le menu des Quêtes pour la suite.",
+        "pt": "Consertou o fermentador!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RenovateTheBar_Name",
+      "lang": {
+        "vn": "Cải Tạo Quán Rượu",
+        "en": "Restore the Bar",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Agrandir le bar",
+        "pt": "Renovação do bar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RenovateTheBar_Description",
+      "lang": {
+        "vn": "<Npc:Robert> đã nhờ bạn giúp cải tạo quán rượu của thị trấn.",
+        "en": "<Npc:Robert> has asked you to help restore the town's bar.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Robert> t'a demandé d'aider à agrandir le bar de la ville.",
+        "pt": "<Npc:Robert> te pediu para ajudar a renovar o bar da cidade.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_RenovateTheBarObj0",
+      "lang": {
+        "vn": "Thu thập <Item:HardwoodLumber> (60), <Item:Lumber> (120), <Item:Stone> (120), <Item:GoldBar> (10). Mang chúng đến cho <Npc:Scott>.",
+        "en": "Gather <Item:HardwoodLumber> (60), <Item:Lumber> (120), <Item:Stone> (120), <Item:GoldBar> (10). Bring them to <Npc:Scott>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:HardwoodLumber> (60), <Item:Lumber> (120), <Item:Stone> (120), <Item:GoldBar> (10). Apporte-les à <Npc:Scott>.",
+        "pt": "Reúna <Item:HardwoodLumber> (60), <Item:Lumber> (120), <Item:Stone> (120) e <Item:GoldBar> (10). Leve para <Npc:Scott>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_AquariumForTaro_Name",
+      "lang": {
+        "vn": "Bể Cá Cho Taro",
+        "en": "Set Up an Aquarium for Taro",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fabriquer un aquarium pour Taro",
+        "pt": "Aquário para Taro",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_AquariumForTaro_Description",
+      "lang": {
+        "vn": "<Npc:Taro> mong muốn có một bể cá trong nhà của mình. Hãy giúp ông ấy làm điều đó.",
+        "en": "<Npc:Taro> desires an aquarium for his house. Assist him in setting it up.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "<Npc:Taro> aimerait avoir un aquarium dans sa chambre. Aide-le à l'installer.",
+        "pt": "<Npc:Taro> deseja ter um aquário em sua casa. Ajude-o com isso.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_AquariumForTaroObj0",
+      "lang": {
+        "vn": "Đến hỏi <Npc:Cheng> về cách làm bể cá.",
+        "en": "Ask <Npc:Cheng> how to make an aquarium.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Demande à <Npc:Cheng> comment fabriquer un aquarium.",
+        "pt": "Pergunte a <Npc:Cheng> como fazer um aquário.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_AquariumForTaroObj1",
+      "lang": {
+        "vn": "Chế tạo bể cá và mang nó đến cho <Npc:Taro>.",
+        "en": "Craft the aquarium and bring it to <Npc:Taro>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fabrique l'aquarium et apporte-le à <Npc:Taro>.",
+        "pt": "Crie o aquário e leve para <Npc:Taro>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_EarthGuardianQuest_Name",
+      "lang": {
+        "vn": "Cống Nạp Nông Sản Cho Earth Guardian (Trái Cây & Hoa không được chấp nhận)",
+        "en": "Offer Farm Produce to the Earth Guardian",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Offrir des légumes de ta ferme au Gardien de la Terre",
+        "pt": "Oferta de colheita para o Guardião da Terra (Frutas e flores não são aceitas)",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_EarthGuardianQuest_Description",
+      "lang": {
+        "vn": "Earth Guardian đã yêu cầu bạn mang một số nông sản đến cho ngài ấy.",
+        "en": "The Earth Guardian has requested you bring him some farm produce.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le Gardien de la Terre te demande d'apporter des légumes de ta ferme.",
+        "pt": "O Guardião da Terra pediu que você trouxesse algumas plantações para ele.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_EarthGuardianQuestObj0",
+      "lang": {
+        "vn": "Cống nạp 4 loại nông sản khác nhau cho Earth Guardian. (Trái Cây & Hoa không được chấp nhận)",
+        "en": "Offer 4 different types of farm produce to the Earth Guardian. (Fruits & Flowers are not accepted)",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Offre 4 légumes différents au Gardien de la Terre.",
+        "pt": "Ofereça 4 tipos diferentes de plantações para o Guardião da Terra. (Frutas e flores não são aceitas)",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_BeaverHouseQuest_Name",
+      "lang": {
+        "vn": "Xây Nhà Cho Hải Ly",
+        "en": "Build a Beaver Lodge",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Construire une hutte de castor",
+        "pt": "Construindo uma casa para o castor",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_BeaverHouseQuest_Description",
+      "lang": {
+        "vn": "Hải ly đã yêu cầu bạn giúp xây dựng một ngôi nhà mới cho nó.",
+        "en": "The Beaver needs your help building a new lodge.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le castor a besoin d'aide pour construire une nouvelle hutte.",
+        "pt": "O castor pediu que você o ajudasse a construir uma casa nova.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_BeaverHouseQuestObj0",
+      "lang": {
+        "vn": "Thu thập <Item:HardwoodLumber> (30).",
+        "en": "Gather <Item:HardwoodLumber> (30).",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:HardwoodLumber> (30).",
+        "pt": "Reúna <Item:HardwoodLumber> (30).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_BeaverHouseQuestObj1",
+      "lang": {
+        "vn": "Mang vật liệu đến cho để xây dựng ngôi nhà cùng với Hải Ly.",
+        "en": "Bring the materials to build the beaver lodge .",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les matériaux pour construire la hutte du castor.",
+        "pt": "Leve os materiais para construir a casa com o castor.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_RabbitCarrot_Name",
+      "lang": {
+        "vn": "Mang Cà Rốt Cho Gia Đình Thỏ",
+        "en": "Bring Carrots to the Rabbit Family",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporter des carottes à la famille lapin",
+        "pt": "Levando cenouras para a família dos coelhos",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_RabbitCarrot_Description",
+      "lang": {
+        "vn": "Thỏ mẹ đã yêu cầu bạn mang cà rốt đến cho nó nuôi con.",
+        "en": "The Mother Rabbit has asked you to bring carrots to feed her young.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La maman lapin te demande d'apporter des carottes pour ses petits.",
+        "pt": "A mamãe coelho pediu que você trouxesse cenouras para ela alimentar seus filhos.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_RabbitCarrotObj0",
+      "lang": {
+        "vn": "Thu thập <Item:Carrot> (10).",
+        "en": "Gather <Item:Carrot> (10).",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:Carrot> (10).",
+        "pt": "Reúna <Item:Carrot> (10).",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_RabbitCarrotObj1",
+      "lang": {
+        "vn": "Mang cà rốt đến cho Thỏ Mẹ.",
+        "en": "Bring the carrots to the Mother Rabbit.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte les carottes à la maman lapin.",
+        "pt": "Leve as cenouras para a mamãe coelho.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_HeronQuest_Name",
+      "lang": {
+        "vn": "Giúp Đỡ Chim Diệc",
+        "en": "Help the Heron",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Aider le héron",
+        "pt": "Ajudando a garça",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_HeronQuest_Description",
+      "lang": {
+        "vn": "Chim Diệc đã yêu cầu bạn giúp nó chữa trị vết thương.",
+        "en": "The Heron has asked you to help treat its wound.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le héron te demande de l'aider à soigner sa blessure.",
+        "pt": "A garça pediu que você a ajudasse a tratar sua ferida.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_HeronQuestObj0",
+      "lang": {
+        "vn": "Đến hỏi <Npc:Veronica> về cách chữa trị vết thương cho Chim Diệc.",
+        "en": "Go ask <Npc:Veronica> about how to treat the Heron's wound.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va demander à <Npc:Veronica> comment soigner la blessure du héron.",
+        "pt": "Pergunte a <Npc:Veronica> sobre como tratar a ferida da garça.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_HeronQuestObj1",
+      "lang": {
+        "vn": "Tìm kiếm <Item:WildHoney> (10), <Item:GreenHerb> (20), <Item:PurpleHerb> (20), <Item:ForestWaterJar> (1) và <Item:Clover> (4). Mang chúng đến cho <Npc:Veronica>.",
+        "en": "Find <Item:WildHoney> (10), <Item:GreenHerb> (20), <Item:PurpleHerb> (20), <Item:ForestWaterJar> (1) and <Item:Clover> (4). Bring them to <Npc:Veronica>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Trouve <Item:WildHoney> (10), <Item:GreenHerb> (20), <Item:PurpleHerb> (20), <Item:ForestWaterJar> (1) et <Item:Clover> (4). Apporte-les à <Npc:Veronica>.",
+        "pt": "Encontre <Item:WildHoney> (10), <Item:GreenHerb> (20), <Item:PurpleHerb> (20), <Item:ForestWaterJar> (1) e <Item:Clover> (4). Leve para <Npc:Veronica>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_HeronQuestObj2",
+      "lang": {
+        "vn": "Mang thuốc đến cho Chim Diệc.",
+        "en": "Bring the medicine to the Heron.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Apporte le remède au héron.",
+        "pt": "Leve o remédio para a garça.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_CapybaraQuest_Name",
+      "lang": {
+        "vn": "Đi Tìm Capybara!",
+        "en": "Go Find the Capybara!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Retrouver le capybara !",
+        "pt": "Encontrando a capivara!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_CapybaraQuest_Description",
+      "lang": {
+        "vn": "Capybara mẹ đã yêu cầu bạn tìm giúp một trong những đứa con đi lạc của nó.",
+        "en": "The Mother Capybara has asked you to help find one of her missing young.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La mère capybara te demande d'aider à retrouver l'un de ses petits disparus.",
+        "pt": "A mamãe capivara pediu que você encontrasse um de seus filhos perdidos.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_CapybaraQuestObj0",
+      "lang": {
+        "vn": "Tìm kiếm Capybara con.",
+        "en": "Find the missing Capybara.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Trouve le capybara porté disparu.",
+        "pt": "Procure o filhote de capivara.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_CapybaraQuestObj1",
+      "lang": {
+        "vn": "Báo lại vị trí của Capybara con cho mẹ nó.",
+        "en": "Report the location of the baby Capybara to its mother.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Indique l'emplacement du bébé capybara à sa mère.",
+        "pt": "Avise a localização do filhote de capivara à sua mãe.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_Notif_CapybaraQuest_Obj0_Completed",
+      "lang": {
+        "vn": "Đã tìm thấy Capybara con!\nXem Menu Nhiệm Vụ để xem yêu cầu tiếp theo.",
+        "en": "Baby Capybara Found!\nCheck the Quest Menu for the next objective.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bébé capybara retrouvé !\nVa voir le menu Quêtes pour la suite.",
+        "pt": "Encontrou o filhote de capivara!\nConfira o menu de missões para saber o próximo objetivo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FixingLighthouse_Name",
+      "lang": {
+        "vn": "Sửa Chữa Ngọn Hải Đăng",
+        "en": "Repair the Lighthouse",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer le phare",
+        "pt": "Consertando o farol",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FixingLighthouse_Description",
+      "lang": {
+        "vn": "Ngọn hải đăng đã không còn sáng nữa và cần được sửa chữa.",
+        "en": "The lighthouse is no longer lit and needs to be repaired.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le phare ne s'allume plus et doit être réparé.",
+        "pt": "O farol não está mais iluminando e precisa ser reparado.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FixingLighthouseObj0",
+      "lang": {
+        "vn": "Đến ngọn hải đăng để kiểm tra.",
+        "en": "Go to the lighthouse to check it out.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va au phare pour l'inspecter.",
+        "pt": "Vá ao farol para conferir.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FixingLighthouseObj1",
+      "lang": {
+        "vn": "Sữa chữa hệ thống điện của ngọn hải đăng.",
+        "en": "Repair the lighthouse's electrical system.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Répare le système électrique du phare.",
+        "pt": "Conserte o sistema elétrico do farol.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_Notif_FixingLighthouse_Obj0_Completed",
+      "lang": {
+        "vn": "Đã kiểm tra hệ thống điện của ngọn hải đăng!\nHãy tìm kiếm nguyên liệu để sữa chữa nó!",
+        "en": "Lighthouse electrical system checked!\nSearch for materials to repair it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as inspecté le phare !\nCherche des matériaux pour le réparer !",
+        "pt": "Conferiu o sistema elétrico do farol!\nProcure por materiais para consertá-lo!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FindingWayToTheIsland_Name",
+      "lang": {
+        "vn": "Tìm Cách Đến Đảo Của Thần Biển Cả",
+        "en": "Find a Way to the Sea Guardian's Island",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Trouver un moyen d'aller sur l'île du Gardien des mers",
+        "pt": "Encontrando um caminho para a ilha do Guardião do Mar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FindingWayToTheIsland_Description",
+      "lang": {
+        "vn": "Nữ Thần đã yêu cầu bạn tìm cách đến hòn đảo của Thần Biển Cả.",
+        "en": "The Goddess has requested you to find a way to the Sea Guardian's island.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La Déesse te demande de trouver un moyen d'aller sur l'île du Gardien des mers.",
+        "pt": "A Deusa pediu que você encontrasse um caminho para a ilha do Guardião do Mar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FindingWayToTheIslandObj0",
+      "lang": {
+        "vn": "Tìm đến <Npc:Dylan> để hỏi về việc di chuyển trên biển.",
+        "en": "Go to <Npc:Dylan> to ask about sea travel.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Va voir <Npc:Dylan> pour te renseigner sur la navigation en mer.",
+        "pt": "Encontre com <Npc:Dylan> para perguntar sobre viajar no mar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FindingWayToTheIslandObj1",
+      "lang": {
+        "vn": "Thu thập <Item:HardwoodLumber> (50), <Item:Lumber> (50), <Item:Screw> (30). Mang chúng đến cho <Npc:Dylan>.",
+        "en": "Gather <Item:HardwoodLumber> (50), <Item:Lumber> (50), <Item:Screw> (30). Bring them to <Npc:Dylan>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rassemble <Item:HardwoodLumber> (50), <Item:Lumber> (50), <Item:Screw> (30). Apporte-les à <Npc:Dylan>.",
+        "pt": "Reúna <Item:HardwoodLumber> (50), <Item:Lumber> (50) e <Item:Screw> (30). Leve para <Npc:Dylan>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_FindingWayToTheIslandObj2",
+      "lang": {
+        "vn": "Đi đến Hòn Đảo của Thần Biển Cả.",
+        "en": "Go to the Sea Guardian's Island.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rends-toi sur l'île du Gardien des mers.",
+        "pt": "Vá para a ilha do Guardião do Mar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_PearlOfSeaGuardian_Name",
+      "lang": {
+        "vn": "Viên Ngọc Trai Của Thần Biển Cả",
+        "en": "The Sea Guardian's Pearl",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La perle du Gardien des mers",
+        "pt": "A pérola do Guardião do Mar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_PearlOfSeaGuardian_Description",
+      "lang": {
+        "vn": "Thần Biển Cả yêu cầu bạn tìm kiếm và trả lại viên ngọc trai quý hiếm của ngày ấy.",
+        "en": "The Sea Guardian needs you to find and bring back his precious pearl.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le Gardien des mers te demande de retrouver sa précieuse perle.",
+        "pt": "O Guardião do Mar pediu que você encontre e devolva sua preciosa pérola.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_PearlOfSeaGuardianObj0",
+      "lang": {
+        "vn": "Tìm kiếm viên ngọc trai của Thần Biển Cả.",
+        "en": "Search for the Sea Guardian's pearl.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cherche la perle du Gardien des mers.",
+        "pt": "Procure a pérola do Guardião do Mar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_PearlOfSeaGuardianObj1",
+      "lang": {
+        "vn": "Đánh tráo viên ngọc trai của Thần với một viên ngọc trai khác.",
+        "en": "Swap the Sea Guardian's pearl with another pearl.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Échange la perle du Gardien des mers avec une autre perle.",
+        "pt": "Troque a pérola do Guardião do Mar por outra pérola.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_PearlOfSeaGuardianObj2",
+      "lang": {
+        "vn": "Trả lại viên ngọc trai cho Thần Biển Cả.",
+        "en": "Return the pearl to the Sea Guardian.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rends la perle au Gardien des mers.",
+        "pt": "Devolva a pérola ao Guardião do Mar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_Notif_PearlOfSeaGuardian_Obj0_Completed",
+      "lang": {
+        "vn": "Đã tìm thấy viên ngọc trai của Thần Biển Cả!\nHãy tìm cách đánh tráo nó!",
+        "en": "Sea Guardian's Pearl Found!\nNow, find a way to swap it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Perle du Gardien des mers trouvée !\nTrouve maintenant un moyen de l'échanger !",
+        "pt": "Encontrou a pérola do Guardião do Mar!\nDescubra uma maneira de trocar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_GuardianQuest_Notif_PearlOfSeaGuardian_Obj1_Completed",
+      "lang": {
+        "vn": "Đã đánh tráo thành công viên ngọc trai của Thần Biển Cả!\nHãy mang nó đến trả lại cho ngài ấy!",
+        "en": "Successfully swapped the Sea Guardian's pearl!\nReturn it to him!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Échange réussi de la perle du Gardien des mers !\nRends-la-lui !",
+        "pt": "Trocou com sucesso a pérola do Guardião do Mar!\nLeve para ele!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_HeartEventQuest_StellaGatheringForBeeHive_Name",
+      "lang": {
+        "vn": "Giúp Làm Chuồng Nuôi Ong",
+        "en": "Help Build the Beehive",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Aider à construire la ruche",
+        "pt": "Ajudando a construir uma colmeia",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_HeartEventQuest_StellaGatheringForBeeHive_Description",
+      "lang": {
+        "vn": "<Npc:Stella> muốn làm một chuồng nuôi ong để lấy mật. Hãy giúp cô ấy thu thập nguyên liệu.",
+        "en": "<Npc:Stella> wants to build a beehive to collect honey. Help her gather the materials.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Stella> veut construire une ruche pour récolter du miel. Aide-la à rassembler les matériaux.",
+        "pt": "<Npc:Stella> quer construir uma colmeia para coletar mel. Ajude-a a reunir os materiais.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_HeartEventQuest_StellaGatheringForBeeHiveObj0",
+      "lang": {
+        "vn": "Thu thập <Item:Lumber> (60) và <Item:HardwoodLumber> (10). Mang chúng đến cho <Npc:Stella>.",
+        "en": "Gather <Item:Lumber> (60) and <Item:HardwoodLumber> (10). Bring them to <Npc:Stella>.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Rassemble <Item:Lumber> (60) et <Item:HardwoodLumber> (10). Apporte-les à <Npc:Stella>.",
+        "pt": "Reúna <Item:Lumber> (60) e <Item:HardwoodLumber> (10). Leve para <Npc:Stella>.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_HeartEventQuest_StellaGatheringForBeeHiveObj1",
+      "lang": {
+        "vn": "Cùng nhau làm chuồng nuôi ong với <Npc:Stella>.",
+        "en": "Work with <Npc:Stella> to build the beehive.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Construis la ruche avec <Npc:Stella>.",
+        "pt": "Construa a colmeia junto com <Npc:Stella>.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FinalMission_Name",
+      "lang": {
+        "vn": "Nhiệm Vụ Cuối Cùng",
+        "en": "The Final Mission",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "La mission finale",
+        "pt": "A última missão",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FinalMission_Description",
+      "lang": {
+        "vn": "Nhiệm vụ cuối cùng để lật đổ âm mưu đen tối của Radiant Corp.",
+        "en": "The final mission to overthrow Radiant Corp's dark scheme.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Fin du jeu : le complot de Radiant Corp.",
+        "pt": "A última missão para derrubar o esquema malígno da Corporação Radiante.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FinalMissionObj0",
+      "lang": {
+        "vn": "Tìm cánh cổng phụ dẫn đến trụ sở Radiant Corp trong hầm mỏ.",
+        "en": "Locate the secret passage to Radiant Corp. headquarters inside the mine.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Trouve, dans la mine, le passage secret vers le QG de Radiant Corp.",
+        "pt": "Encontre na mina a entrada lateral que leva à sede da Corporação Radiante.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FinalMissionObj1",
+      "lang": {
+        "vn": "Giải cứu <Npc:Charles>",
+        "en": "Rescue <Npc:Charles>",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Sauve <Npc:Charles>.",
+        "pt": "Resgate <Npc:Charles>",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FinalMissionObj2",
+      "lang": {
+        "vn": "Tìm đến tầng cuối cùng của trụ sở Radiant Corp.",
+        "en": "Reach the final floor of Radiant Corp. headquarters.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Atteins l'étage final du QG de Radiant Corp.",
+        "pt": "Chegue ao último andar da sede da Corporação Radiante.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MainQuest_FinalMissionObj3",
+      "lang": {
+        "vn": "Giải cứu Thần Bầu Trời.",
+        "en": "Rescue the Sky Guardian.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Sauve le Gardien du Ciel.",
+        "pt": "Resgate o Guardião do Céu.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

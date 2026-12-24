@@ -1,0 +1,180 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "dylan_ship",
+    "StartPosition": {
+        "X": 25,
+        "Y": 17
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_0",
+            "MapId": "town_center",
+            "Comment": "Walk to outside the ship.",
+            "Position": {
+                "X": 99,
+                "Y": 102
+            },
+            "Direction": "right",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_1",
+            "MapId": "lighthouse",
+            "Comment": "Walk to the lighthouse.",
+            "Position": {
+                "X": 19,
+                "Y": 20
+            },
+            "Direction": "right",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_2_NonTuesday",
+            "MapId": "restaurant",
+            "Comment": "Walk to the restaurant.",
+            "Position": {
+                "X": 23,
+                "Y": 22
+            },
+            "Direction": "down",
+            "Time": "11:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_2_Tuesday",
+            "MapId": "clinic",
+            "Comment": "Walk to the clinic.",
+            "Position": {
+                "X": 20,
+                "Y": 26
+            },
+            "Direction": "up",
+            "Time": "11:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_3",
+            "MapId": "player_farm",
+            "Comment": "Walk to your farm.",
+            "Position": {
+                "X": 8,
+                "Y": 22
+            },
+            "Direction": "down",
+            "Time": "13:55",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_4",
+            "MapId": "town_center",
+            "Comment": "Walk to the bridge.",
+            "Position": {
+                "X": 122,
+                "Y": 64
+            },
+            "Direction": "down",
+            "Time": "15:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_5_NonMonday",
+            "MapId": "bar",
+            "Comment": "Walk to the bar.",
+            "Position": {
+                "X": 28,
+                "Y": 30
+            },
+            "Direction": "up",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_5_Monday",
+            "MapId": "town_center",
+            "Comment": "Walk to town south.",
+            "Position": {
+                "X": 90,
+                "Y": 106
+            },
+            "Direction": "left",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_6",
+            "MapId": "dylan_ship",
+            "Comment": "Walk back to home.",
+            "Position": {
+                "X": 25,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "21:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        }
+    ]
+}

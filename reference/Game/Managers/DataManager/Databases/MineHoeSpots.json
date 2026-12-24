@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "ItemId": "Clay",
+    "MinFloor": 1,
+    "MaxFloor": 100,
+    "Rate": 15,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "Id": 2,
+    "ItemId": "Gold",
+    "MinFloor": 1,
+    "MaxFloor": 100,
+    "Rate": 5,
+    "Min": 20,
+    "Max": 60
+  },
+  {
+    "Id": 3,
+    "ItemId": "SoftSoil",
+    "MinFloor": 1,
+    "MaxFloor": 100,
+    "Rate": 15,
+    "Min": 1,
+    "Max": 2
+  },
+  {
+    "Id": 4,
+    "ItemId": "Charcoal",
+    "MinFloor": 1,
+    "MaxFloor": 100,
+    "Rate": 20,
+    "Min": 1,
+    "Max": 2
+  }
+]

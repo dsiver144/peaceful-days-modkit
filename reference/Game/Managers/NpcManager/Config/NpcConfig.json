@@ -1,0 +1,635 @@
+[
+    {
+        "NpcId": "Robert",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "MeetTownfolkCounterEnabled": false,
+        "Items": {
+            "Love": [
+                "JasmineTea"
+            ],
+            "Like": [
+                "#honey",
+                "#tea"
+            ],
+            "Dislike": [
+                "#waterSpecies"
+            ],
+            "Hate": [
+                "Carrot"
+            ]
+        }
+    },
+    {
+        "NpcId": "Sophie",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "ApplePie"
+            ],
+            "Like": [
+                "#cake",
+                "Apple"
+            ],
+            "Dislike": [
+                "#shrimp"
+            ],
+            "Hate": [
+                "Lobster"
+            ]
+        }
+    },
+    {
+        "NpcId": "Claire",
+        "Dateable": true,
+        "Birthday": "Win 21",
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Matsutake",
+                "Diamond",
+                "PinkDiamond"
+            ],
+            "Like": [
+                "Truffle"
+            ],
+            "Dislike": [
+                "#milk"
+            ],
+            "Hate": [
+                "#cheese"
+            ]
+        }
+    },
+    {
+        "NpcId": "Frank",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "BakedSweetPotato"
+            ],
+            "Like": [
+                "#crop"
+            ],
+            "Dislike": [
+                "#egg"
+            ],
+            "Hate": [
+                "#mayo"
+            ]
+        }
+    },
+    {
+        "NpcId": "Stella",
+        "Dateable": true,
+        "Birthday": "Spr 26",
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Crocus"
+            ],
+            "Like": [
+                "#flower",
+                "#honey"
+            ],
+            "Dislike": [
+                "#mushroom"
+            ],
+            "Hate": [
+                "Eel"
+            ]
+        }
+    },
+    {
+        "NpcId": "Cheng",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "CookedRice"
+            ],
+            "Like": [
+                "Lumber",
+                "Stone",
+                "Cobblestone",
+                "Limestone"
+            ],
+            "Dislike": [
+                "#mushroom"
+            ],
+            "Hate": [
+                "Banana"
+            ]
+        }
+    },
+    {
+        "NpcId": "Jack",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "MeetTownfolkCounterEnabled": false,
+        "Items": {
+            "Love": [
+                "Pineapple",
+                "Kiwano"
+            ],
+            "Like": [
+                "#fruit",
+                "#veggy",
+                "#seed"
+            ],
+            "Dislike": [
+                "Peppermint"
+            ],
+            "Hate": [
+                "#tea"
+            ]
+        }
+    },
+    {
+        "NpcId": "Helen",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "BakedSweetPotato"
+            ],
+            "Like": [
+                "SweetPotato"
+            ],
+            "Dislike": [
+                "CoffeeBean",
+                "CoffeePack"
+            ],
+            "Hate": [
+                "#coffee"
+            ]
+        }
+    },
+    {
+        "NpcId": "Mia",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "IceCream"
+            ],
+            "Like": [
+                "#fruit"
+            ],
+            "Dislike": [
+                "#waterSpecies"
+            ],
+            "Hate": [
+                "#veggy"
+            ]
+        }
+    },
+    {
+        "NpcId": "Olivia",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Pudding"
+            ],
+            "Like": [
+                "#cheese",
+                "#egg"
+            ],
+            "Dislike": [
+                "#crab"
+            ],
+            "Hate": [
+                "#shrimp"
+            ]
+        }
+    },
+    {
+        "NpcId": "Evan",
+        "Dateable": true,
+        "Birthday": "Aut 2",
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "EggCoffee"
+            ],
+            "Like": [
+                "CoffeePack",
+                "#egg",
+                "#machinePart"
+            ],
+            "Dislike": [
+                "#fruit",
+                "#veggy"
+            ],
+            "Hate": [
+                "ChocolateBar",
+                "ChocolateMilk"
+            ]
+        }
+    },
+    {
+        "NpcId": "Charles",
+        "Dateable": false,
+        "AvailableFromStart": false,
+        "Items": {
+            "Love": [
+                "Unadon"
+            ],
+            "Like": [
+                "Eel",
+                "#machinePart"
+            ],
+            "Dislike": [
+                "#milk"
+            ],
+            "Hate": [
+                "#veggy"
+            ]
+        }
+    },
+    {
+        "NpcId": "Lan",
+        "Birthday": "Sum 30",
+        "Dateable": true,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "BanhMi",
+                "Sashimi"
+            ],
+            "Like": [
+                "CurryRice",
+                "ThaiRedCurry"
+            ],
+            "Dislike": [
+                "Pizza"
+            ],
+            "Hate": [
+                "#jam"
+            ]
+        }
+    },
+    {
+        "NpcId": "Nam",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "ChefSpecial"
+            ],
+            "Like": [
+                "BoiledEgg",
+                "Ramen"
+            ],
+            "Dislike": [
+                "Sushi",
+                "Pizza"
+            ],
+            "Hate": [
+                "Sashimi"
+            ]
+        }
+    },
+    {
+        "NpcId": "Fah",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "ThaiRedCurry",
+                "Durian"
+            ],
+            "Like": [
+                "CurryRice",
+                "Ramen",
+                "Sushi",
+                "Sashimi",
+                "BanhMi",
+                "Tempura"
+            ],
+            "Dislike": [
+                "PopCorn",
+                "GrilledFish",
+                "RoastedWildPotato",
+                "RoastedBreadfruit"
+            ],
+            "Hate": [
+                "EggTart",
+                "Pancakes"
+            ]
+        }
+    },
+    {
+        "NpcId": "Jason",
+        "Dateable": true,
+        "Birthday": "Win 18",
+        "AvailableFromStart": true,
+        "DescriptionFontSize": 12,
+        "Items": {
+            "Love": [
+                "ChocolateBar"
+            ],
+            "Like": [
+                "ChocolateMilk"
+            ],
+            "Dislike": [
+                "FishSoup",
+                "CrabBisque",
+                "ClamPorridge"
+            ],
+            "Hate": [
+                "EggCoffee"
+            ]
+        }
+    },
+    {
+        "NpcId": "Scott",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "WhiteGrapeWine"
+            ],
+            "Like": [
+                "GooseberryWine",
+                "GrapeWine"
+            ],
+            "Dislike": [
+                "#veggy",
+                "#jam"
+            ],
+            "Hate": [
+                "#mushroom"
+            ]
+        }
+    },
+    {
+        "NpcId": "Alma",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Pancakes"
+            ],
+            "Like": [
+                "Mooncake",
+                "ApplePie"
+            ],
+            "Dislike": [
+                "#waterSpecies"
+            ],
+            "Hate": [
+                "StirFriedSweetSnails"
+            ]
+        }
+    },
+    {
+        "NpcId": "Haruto",
+        "Dateable": true,
+        "Birthday": "Sum 14",
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Sashimi"
+            ],
+            "Like": [
+                "Sushi",
+                "CrabBisque",
+                "FishSoup"
+            ],
+            "Dislike": [
+                "#fruit"
+            ],
+            "Hate": [
+                "#milk"
+            ]
+        }
+    },
+    {
+        "NpcId": "Taro",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Caviar"
+            ],
+            "Like": [
+                "FishEgg",
+                "#fish",
+                "#waterSpecies"
+            ],
+            "Dislike": [
+                "#egg"
+            ],
+            "Hate": [
+                "Durian"
+            ]
+        }
+    },
+    {
+        "NpcId": "Nora",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Mochi"
+            ],
+            "Like": [
+                "Pearl",
+                "FruitSmoothie",
+                "#tea"
+            ],
+            "Dislike": [
+                "Durian"
+            ],
+            "Hate": [
+                "#fishEgg"
+            ]
+        }
+    },
+    {
+        "NpcId": "Tae",
+        "Dateable": true,
+        "Birthday": "Spr 9",
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Kimchi"
+            ],
+            "Like": [
+                "#jam",
+                "#mushroom",
+                "#veggy",
+                "#fruit"
+            ],
+            "Dislike": [
+                "Pudding",
+                "HotMilk",
+                "CondensedMilk"
+            ],
+            "Hate": [
+                "#coffee",
+                "CoffeePack",
+                "CoffeeBean"
+            ]
+        }
+    },
+    {
+        "NpcId": "Hector",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "AuroraCrystal"
+            ],
+            "Like": [
+                "#ore"
+            ],
+            "Dislike": [
+                "Corn"
+            ],
+            "Hate": [
+                "Spinach",
+                "Garlic",
+                "Onion"
+            ]
+        }
+    },
+    {
+        "NpcId": "Riley",
+        "Dateable": true,
+        "Birthday": "Aut 22",
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "Ruby"
+            ],
+            "Like": [
+                "#cheese",
+                "Amethyst",
+                "Sapphire",
+                "Emerald"
+            ],
+            "Dislike": [
+                "#jam"
+            ],
+            "Hate": [
+                "Kimchi"
+            ]
+        }
+    },
+    {
+        "NpcId": "Vicente",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "FuguKaraage",
+                "Tempura"
+            ],
+            "Like": [
+                "GrilledFish",
+                "FishTaco",
+                "SimmeredSeaBream"
+            ],
+            "Dislike": [
+                "#cake",
+                "#mushroom"
+            ],
+            "Hate": [
+                "MushroomTart"
+            ]
+        }
+    },
+    {
+        "NpcId": "Patrick",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "HolsteinMilkCheese"
+            ],
+            "Like": [
+                "OstrichMayo"
+            ],
+            "Dislike": [
+                "Bread",
+                "BanhMi"
+            ],
+            "Hate": [
+                "#cake"
+            ]
+        }
+    },
+    {
+        "NpcId": "Veronica",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "Items": {
+            "Love": [
+                "DurianCheeseCake"
+            ],
+            "Like": [
+                "Durian",
+                "#cheese"
+            ],
+            "Dislike": [
+                "StirFriedSweetSnails",
+                "Tamagozake",
+                "Sake"
+            ],
+            "Hate": [
+                "SardineFishcake"
+            ]
+        }
+    },
+    {
+        "NpcId": "Dylan",
+        "Dateable": false,
+        "AvailableFromStart": false,
+        "Items": {
+            "Love": [
+                "Beer"
+            ],
+            "Like": [
+                "#wine",
+                "#waterSpecies"
+            ],
+            "Dislike": [
+                "#veggy",
+                "#mayo",
+                "#cheese"
+            ],
+            "Hate": [
+                "#tea"
+            ]
+        }
+    },
+    {
+        "NpcId": "Darius",
+        "Dateable": false,
+        "AvailableFromStart": true,
+        "MeetTownfolkCounterEnabled": false,
+        "Townfolk": false,
+        "Items": {
+            "Love": [
+                "#coffee"
+            ],
+            "Like": [
+                "#wine",
+                "#waterSpecies"
+            ],
+            "Dislike": [
+                "#veggy",
+                "#mayo",
+                "#cheese"
+            ],
+            "Hate": [
+                "#tea"
+            ]
+        }
+    }
+]

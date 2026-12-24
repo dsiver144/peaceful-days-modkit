@@ -1,0 +1,260 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "post_office",
+    "StartPosition": {
+        "X": 18,
+        "Y": 16
+    },
+    "StartDirection": "down",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "post_office",
+            "Comment": "Walk to the counter.",
+            "Position": {
+                "X": 29,
+                "Y": 15
+            },
+            "Direction": "down",
+            "Time": "6:55",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to sit outside the bar.",
+            "Position": {
+                "X": 28,
+                "Y": 65
+            },
+            "Direction": "down",
+            "Time": "17:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather",
+            "MapId": "post_office",
+            "Comment": "Walk to his room.",
+            "Position": {
+                "X": 18,
+                "Y": 16
+            },
+            "Direction": "down",
+            "Time": "17:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_NonMonday",
+            "MapId": "bar",
+            "Comment": "Walk to the bar.",
+            "Position": {
+                "X": 30,
+                "Y": 29
+            },
+            "Direction": "left",
+            "Time": "19:15",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_Monday_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to the lake near his house.",
+            "Position": {
+                "X": 27,
+                "Y": 12
+            },
+            "Direction": "left",
+            "Time": "19:15",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_Monday_BadWeather",
+            "MapId": "post_office",
+            "Comment": "Walk to check his car.",
+            "Position": {
+                "X": 23,
+                "Y": 26
+            },
+            "Direction": "left",
+            "Time": "19:15",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "post_office",
+            "Comment": "Walk back to his room .",
+            "Position": {
+                "X": 18,
+                "Y": 16
+            },
+            "Direction": "down",
+            "Time": "21:25",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "town_center",
+            "Comment": "Walk outdoor to check mail.",
+            "Position": {
+                "X": 44,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "6:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "post_office",
+            "Comment": "Walk to check for his car.",
+            "Position": {
+                "X": 23,
+                "Y": 26
+            },
+            "Direction": "left",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "post_office",
+            "Comment": "Walk back to his work room.",
+            "Position": {
+                "X": 30,
+                "Y": 14
+            },
+            "Direction": "up",
+            "Time": "10:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "restaurant",
+            "Comment": "Walk to the restaurant.",
+            "Position": {
+                "X": 23,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "town_center",
+            "Comment": "Walk to check for his grandfather tomb.",
+            "Position": {
+                "X": 78,
+                "Y": 87
+            },
+            "Direction": "up",
+            "Time": "14:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "town_center",
+            "Comment": "Walk to stand outside the bar.",
+            "Position": {
+                "X": 37,
+                "Y": 64
+            },
+            "Direction": "down",
+            "Time": "16:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "bar",
+            "Comment": "Walk to the bar.",
+            "Position": {
+                "X": 30,
+                "Y": 29
+            },
+            "Direction": "left",
+            "Time": "18:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_7",
+            "MapId": "post_office",
+            "Comment": "Walk back to his home.",
+            "Position": {
+                "X": 18,
+                "Y": 16
+            },
+            "Direction": "down",
+            "Time": "21:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        }
+    ]
+}

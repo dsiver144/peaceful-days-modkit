@@ -1,0 +1,13 @@
+[
+  {
+    "itemId": "SakuraMochi",
+    "textKey": "SakuraMochi",
+    "tags": "cookedFood",
+    "isCooking": true,
+    "cookingPrice": 240,
+    "shipPrice": 240,
+    "shopPrice": 480,
+    "comsumable": "eat",
+    "staminaValue": 220
+  }
+]

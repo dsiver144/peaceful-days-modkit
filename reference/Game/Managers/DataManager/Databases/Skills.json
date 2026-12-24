@@ -1,0 +1,65 @@
+[
+  {
+    "Type": "crafting",
+    "Lv1": 100,
+    "Lv2": 300,
+    "Lv3": 1200,
+    "Lv4": 4200,
+    "Lv5": 12000,
+    "Description": "Tăng kinh nghiệm nhờ chế tạo đồ vật."
+  },
+  {
+    "Type": "farming",
+    "Lv1": 500,
+    "Lv2": 1000,
+    "Lv3": 3500,
+    "Lv4": 10000,
+    "Lv5": 30000,
+    "Description": "Tăng kinh nghiệm nhờ cuốc đất, tưới nước, thu hoạch cây trồng"
+  },
+  {
+    "Type": "ranching",
+    "Lv1": 500,
+    "Lv2": 1000,
+    "Lv3": 5000,
+    "Lv4": 20000,
+    "Lv5": 40000,
+    "Description": "Tăng kinh nghiệm nhờ cho ăn, uống, pet, làm sạch, thu hoạch sản phẩm từ thú nuôi."
+  },
+  {
+    "Type": "foraging",
+    "Lv1": 1000,
+    "Lv2": 5000,
+    "Lv3": 15000,
+    "Lv4": 25000,
+    "Lv5": 50000,
+    "Description": "Tăng kinh nghiệm nhờ thu nhặt item tự nhiên, chặt gỗ, đập đá."
+  },
+  {
+    "Type": "cooking",
+    "Lv1": 80,
+    "Lv2": 160,
+    "Lv3": 320,
+    "Lv4": 640,
+    "Lv5": 1280,
+    "Description": "Tăng kinh nghiệm khi nấu ăn, món ăn càng xịn, exp càng cao."
+  },
+  {
+    "Type": "mining",
+    "Lv1": 600,
+    "Lv2": 2400,
+    "Lv3": 10000,
+    "Lv4": 30000,
+    "Lv5": 50000,
+    "Description": "Tăng kinh nghiệm bằng việc dùng búa đập quặng."
+  },
+  {
+    "Type": "fishing",
+    "Lv1": 200,
+    "Lv2": 800,
+    "Lv3": 3600,
+    "Lv4": 12000,
+    "Lv5": 24000,
+    "Description": "Tăng kinh nghiệm nhờ việc câu cá."
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Jahan",
+      "en": "Jahan",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Jahan",
+      "pt": "Jahan",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Intro",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Hey hey, chào <Pro:chàng,nàng> nông dân trẻ!<Page>Tôi là <Npc:Jahan>, một thương nhân tự do.<Page>Tôi đã đi khăp nơi trên thế giới này để buôn bán và giao lưu với tất cả nền văn hoá khác nhau.<Page>Tôi đã từng tới thị trấn Aurora vào thời hoàn kim của nó.<Page>Tôi thật mừng khi thị trấn đang lấy lại được sức sống vốn có của nó.<Page>Tôi sẽ ghé qua thị trấn vào mỗi thứ 6 hằng tuần để bán những món hàng độc đáo mà tôi mang về từ những chuyến đi của mình.<Page>Hãy ghé qua và xem chúng ở bến tàu nhé!",
+      "en": "Hello young farmer!<Page>I am <Npc:Jahan>, a travelling merchant.<Page>I have traveled all over the world to trade and interact with different cultures.<Page>I once visited Aurora town during its golden age.<Page>I am glad that the town is regaining its vitality.<Page>I will stop by the town every Friday to sell unique items that I bring back from my trips.<Page>Come by and check them out at the dock!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut, jeune <Pro:fermier,fermière> !<Page>Je suis <Npc:Jahan>, marchand itinérant.<Page>Je parcours le monde pour découvrir différentes cultures et ramener des objets uniques.<Page>J'ai connu Aurora durant son âge d'or il y a bien longtemps.<Page>Ça me fait plaisir de voir cette ville retrouver peu à peu sa gloire d'antan.<Page>Je viendrai chaque vendredi pour vendre mes objets.<Page>Passe me voir, je serai installé sur le quai !",
+      "pt": "Olá, jovem fazendeir<pro:o,a> !<Page>Eu sou <Npc:Jahan>, um comerciante viajante cheio de curiosidade pelo mundo.<Page>Visitei muitos países, negociando mercadorias e conhecendo tanto pessoas quanto culturas incríveis.<Page>Já visitei a cidade Aurora em sua era de ouro. Foi uma experiência inesquecível.<Page>Que alegria ver esta cidade renascendo com tanta força.<Page>Vou passar pela cidade toda sexta, trazendo os tesouros únicos das minhas viagens.<Page>Venha até o cais e veja! Sempre trago algo empolgante!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JahanShipArriveCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Tôi phải đi khám phá thị trấn bây giờ đây, hẹn gặp lại sau nhé <Pro:chàng,nàng> nông dân trẻ!",
+      "en": "I have to go explore the town now, see you later young farmer!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je vais me promener un peu en ville maintenant. À plus tard, jeune <Pro:fermier,fermière> !",
+      "pt": "Preciso explorar a cidade agora, até mais, jovem fazendeir<pro:o,a>!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "ShopMessage",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Hey hey!<Page>Chào mừng đến với gian hàng của tôi!<Page>Hãy xem qua những món hàng độc đáo mà tôi mang về từ những chuyến đi của mình nhé!",
+      "en": "Hey hey!<Page>Welcome to my shop!<Page>Take a look at the unique items I bring back from my trips!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Hé hé hé !<Page>Bienvenue dans ma boutique!<Page>Regarde ce que j'ai ramené de mon dernier voyage !",
+      "pt": "Ei, ei! Sempre bom receber uma visita alegre!<Page>Seja bem-vind<Pro:o,a> à minha loja!<Page>Dê uma olhada nas raridades que trago das minhas jornadas!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

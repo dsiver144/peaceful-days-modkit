@@ -1,0 +1,28 @@
+<Project>
+  <!--
+    Every mod project under ModKit/ gets this by itself. It also keeps the game repository's own Directory.Build.props
+    from applying, so a mod builds the same inside the repository and outside it.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- The game's assemblies, to compile against. Never shipped with a mod: the game has its own. -->
+  <ItemGroup>
+    <Reference Include="$(MSBuildThisFileDirectory)libs\*.dll" Private="false" />
+  </ItemGroup>
+
+  <!-- Makes _Ready, _Process and the like work in a mod's own Godot classes, which are to be partial, as in the game. -->
+  <PropertyGroup>
+    <GodotVersion>4.8.0</GodotVersion>
+    <!-- That one is for scripts attached in the Godot editor. -->
+    <GodotDisabledSourceGenerators>ScriptPathAttribute</GodotDisabledSourceGenerators>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Godot.SourceGenerators" Version="$(GodotVersion)" ReferenceOutputAssembly="false" PrivateAssets="all" />
+    <CompilerVisibleProperty Include="GodotDisabledSourceGenerators" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,252 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Nữ Thần Bảo Hộ",
+      "en": "The Guardian Goddess",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "La Déesse Gardienne",
+      "pt": "Deusa Guardiã",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Dlg_Intro2",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Chắc hẳn con đang bối rối tại sao mình lại ở đây đúng không?<Page>Đừng lo, ta sẽ giải thích mọi thứ cho con.",
+      "en": "You must be confused as to why you are here, aren't you?<Page>Do not worry, I will explain everything to you.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu dois te demander ce que tu fais ici...<Page>Ne t'inquiète pas, je vais tout t'expliquer.",
+      "pt": "Você deve estar se perguntando por que está aqui, não é?<Page>Não tema, tudo lhe será revelado.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Dlg_Intro3",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "...<Page>Ta là Nữ Thần Bảo Hộ của vùng đất này, và ta đang tìm kiếm một linh hồn mãnh mẽ để giúp ta chống lại một mối đe doạ lớn sắp diễn ra.<Page>Con chính là người mà ta đang tìm kiếm!",
+      "en": "...<Page>I am the Guardian Goddess of this realm, and I seek a strong soul to aid me against a great looming threat.<Page>You are the one I have been looking for!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Je suis une des gardiennes de ce royaume, et j'ai besoin d'aide pour repousser la menace qui nous guette.<Page>Tu es <Pro:celui,celle> que j'attendais...",
+      "pt": "...<Page>Eu sou a Deusa Guardiã deste reino, e busco uma alma forte para me ajudar diante da ameaça que se aproxima.<Page>Você é quem eu procurava!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Dlg_Intro4",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Thị trấn mà con hướng đến là một cái nôi của các vị thần bảo hộ, những vị thần sinh sống ở đây và bảo vệ vùng đất này từa lâu rồi.<Page>Nhưng giờ đây, con người muốn phá huỷ sự cân bằng của vùng đất này, và ta cần con giúp ta ngăn chặn điều đó.",
+      "en": "The town you are headed for is a cradle of the guardian deities, who have resided here and protected this land for ages.<Page>Yet now, mortals seek to destroy the balance of this realm, and I require your help to stop them.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "La ville où tu te rends s'appelle Aurora. Elle est le berceau des divinités gardiennes qui veillent sur nos contrées depuis la nuit des temps.<Page>Mais depuis peu, un groupe obscur menace l'équilibre de ce royaume... Il faut les arrêter.",
+      "pt": "A cidade para a qual você irá é o berço das deidades guardiãs, que estão presentes e protegem esta terra por eras.<Page>Mas agora, há quem busca destruir o equilíbrio deste reino, e preciso da sua ajuda para detê-los.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Dlg_Intro5",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Con có nghĩ mình có thể đứng lên và bảo vệ vùng đất này không?",
+      "en": "Do you think you can stand up and protect this land?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Penses-tu être assez <Pro:fort,forte> pour protéger ces terres avec moi ?",
+      "pt": "Se sente capaz de erguer-se e proteger essa terra?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Dlg_Intro6",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Tinh thần tốt lắm!<Page><Emo:Normal>Tuy ta chỉ là một linh hồn còn sót lại, nhưng ta sẽ sử dụng chút sức mạnh còn lại của mình để giúp con trong hành trình này.<Page>Sống một cuộc đời có ý nghĩa ở thị trấn Aurora nhé!",
+      "en": "That is the spirit!<Page><Emo:Normal>Though I am only a lingering spirit, I shall use the remainder of my power to guide you on your journey.<Page>Live a purposeful life in Aurora town!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Très bien, je te confie cette mission alors !<Page><Emo:Normal>Je ne suis plus qu'un esprit errant, mais j'emploierai la force qu'il me reste pour te guider.<Page>Je te souhaite d'être <Pro:heureux,heureuse> à Aurora. Puisse cette ville t'apporter la force nécessaire !",
+      "pt": "Conto com você!<Page><Emo:Normal>Embora eu seja apenas um espírito remanescente, usarei o poder que me resta para guiar sua jornada.<Page>Faça sua vida valer na cidade de Aurora!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step9",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "...<Page>Ta cảm nhận được sự giận dữ của nó...<Page>Con có thể giúp ta tiến đến gần nó hơn không?",
+      "en": "...<Page>I can sense its mounting rage...<Page>Can you help me draw closer to it?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Je sens sa colère grandir...<Page>Il faudrait que j'arrive à m'approcher plus près.",
+      "pt": "...<Page>Consigo sentir sua raiva crescente...<Page>Você pode me ajudar a chegar mais perto?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step2",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "...<Page>Con của ta, đến lúc phải dừng lại rồi!",
+      "en": "...<Page>My child, it is time to cease this!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Mon enfant, il est temps d'y mettre fin !",
+      "pt": "...<Page>Criança, é hora de pôr um fim a isso!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step5",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "...<Page>Đúng vậy, ta đã ra đi từ lâu rồi.<Page>Tuy nhiên, linh hồn của ta vẫn còn ở đây để theo dõi các con!",
+      "en": "...<Page>That is correct, I passed on long ago.<Page>Yet, my spirit remains here to watch over you all!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>C'est exact, je me suis éteinte il y a longtemps.<Page>Mais mon esprit est resté ici pour veiller sur vous !",
+      "pt": "...<Page>Tem razão, eu parti há muito tempo.<Page>Porém, meu espírito ainda está aqui para cuidar de todos!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step6",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chúng ta đến đây để giải thoát cho con khỏi sự đau khổ này!",
+      "en": "We are here to free you from this suffering!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Nous sommes ici pour te libérer de tes souffrances !",
+      "pt": "Viemos para te libertar desse sofrimento!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step8",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "...<Page>Tất cả những điều con nói điều đúng!<Page>Ta rất xin lỗi vì phải để con chịu đựng những điều này một mình trong suốt thời gian qua!<Page>Chúng ta có thể chứng minh được rằng không phải con người nào cũng xấu xa!",
+      "en": "...<Page>Everything you say is true!<Page>I am truly sorry that you had to endure this alone for so long!<Page>Together, we can prove that not all mortals are corrupt!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Ce que tu dis est vrai !<Page>Je suis sincèrement désolée que tu aies dû endurer cela si longtemps, sans personne à tes côtés !<Page>Mais je peux te jurer que tous les humains ne sont pas corrompus !",
+      "pt": "...<Page>Tudo o que você está dizendo é verdade!<Page>Sinto muito que você tenha suportado isso por tanto tempo, sem mais ninguém!<Page>Juntos, podemos provar que nem todos os mortais são corruptos!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step15",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ta thật sự rất vui khi lại một lần nữa được gặp lại các con của mình!<Page><Emo:Normal>Ta hi vọng rằng chúng ta sau này có thể một lần nữa sống chung với con người trong hoà bình!<Page><Emo:Happy>Sứ mệnh của ta đến đây là hết rồi!<Page>Hãy sống thật tốt nhé các con của ta!<Page>Ta sẽ luôn dõi theo các con!",
+      "en": "I am truly overjoyed to see my children once again!<Page><Emo:Normal>I hope that one day we may all live in harmony with the mortals once more!<Page><Emo:Happy>My mission here is now complete!<Page>Live well, my children!<Page>I will always watch over you!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je suis tellement heureuse de vous revoir, mes enfants...<Page><Emo:Normal>J'espère qu'un jour, vous pourrez vivre à nouveau en paix avec les mortels.<Page><Emo:Happy>Je sens que ma tâche ici touche à sa fin.<Page>Profitez de la vie, mes enfants.<Page>Je serai toujours près de vous.",
+      "pt": "Estou realmente feliz em ver minhas crianças mais uma vez!<Page><Emo:Normal>Espero que um dia possamos viver em harmonia com os mortais novamente!<Page><Emo:Happy>Minha missão aqui está completa!<Page>Cuidem-se, minhas crianças!<Page>Eu sempre cuidarei de vocês!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "GoddessPerfectionEvent2",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Thật vui vì lại được gặp con lần nữa!<Page><Emo:Normal>Ta rất tự hào về con!<Page>Con không những cứu được vùng đất này mà con giúp thị trấn Aurora phát triển thịnh vượng hơn bao giờ hết!",
+      "en": "It's so good to see you again!<Page><Emo:Normal>I'm so proud of you!<Page>You didn't just save this land. You helped Aurora Town flourish like never before!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je suis si heureuse de te revoir !<Page><Emo:Normal>Je suis très fière de toi !<Page>Tu n'as pas seulement sauvé ces terres. Tu as aidé Aurora Town à retrouver sa gloire d'antan !",
+      "pt": "Que bom te ver novamente.<Page><Emo:Normal>Eu tenho muito orgulho de você!<Page>Você não apenas salvou esta terra. Você ajudou a cidade Aurora a florescer como nunca antes!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "GoddessPerfectionEvent3",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ta gọi con đến đây là để chúc mừng con vì đã hoàn thành xuất sắc nhiệm vụ của mình!<Page>Con giờ đây đã trở thành một vị anh hùng thực thụ!",
+      "en": "I called you here to personally congratulate you for completing your mission with excellence.<Page>You've truly become a real hero!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je t'ai fait venir ici pour te féliciter en personne d'avoir mené ta mission avec succès.<Page>Tu es <Pro:devenu,devenue> <Pro:un,une> véritable <Pro:héros,héroïne> !",
+      "pt": "Eu te trouxe aqui para te parabenizar por cumprir sua missão com excelência.<Page>Você se tornou uma verdadeira lenda!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "GoddessPerfectionEvent4",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Từ nay về sau ta sẽ không còn phải lo lắng về việc phải bảo vệ vùng đất này nữa.<Page>Ta sẽ giao lại trách nhiệm này cho con.<Page>Một lần nữa, hãy sống một cuộc đời thật ý nghĩa ở thị trấn Aurora nhé!",
+      "en": "From now on, I no longer have to worry about protecting this land.<Page>I'm entrusting that duty to you.<Page>Once again, live a life full of meaning here in Aurora Town!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Désormais, je n'ai plus à me soucier de protéger ces terres toute seule.<Page>Je te confie cette mission.<Page>Encore une fois, je te souhaite une longue et heureuse vie à Aurora !",
+      "pt": "De agora em diante, não preciso mais me preocupar em proteger esta terra.<Page>Eu deixo esse dever nas suas mãos.<Page>Mais uma vez, faça sua vida valer aqui na cidade de Aurora!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

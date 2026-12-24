@@ -1,0 +1,328 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "charles_family_house",
+    "StartPosition": {
+        "X": 16,
+        "Y": 9
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_OddDay_0_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk outsite her home and sit on the chair.",
+            "Position": {
+                "X": 93,
+                "Y": 26
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_0_BadWeather",
+            "MapId": "charles_family_house",
+            "Comment": "Stay at home with Evan, Oliva.",
+            "Position": {
+                "X": 30,
+                "Y": 18
+            },
+            "Direction": "right",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Evan",
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_1",
+            "MapId": "grocery_store",
+            "Comment": "Go to grocery store with her daughter.",
+            "Position": {
+                "X": 28,
+                "Y": 21
+            },
+            "Direction": "up",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_1_NonTuesday",
+            "MapId": "restaurant",
+            "Comment": "Go to restaurant with her daughter.",
+            "Position": {
+                "X": 28,
+                "Y": 23
+            },
+            "Direction": "left",
+            "Time": "11:15",
+            "Weather": "any",
+            "Weekdays": [
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_1_Tuesday_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Go to town south with her daughter.",
+            "Position": {
+                "X": 98,
+                "Y": 104
+            },
+            "Direction": "down",
+            "Time": "13:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_1_Tuesday_BadWeather",
+            "MapId": "town_hall",
+            "Comment": "Go to town hall with her daughter.",
+            "Position": {
+                "X": 25,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "13:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_2_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Go to town square.",
+            "Position": {
+                "X": 77,
+                "Y": 65
+            },
+            "Direction": "down",
+            "Time": "17:40",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_2_BadWeather",
+            "MapId": "charles_family_house",
+            "Comment": "Watch Tv with her daughter.",
+            "Position": {
+                "X": 33,
+                "Y": 18
+            },
+            "Direction": "left",
+            "Time": "17:40",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Olivia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_3",
+            "MapId": "charles_family_house",
+            "Comment": "Go to bed.",
+            "Position": {
+                "X": 17,
+                "Y": 10
+            },
+            "Direction": "up",
+            "Time": "21:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_0_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to town square.",
+            "Position": {
+                "X": 62,
+                "Y": 65
+            },
+            "Direction": "up",
+            "Time": "6:15",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Olivia"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_1_Badweather",
+            "MapId": "charles_family_house",
+            "Comment": "Stay at home with Evan, Mia.",
+            "Position": {
+                "X": 30,
+                "Y": 18
+            },
+            "Direction": "right",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Evan",
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_1",
+            "MapId": "livestock_shop",
+            "Comment": "Walk to livestock store.",
+            "Position": {
+                "X": 17,
+                "Y": 20
+            },
+            "Direction": "up",
+            "Time": "8:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_2",
+            "MapId": "restaurant",
+            "Comment": "Walk to restaurant.",
+            "Position": {
+                "X": 28,
+                "Y": 23
+            },
+            "Direction": "left",
+            "Time": "11:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_3",
+            "MapId": "town_center",
+            "Comment": "Walk to the lake near entrance of town.",
+            "Position": {
+                "X": 16,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "14:15",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_4",
+            "MapId": "charles_family_house",
+            "Comment": "Walk back to home to watch TV.",
+            "Position": {
+                "X": 33,
+                "Y": 18
+            },
+            "Direction": "left",
+            "Time": "17:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Mia"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_5",
+            "MapId": "charles_family_house",
+            "Comment": "Walk back to her room.",
+            "Position": {
+                "X": 15,
+                "Y": 10
+            },
+            "Direction": "up",
+            "Time": "20:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        }
+    ]
+}

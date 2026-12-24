@@ -1,0 +1,268 @@
+{
+    "StartMapId": "restaurant",
+    "StartPosition": {
+        "X": 14,
+        "Y": 22
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0_NonInnFixed",
+            "MapId": "restaurant",
+            "Comment": "Walk to restaurant counter.",
+            "Position": {
+                "X": 17,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "7:20",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_0_InnFixed",
+            "MapId": "restaurant_f2",
+            "Comment": "Walk to inn counter.",
+            "Position": {
+                "X": 25,
+                "Y": 18
+            },
+            "Direction": "down",
+            "Time": "7:20",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ],
+            "FlagsRequired": [
+                "InnFixed"
+            ],
+            "Priority": 1
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk outside to sit with her husband.",
+            "Position": {
+                "X": 32,
+                "Y": 42
+            },
+            "Direction": "down",
+            "Time": "20:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather",
+            "MapId": "restaurant",
+            "Comment": "Walk to the kitchen to help her husband.",
+            "Position": {
+                "X": 9,
+                "Y": 13
+            },
+            "Direction": "left",
+            "Time": "20:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2",
+            "MapId": "restaurant",
+            "Comment": "Walk back to her room.",
+            "Position": {
+                "X": 32,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "21:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "restaurant",
+            "Comment": "She walk to kitchen.",
+            "Position": {
+                "X": 9,
+                "Y": 13
+            },
+            "Direction": "left",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "grocery_store",
+            "Comment": "She walk to grocery store.",
+            "Position": {
+                "X": 20,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "8:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "She walk back to home to prepare lunch.",
+            "Position": {
+                "X": 11,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "10:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "restaurant",
+            "Comment": "Have lunch with her family.",
+            "Position": {
+                "X": 21,
+                "Y": 24
+            },
+            "Direction": "right",
+            "Time": "12:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to the lighthouse to meet Sophie.",
+            "Position": {
+                "X": 63,
+                "Y": 99
+            },
+            "Direction": "down",
+            "Time": "13:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4_BadWeather_NonInnFixed",
+            "MapId": "restaurant",
+            "Comment": "Walk to the counter to meet Sophie.",
+            "Position": {
+                "X": 17,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "13:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4_BadWeather_InnFixed",
+            "MapId": "restaurant_f2",
+            "Comment": "Walk to the inn counter to meet Sophie.",
+            "Position": {
+                "X": 25,
+                "Y": 18
+            },
+            "Direction": "down",
+            "Time": "13:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday"
+            ],
+            "FlagsRequired": [
+                "InnFixed"
+            ],
+            "Priority": 1
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "restaurant",
+            "Comment": "Walk back to her kitchen.",
+            "Position": {
+                "X": 17,
+                "Y": 13
+            },
+            "Direction": "left",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "bar",
+            "Comment": "Walk to the bar to enjoy the night.",
+            "Position": {
+                "X": 25,
+                "Y": 27
+            },
+            "Direction": "up",
+            "Time": "18:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_7",
+            "MapId": "restaurant",
+            "Comment": "Walk back to her room.",
+            "Position": {
+                "X": 14,
+                "Y": 22
+            }, 
+            "Direction": "up",
+            "Time": "22:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        }
+    ]
+}

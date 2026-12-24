@@ -1,0 +1,150 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Antony",
+      "en": "Antony",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Antony",
+      "pt": "Antony",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "WhackAMoleTentIntro",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào khách hàng!<Page>Tôi là <Npc:Antony>!<Page>Tôi phụ trách khu vực trò chơi Đập Chuột Chũi ở hội chợ này!<Page>Hãy đến đây nếu bạn muốn chơi trò chơi nhé!",
+      "en": "Hello there!<Page>I am <Npc:Antony>!<Page>I run the Whack-A-Mole booth at this festival.<Page>Come on over if you'd like to play!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut ! Moi, c'est <Npc:Antony> !<Page>Je m'occupe du stand de Tape-Taupe pendant le festival.<Page>Viens faire une partie, tu vas voir, c'est amusant !",
+      "pt": "Olá, bem-vind<Pro:o,a>!<Page>Eu sou o <Npc:Antony>!<Page>Eu sou o responsável pelo estande do jogo Acerte a Toupeira aqui no festival.<Page>Se quiser jogar, é só vir!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "WhackAMoleTentAsk",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Mỗi lượt chơi sẽ tốn 800G. Với mỗi con chuột chũi bạn đập được, bạn sẽ nhận được 1 Token!<Page>Có muốn thử sức không?",
+      "en": "Each round costs 800G. For every mole you whack, you'll earn 1 Token!<Page>Do you want to give it a try?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Chaque manche coûte 800G. Pour chaque taupe que tu touches, tu gagnes 1 jeton !<Page>Alors, tu veux tenter ta chance ?",
+      "pt": "Cada rodada tem o custo de 800G. Toda vez que acertar uma toupeira, você ganhará 1 ficha!<Page>Quer experimentar?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "WhackAMoleTentAccepted",
+    "lang": {
+      "vn": "Tuyệt!<Page>Hãy chuẩn bị tinh thần nhé!<Page>Trò chơi sẽ bắt đầu ngay bây giờ!",
+      "en": "Great!<Page>Get ready!<Page>Let's see how many you can hit, starting now!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Parfait !<Page>Prépare-toi !<Page>Voyons combien tu peux en toucher... c'est parti !",
+      "pt": "Ótimo!<Page>Prepare-se!<Page>Quero ver quantas toupeiras você acerta. Começando de agora!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "WhackAMoleTentResult",
+    "lang": {
+      "vn": "Bạn đã đập được {0} con chuột chũi!<Page>Đây là số Token bạn nhận được, cảm ơn bạn đã tham gia!",
+      "en": "Well done! You managed to strike {0} mole(s)!<Page>These Tokens are yours, thanks for joining in!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bravo ! Tu as réussi à toucher {0} taupe(s) !<Page>Tiens, voilà tes jetons. Merci d'avoir joué !",
+      "pt": "Bom trabalho! Você acertou as toupeiras o seguinte número de vezes: {0}!<Page>Aqui estão suas fichas. Obrigado por participar!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "WhackAMoleTentNotEnoughMoney",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Có vẻ như bạn không có đủ vàng cho một lượt chơi!<Page>Hãy kiếm thêm tiền và quay lại sau nhé!",
+      "en": "Ah, seems you're short on gold, my friend!<Page>Save up and try again soon!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ah, mince... on dirait que tu n'as pas assez d'or sur toi.<Page>Reviens me voir quand tu en auras un peu plus !",
+      "pt": "Poxa vida... parece que te faltam alguns trocados!<Page>Guarde um pouco e venha tentar em breve!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "WhackAMoleTentDontHitAnyMoles",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn không đập được con chuột chũi nào!<Page>Thật khó thể tin được...<Page>Hãy thử lại lần nữa nhé!",
+      "en": "Not a single one?<Page>That's surprising!<Page>Give it another go!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu n'en a pas touché une seule ?<Page>Haha, il faut bien un début à tout !<Page>Allez, retente ta chance !",
+      "pt": "Nem umazinha?<Page>Isso é inesperado!<Page>Tente outra vez!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Thị trấn này thật tuyệt vời!<Page>Tôi rất thích không khí ở đây.<Page>Nhất định tôi sẽ quay lại lần nữa.",
+      "en": "This town is wonderful!<Page>I really like the atmosphere here.<Page>I'll definitely come back here one day.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'adore cette ville !<Page>Il y a une super ambiance ici.<Page>Je m'y installerai peut-être définitivement un jour.",
+      "pt": "Esta cidade é maravilhosa!<Page>Eu realmente amo a atmosfera aqui.<Page>Eu certamente voltarei algum dia.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Tôi có thứ này dành cho bạn đây!<Page>Xin hãy nhận lấy nó nhé!",
+      "en": "I have something for you!<Page>Please accept it!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Tiens, j'ai un petit quelque chose pour toi.<Page>Allez, prends-le !",
+      "pt": "Tenho algo para te dar!<Page>Por favor, aceite!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

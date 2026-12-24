@@ -1,0 +1,86 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Mẹ Của Jason",
+      "en": "Jason's Mom",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Mère de Jason",
+      "pt": "Mãe do Jason",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent3_3",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Con trai à, xin con hãy trở về nhà đi.<Page><Emo:Sad>Chúng ta thật sự rất nhớ con.",
+      "en": "My son, please come home!<Page><Emo:Sad>We really miss you.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Oui, rentre à la maison, s'il te plaît Jason !<Page><Emo:Sad>Tu nous manques tellement.",
+      "pt": "Filho, por favor, volte pra casa!<Page><Emo:Sad>Nós realmente sentimos sua falta.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent3_12",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Khi nào có thời gian nhớ về thăm bố mẹ nhé con trai!",
+      "en": "When you have time, remember to visit us, my son!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Quand tu auras un peu de temps, n'oublie pas de venir nous rendre visite, Jason !",
+      "pt": "Quando puder, lembre-se de nos visitar, filho!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ồ, là cháu đấy à, <P>?<Page>Cảm ơn vì đã chăm sóc <Npc:Jason> nhé!<Page><Emo:Sad>Ta muốn được ở đây lâu dài nhưng mà công việc của ta không cho phép...",
+      "en": "Oh, is that you, <P>?<Page>Thank you for taking care of <Npc:Jason>!<Page><Emo:Sad>I want to stay here for a long time, but my work doesn't allow me to...",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Oh, c'est toi, <P> ?<Page>Merci de prendre soin de <Npc:Jason> !<Page><Emo:Sad>J'aimerais rester ici plus longtemps, mais mon travail ne me le permet pas...",
+      "pt": "Ah, é você, <P>?<Page>Obrigado pela atenção com o <Npc:Jason>!<Page><Emo:Sad>Eu queria ficar aqui por mais tempo, mas meu trabalho não permite...",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ta có một chút quà nhỏ dành cho cháu đây!<Page>Hãy nhận lấy nó nhé!",
+      "en": "I have a small gift for you!<Page>Please accept it!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'ai un petit cadeau pour toi !<Page>Je t'en prie, accepte-le !",
+      "pt": "Tenho um pequeno presente pra você!<Page>Por favor, aceite!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

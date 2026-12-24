@@ -1,0 +1,577 @@
+[
+    {
+        "Id": "controls_tutorial",
+        "Icon": "res://Game/Assets/Image/System/ControlsIcon.png",
+        "TitleKey": "Lb_Option_Controls",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Controls_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "ControlsPage0"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "encyclopedia",
+        "Unlocked": true,
+        "Icon": "res://Game/Assets/Image/Items/Textures/Encyclopedia.png",
+        "TitleKey": "HowToPlay_Encyclopedia",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Encyclopedia_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "EncyclopediaPage0"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "crafting_recipe_tutorial",
+        "Icon": "res://Game/Assets/Image/Items/Textures/MinerPotionPlusRecipe.png",
+        "TitleKey": "HowToPlay_Crafting",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Crafting_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "ControlsPage0"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "toolbar_tutorial",
+        "Icon": "res://Game/Assets/Image/Items/Textures/BagUpgrade.png",
+        "TitleKey": "HowToPlay_ToolBar_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_ToolBar_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "ToolBar"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "foraging_tutorial",
+        "Icon": "res://Game/Assets/Image/GameplayUI/PlayerSkillHud/SkillTypeIcons/foraging.png",
+        "TitleKey": "HowToPlay_Foraging_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Foraging_Page0_Content0"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "Foraging0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Foraging_Page0_Content1"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "Foraging1"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "quality_shrine_tutorial",
+        "Icon": "res://Game/Assets/Image/Items/Textures/QualityShrine.png",
+        "TitleKey": "HowToPlay_QualityShrine_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_QualityShrine_Page0_Content0"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "QualityShrinePage0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_QualityShrine_Page0_Content1"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "QualityShrinePage0_1"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_QualityShrine_Page0_Content2"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "farming_tutorial",
+        "Icon": "res://Game/Assets/Image/GameplayUI/PlayerSkillHud/SkillTypeIcons/farming.png",
+        "TitleKey": "HowToPlay_Farming_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Farming_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FarmingPage0"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Farming_Page1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FarmingPage1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Farming_Page2_0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FarmingPage2_0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Farming_Page2_1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FarmingPage2_1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Farming_Page3_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FarmingPage3"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Farming_Page4_0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FarmingPage4"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Farming_Page4_1_Content"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "sprinkler_tutorial",
+        "Icon": "res://Game/Assets/Image/Items/Textures/Sprinkler.png",
+        "TitleKey": "HowToPlay_Sprinkler_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Sprinkler_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "SprinklerPage0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Sprinkler_Page0_Content2"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "SprinklerPage0_1"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Sprinkler_Page0_Content3"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "SprinklerPage0_2"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "fishing_tutorial",
+        "Icon": "res://Game/Assets/Image/GameplayUI/PlayerSkillHud/SkillTypeIcons/fishing.png",
+        "TitleKey": "HowToPlay_Fishing_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fishing_Page0_0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FishingPage0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fishing_Page0_1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FishingPage0_1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fishing_Page1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FishingPage1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fishing_Page2_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FishingPage2"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fishing_Page3_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "FishingPage3"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "raising_livestock_tutorial",
+        "Icon": "res://Game/Assets/Image/GameplayUI/PlayerSkillHud/SkillTypeIcons/ranching.png",
+        "TitleKey": "HowToPlay_RaisingLivestock_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage0"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page1_0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage1_0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page1_1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage1_1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page2_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage2_0"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage2_1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page3_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage3"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page4_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage4"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page5_0_Content"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page5_1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage5_0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page5_2_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage5_1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page6_0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage6_0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page6_1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage6_1"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RaisingLivestock_Page6_2_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RaisingLivestockPage6_2"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "helping_drone_tutorial",
+        "Wip": true,
+        "Icon": "res://Game/Assets/Image/Items/Textures/HelpingDrone.png",
+        "TitleKey": "HowToPlay_HelpingDrone_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_HelpingDrone_Page0_Content"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_HelpingDrone_Page0_Content2"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_HelpingDrone_Page0_Content3"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "mining_robot_tutorial",
+        "Icon": "res://Game/Assets/Image/Items/Textures/MiningRobot.png",
+        "TitleKey": "HowToPlay_MiningRobot_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_MiningRobot_Page0_Content"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_MiningRobot_Page0_Content2"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "tracking_tutorial",
+        "Icon": "res://Game/Assets/Image/GameplayUI/TimeHud/MapIcon.png",
+        "TitleKey": "HowToPlay_Tracking_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_TrackingSystem_Page0_Content0"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "TrackingPage0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_TrackingSystem_Page0_Content1"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "TrackingPage1"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_TrackingSystem_Page0_Content2"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "TrackingPage2"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "fireplace_tutorial",
+        "Icon": "res://Game/Assets/Image/Items/Textures/HouseFireplace.png",
+        "TitleKey": "HowToPlay_Fireplace_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fireplace_Page0_Content"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fireplace_Page0_Content2"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "Fireplace0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_Fireplace_Page0_Content3"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "Id": "latex_harvesting_tutorial",
+        "Icon": "res://Game/Assets/Image/Items/Textures/LatexHarvestKit.png",
+        "TitleKey": "HowToPlay_LatexHarvestKit_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_LatexHarvestKit_Content0"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "LatexHarvestKit0"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_LatexHarvestKit_Content1"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "LatexHarvestKit1"
+                    }
+                ]
+            }
+        ]
+    }
+]

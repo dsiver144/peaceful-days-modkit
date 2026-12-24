@@ -1,0 +1,222 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Gabriel",
+      "en": "Gabriel",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Gabriel",
+      "pt": "Gabriel",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step0",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta khá khen vì ngươi đã tìm được chỗ này đấy!",
+      "en": "I'm surprised you found this place.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je suis surpris que tu aies trouvé cet endroit.",
+      "pt": "É surpreendente que tenha chegado até aqui.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Dù cho ta đã chi một số tiền lớn để xây dựng một nơi bảo mật như thế này, nhưng ta vẫn không thể ngăn cản được những kẻ như ngươi.",
+      "en": "Even after spending a fortune to build such a secure place, I still can't keep out the likes of you.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Malgré la fortune que j'ai dépensée pour sécuriser cet endroit, je n'arrive toujours pas à tenir des gens comme toi à l'écart.",
+      "pt": "Mesmo depois de gastar uma fortuna para construir um lugar tão seguro, ainda não consigo barrar alguém como você.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step2",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Nhưng không sao cả!<Page>Ngươi đến đây cũng chỉ là để chứng kiến những gì ta sắp làm tiếp theo thôi!",
+      "en": "But it doesn't matter!<Page>You're only here to witness what I'm about to do next!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Peu importe !<Page>Maintenant que tu es là, tu vas pouvoir assister à la concrétisation de mes plans !",
+      "pt": "Mas, isso não tem importância!<Page>Você só está aqui para assistir ao que vou fazer!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step3",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Hãy nhìn sinh vật tuyệt vời này đi!<Page>Nó sẽ là một công cụ hoàn hảo để ta có thể thực hiện những kế hoạch của mình mà không bị ai ngăn cản!<Page>Ngay cả chính phủ cũng sẽ không làm gì được ta!<Page><Emo:Smile>Ta sẽ thống trị thế giới này!",
+      "en": "Behold this magnificent creature!<Page>It will be the perfect instrument for me to carry out my plans without interference!<Page>Not even the government will be able to stop me!<Page><Emo:Smile>I will rule this world!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Admire cette magnifique créature !<Page>Grâce à elle je vais prendre le pouvoir !<Page>Personne ne pourra m'arrêter !<Page><Emo:Smile>Je régnerai bientôt sur ce monde !",
+      "pt": "Veja esta criatura magnífica!<Page>É a ferramenta ideal para cumprir meus planos sem interferência!<Page>Nem mesmo o governo será capaz de me deter!<Page><Emo:Smile>Eu dominarei este mundo!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step4",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Giờ hãy xem ta sẽ làm gì với nó nhé!",
+      "en": "Now, watch what I do with it!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Maintenant, tais-toi et regarde !",
+      "pt": "Agora, veja o que vou fazer com isso!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step5",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Hỡi sinh vật huyền bí kia! Hãy nghe lệnh ta!<Page>Trừng phạt những kẻ dám xâm phạm vào nơi này!",
+      "en": "Oi mysterious creature! Heed my command!<Page>Punish all those who dare intrude upon this place!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Hé, mystérieuse créature ! Obéis à mes ordres !<Page>Punis tous ceux qui ont osé s'introduire ici !",
+      "pt": "Ouça, ó criatura misteriosa! Preste atenção e obedeça ao meu comando!<Page>Destrua todos aqueles que ousarem invadir este lugar!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step6",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ughh... <Page>Có vẻ như ta đã không lường trước được điều này...<Page>Đáng lẻ ra ngươi phải phục tùng ta chứ!",
+      "en": "Ughh... <Page>It seems I didn't account for this...<Page>You were supposed to obey me!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Heuuu...<Page>C'était pas prévu ça...<Page>Tu étais censée m'obéir !!!",
+      "pt": "Argh... <Page>Parece que eu não levei isso em conta...<Page>Você devia me obedecer!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step7",
+    "dailyDialogue": false,
+    "emotion": "Angry",
+    "lang": {
+      "vn": "Tất cả là tại ngươi!<Page>Trước giờ nó chưa bao giờ phản bội ta!<Page>Sự xuất hiện của ngươi đã làm hỏng mọi thứ!<Page>Ngươi sẽ phải trả giá cho điều này!",
+      "en": "This is all your fault!<Page>It never betrayed me before!<Page>Your presence has ruined everything!<Page>You will pay for this!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tout est de ta faute !<Page>Elle ne m'avait jamais trahi avant !<Page>Tu as ruiné mes plans !<Page>Tu vas le payer !",
+      "pt": "Isso é tudo culpa sua!<Page>Ele nunca me traiu antes!<Page>Você estragou tudo ao aparecer!<Page>Você vai pagar por isso!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpFinalCutscene_Step8",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ngươi hãy mau chóng làm gì đi, không thì chúng ta sẽ chết hết!",
+      "en": "Do something, quickly! Or we're all going to die!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Fais quelque chose, vite ! Sinon on va tous mourir !",
+      "pt": "Rápido! Faça algo ou vamos morrer! NÓS VAMOS MORRER!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step27",
+    "dailyDialogue": false,
+    "emotion": "Angry",
+    "lang": {
+      "vn": "Rồi các ngươi sẽ phải trả giá!!!!<Page>Bỏ tay bẩn thỉu của các ngươi ra khỏi ta!",
+      "en": "You will all pay for this!!!!<Page>Get your filthy hands off me!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Vous allez tous payer pour ça !!!!<Page>Ôtez vos sales pattes de moi !",
+      "pt": "Você vai pagar por isso!!!!<Page>Tire essas mãos imundas de mim!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RobertAndGabrielCutscene_Step2",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta không thèm đôi co với ngươi nữa!<Page>Thứ mà ta tước đoạt đầu tiên khi có sức mạnh chính là chiếc ghế thị trưởng của ngươi!<Page>Ta sẽ biến thị trấn nơi này thành một nơi chỉ phục vụ cho những hoạt động của Radiant Corporation!",
+      "en": "I won't waste any more breath on you!<Page>The very first thing I'll seize once I have power is your Mayor's seat!<Page>I'll turn this town into a place that only serves the interests of the Radiant Corporation!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je ne perdrais pas une minute de plus à discuter avec toi !<Page>Une fois le pouvoir en ma possession, je prendrai ta place de Maire !<Page>J'asservirai cette ville au service de la Radiant Corporation !<Page>Tout le monde m'obéira !",
+      "pt": "Não vou desperdiçar mais uma palavra com você!<Page>A primeira coisa que tomarei quando tiver poder será o cargo do seu prefeito!<Page>Vou fazer desta cidade um lugar que sirva apenas aos interesses da Corporação Radiante!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RobertAndGabrielCutscene_Step4",
+    "dailyDialogue": false,
+    "emotion": "Angry",
+    "lang": {
+      "vn": "Đi thôi, <Npc:Darius>!<Page>Không nên dây dưa với những kẻ như vậy thêm chút nào nữa!",
+      "en": "Let's go, <Npc:Darius>!<Page>We shouldn't waste another moment on the likes of them!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "On s'en va, <Npc:Darius> !<Page>Ne perdons pas une seconde de plus avec ces gens-là !",
+      "pt": "Vamos, <Npc:Darius>!<Page>Não devemos nos misturar com essa gentalha!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

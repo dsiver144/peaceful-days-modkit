@@ -1,0 +1,137 @@
+[
+    {
+        "BuildingId": "PostOffice",
+        "DisplayTextKey": "Map_PostOffice",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            8
+        ]
+    },
+    {
+        "BuildingId": "CarpenterShop",
+        "DisplayTextKey": "Map_CarpenterShop",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            5
+        ]
+    },
+    {
+        "BuildingId": "BlacksmithShop",
+        "DisplayTextKey": "Map_BlacksmithShop",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            6
+        ]
+    },
+    {
+        "BuildingId": "GroceryStore",
+        "DisplayTextKey": "Map_GroceryStore",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            4
+        ]
+    },
+    {
+        "BuildingId": "TownHall",
+        "DisplayTextKey": "Map_TownHall_F1",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            7,
+            8
+        ]
+    },
+    {
+        "BuildingId": "Clinic",
+        "DisplayTextKey": "Map_Clinic",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": []
+    },
+    {
+        "BuildingId": "Restaurant",
+        "DisplayTextKey": "Map_Restaurant",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            3
+        ]
+    },
+    {
+        "BuildingId": "SaplingShop",
+        "DisplayTextKey": "Map_SaplingShop",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            7,
+            8
+        ]
+    },
+    {
+        "BuildingId": "Bar",
+        "DisplayTextKey": "Map_MoonlightBar",
+        "OpenTime": 18,
+        "CloseTime": 22,
+        "CloseWeekdays": [
+            2
+        ]
+    },
+    {
+        "BuildingId": "LivestockShop",
+        "DisplayTextKey": "Map_LivestockShop",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            7
+        ]
+    },
+    {
+        "BuildingId": "FishingShop",
+        "DisplayTextKey": "Map_FishingShop",
+        "OpenTime": 8,
+        "CloseTime": 17,
+        "CloseWeekdays": [
+            7,
+            8
+        ]
+    },
+    {
+        "BuildingId": "Mine",
+        "DisplayTextKey": "Map_MineTopFloor",
+        "NonShop": true
+    },
+    {
+        "BuildingId": "PublicBath",
+        "DisplayTextKey": "Lb_PublicBath",
+        "NonShop": true
+    },
+    {
+        "BuildingId": "Powerplant",
+        "DisplayTextKey": "Map_PowerPlant",
+        "NonShop": true
+    },
+    {
+        "BuildingId": "CharlesFamilyHouse",
+        "DisplayTextKey": "Map_CharlesFamilyHouse",
+        "NonShop": true
+    },
+    {
+        "BuildingId": "YourHouse",
+        "DisplayTextKey": "Map_PlayerHome",
+        "NonShop": true
+    },
+    {
+        "BuildingId": "NoraHouse",
+        "DisplayTextKey": "Map_NoraHouse",
+        "NonShop": true
+    },
+    {
+        "BuildingId": "Lighthouse",
+        "DisplayTextKey": "Map_Lighthouse",
+        "NonShop": true
+    }
+]

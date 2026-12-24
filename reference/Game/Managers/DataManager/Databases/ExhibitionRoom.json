@@ -1,0 +1,342 @@
+[
+  {
+    "ItemId": "Sunflower",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Carrot",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Strawberry",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Wheat",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Rice",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Corn",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Pumpkin",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "SweetPotato",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Cauliflower",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "Parnip",
+    "Category": "farming"
+  },
+  {
+    "ItemId": "ChickenEgg",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "CowMilk",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "SheepWool",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "GoatMilk",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "ChickenMayo",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "Cheese",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "SheepYarnBall",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "GoatMilkCheese",
+    "Category": "ranching"
+  },
+  {
+    "ItemId": "StorkEgg",
+    "Category": "ranching",
+    "Rare": true
+  },
+  {
+    "ItemId": "OstrichEgg",
+    "Category": "ranching",
+    "Rare": true
+  },
+  {
+    "ItemId": "SakuraBlossom",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Peppermint",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Acorn",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "GreenHerb",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Bluebell",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Lavender",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Gooseberry",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Jasmine",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Scallion",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Crocus",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Snowdrop",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Daffodil",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Morel",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "StrawMushroom",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Chaterelle",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "SpiralShell",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Geoduck",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "SeaUrchin",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "WildHoney",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Clover",
+    "Category": "foraging"
+  },
+  {
+    "ItemId": "Smelt",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Anchovy",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Perch",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Catfish",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Carp",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Salmon",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "BlueTilapia",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Tuna",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Octopus",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Eel",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Mackerel",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Sweetfish",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "SeaBream",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "MantaRay",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Frog",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Oarfish",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "CrucianCarp",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Snakehead",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Dace",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "StoneCrab",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Amberjack",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "FishEggs",
+    "Category": "fishing"
+  },
+  {
+    "ItemId": "Quartz",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Limestone",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Cobblestone",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Amethyst",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Porcini",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "CopperOre",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "SilverOre",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "PlatinumOre",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "GoldOre",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Topaz",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Ruby",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Emerald",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Sapphire",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Jade",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Trilobite",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Ammonite",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Paradoxides",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Moonstone",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "Diamond",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "AuroraCrystal",
+    "Category": "mining"
+  },
+  {
+    "ItemId": "AncientRelic",
+    "Category": "mining",
+    "Rare": true
+  },
+  {
+    "ItemId": "Pearl",
+    "Category": "special",
+    "Rare": true
+  }
+]

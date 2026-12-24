@@ -1,0 +1,86 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Karlie",
+      "en": "Karlie",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Karlie",
+      "pt": "Karlie",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FourSeasonsFair_Greeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Anh trai tôi có một gian hàng ở đây, anh ấy lúc nào cũng cố gắng rất nhiều vì hội chợ này!",
+      "en": "My brother's got a stall here. He always puts so much effort into this fair!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Mon frère tient un stand ici. Il se donne toujours à fond pour cette foire !",
+      "pt": "Meu irmão tem uma barraca aqui. Ele sempre se esforça tanto nessa feira!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Animal_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Tôi thấy khá vui khi tham gia một cuộc thi ở một thị trấn tuyệt vời như thế này!",
+      "en": "I'm really happy to be taking part in a contest in such a wonderful town!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je suis contente de participer au concours dans une si belle ville !",
+      "pt": "Estou muito feliz por estar participando de um concurso em uma cidade tão maravilhosa!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Sự yên tĩnh ở đây khiến tôi cảm thấy... buồn ngủ.<Page>Tôi nghĩ rằng mình sẽ tận dụng thời gian này để nghỉ ngơi một chút.",
+      "en": "The tranquility here makes me feel... sleepy.<Page>I think I'll take this time to rest a bit.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "C'est tellement calme ici, que ça me donne... sommeil.<Page>Je crois que je vais en profiter pour me reposer un peu.",
+      "pt": "A tranquilidade daqui me deixa tão... relaxada.<Page>Acho que vou aproveitar essa tranquilidade para descansar um pouco.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "À, tôi có món này cho cậu đây! Hãy nhận lấy nhé!",
+      "en": "Oh, I have something for you! Please accept it!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'ai quelque chose pour toi... Tiens !",
+      "pt": "Ah, tenho algo para te dar! Por favor, aceite!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

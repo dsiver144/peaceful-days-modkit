@@ -1,0 +1,64 @@
+{
+    "Categories": [
+        {
+            "CategoryId": "farming",
+            "Rewards": [
+                {
+                    "ItemId": "SpeedGrowerPlusRecipe",
+                    "Quantity": 1
+                }
+            ]
+        },
+        {
+            "CategoryId": "ranching",
+            "Rewards": [
+                {
+                    "ItemId": "",
+                    "Quantity": 1
+                }
+            ]
+        },
+        {
+            "CategoryId": "foraging",
+            "Rewards": [
+                {
+                    "ItemId": "",
+                    "Quantity": 1
+                }
+            ]
+        },
+        {
+            "CategoryId": "mining",
+            "Rewards": [
+                {
+                    "ItemId": "",
+                    "Quantity": 1
+                }
+            ]
+        },
+        {
+            "CategoryId": "fishing",
+            "Rewards": [
+                {
+                    "ItemId": "",
+                    "Quantity": 1
+                }
+            ]
+        },
+        {
+            "CategoryId": "special",
+            "Rewards": [
+                {
+                    "ItemId": "",
+                    "Quantity": 1
+                }
+            ]
+        }
+    ],
+    "FinalRewards": [
+        {
+            "ItemId": "ItemFinder",
+            "Quantity": 1
+        }
+    ]
+}

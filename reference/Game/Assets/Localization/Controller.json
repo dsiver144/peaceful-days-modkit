@@ -1,0 +1,650 @@
+{
+  "name": "Controller Loc",
+  "data": [
+    {
+      "key": "Lb_MapGroup_Field",
+      "lang": {
+        "vn": "Gameplay",
+        "en": "Gameplay",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Gameplay",
+        "pt": "Jogabilidade",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MapGroup_Menu",
+      "lang": {
+        "vn": "Menu",
+        "en": "Menu",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Menu",
+        "pt": "Menu",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MapGroup_Container",
+      "lang": {
+        "vn": "Túi Đồ / Rương",
+        "en": "Inventory Controls",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Commandes de l'inventaire",
+        "pt": "Menu de armazenamento",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_MapGroup_Keybind",
+      "lang": {
+        "vn": "Cài Đặt Phím",
+        "en": "Key Bindings",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Attribution des touches",
+        "pt": "Menu de configuração de teclas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_up",
+      "lang": {
+        "vn": "Di Chuyển Lên",
+        "en": "Move Up",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Se déplacer en haut",
+        "pt": "Mover para cima",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_left",
+      "lang": {
+        "vn": "Di Chuyển Trái",
+        "en": "Move Left",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Se déplacer à gauche",
+        "pt": "Mover para a esquerda",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_right",
+      "lang": {
+        "vn": "Di Chuyển Phải",
+        "en": "Move Right",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Se déplacer à droite",
+        "pt": "Mover para a direita",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_down",
+      "lang": {
+        "vn": "Di Chuyển Xuống",
+        "en": "Move Down",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Se déplacer en bas",
+        "pt": "Mover para baixo",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_tool",
+      "lang": {
+        "vn": "Dùng Công Cụ",
+        "en": "Use Tool",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utiliser l'outil",
+        "pt": "Usar ferramenta",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_useItem",
+      "lang": {
+        "vn": "Sử Dụng Vật Phẩm",
+        "en": "Use Item",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utiliser l'objet",
+        "pt": "Usar objeto",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_discardItem",
+      "lang": {
+        "vn": "Vứt Bỏ Vật Phẩm",
+        "en": "Drop Item",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Lâcher l'objet",
+        "pt": "Descartar objeto",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_unequipItem",
+      "lang": {
+        "vn": "Bỏ Trang Bị Vật Phẩm",
+        "en": "Unequip Item",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Déséquiper l'objet",
+        "pt": "Desequipar objeto",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_check",
+      "lang": {
+        "vn": "Tương Tác",
+        "en": "Interact",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Interagir",
+        "pt": "Interagir",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_cancel",
+      "lang": {
+        "vn": "Huỷ",
+        "en": "Cancel",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Annuler",
+        "pt": "Cancelar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_menu",
+      "lang": {
+        "vn": "Mở Menu",
+        "en": "Open Menu",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ouvrir le menu",
+        "pt": "Abrir menu",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_map",
+      "lang": {
+        "vn": "Mở Bản Đồ",
+        "en": "Open Map",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ouvrir la carte",
+        "pt": "Abrir mapa",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_run",
+      "lang": {
+        "vn": "Chạy Nhanh",
+        "en": "Run",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Courir",
+        "pt": "Correr",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_requests",
+      "lang": {
+        "vn": "Mở Menu Nhiệm Vụ",
+        "en": "Open Quest Log",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ouvrir le journal des quêtes",
+        "pt": "Abrir menu de pedidos",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_switchleft",
+      "lang": {
+        "vn": "Đổi Vật Phẩm Bên Trái",
+        "en": "Previous Item",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Objet précédent",
+        "pt": "Selecionar objeto da esquerda na barra",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_switchright",
+      "lang": {
+        "vn": "Đổi Vật Phẩm Bên Phải",
+        "en": "Next Item",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Objet suivant",
+        "pt": "Selecionar objeto da direita na barra",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_switch_item_row_up",
+      "lang": {
+        "vn": "Đổi Hàng Thanh Vật Phẩm Lên Trên",
+        "en": "Previous Item Row",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rangée d'objets précédente",
+        "pt": "Alterar barra de objetos para cima",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_switch_item_row_down",
+      "lang": {
+        "vn": "Đổi Hàng Thanh Vật Phẩm Xuống Dưới",
+        "en": "Next Item Row",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Rangée d'objets suivante",
+        "pt": "Alterar barra de objetos para baixo",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_quickswap_handAccessory_next",
+      "lang": {
+        "vn": "Đổi Phụ Kiện Tay Tiếp Theo",
+        "en": "Next Hand Accessory",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Accessoire de main suivant",
+        "pt": "Trocar para o próximo acessório na mão",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_quickswap_handAccessory_prev",
+      "lang": {
+        "vn": "Đổi Phụ Kiện Tay Trước Đó",
+        "en": "Previous Hand Accessory",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Accessoire de main précédent",
+        "pt": "Trocar para o acessório anterior na mão",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "field_screenshot",
+      "lang": {
+        "vn": "Chụp Ảnh Màn Hình",
+        "en": "Screenshot",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Capture d'écran",
+        "pt": "Captura de tela",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_up",
+      "lang": {
+        "vn": "Di Chuyển Lên",
+        "en": "Move Up",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bouger en haut",
+        "pt": "Mover para cima",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_left",
+      "lang": {
+        "vn": "Di Chuyển Trái",
+        "en": "Move Left",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bouger à gauche",
+        "pt": "Mover para a esquerda",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_right",
+      "lang": {
+        "vn": "Di Chuyển Phải",
+        "en": "Move Right",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bouger à droite",
+        "pt": "Mover para a direita",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_down",
+      "lang": {
+        "vn": "Di Chuyển Xuống",
+        "en": "Move Down",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bouger en bas",
+        "pt": "Mover para baixo",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_confirm",
+      "lang": {
+        "vn": "Chọn",
+        "en": "Confirm",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Confirmer",
+        "pt": "Confirmar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_cancel",
+      "lang": {
+        "vn": "Huỷ",
+        "en": "Cancel",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Annuler",
+        "pt": "Cancelar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_pageleft",
+      "lang": {
+        "vn": "Đổi Trang (Trái)",
+        "en": "Page Left",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Page précédente",
+        "pt": "Alternar página (Esquerda)",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "menu_pageright",
+      "lang": {
+        "vn": "Đổi Trang (Phải)",
+        "en": "Page Right",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Page suivante",
+        "pt": "Alternar página (Direita)",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "container_menu_switch",
+      "lang": {
+        "vn": "Chuyển Vùng",
+        "en": "Switch Panel",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Changer de panneau",
+        "pt": "Alterar painel",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "container_menu_sort",
+      "lang": {
+        "vn": "Sắp Xếp",
+        "en": "Sort Items",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Trier les objets",
+        "pt": "Organizar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "container_menu_toggle_mode",
+      "lang": {
+        "vn": "Chế Độ Chọn",
+        "en": "Selection Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mode sélection",
+        "pt": "Modo de seleção",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "cotainer_menu_discard",
+      "lang": {
+        "vn": "Tiêu Huỷ Vật Phẩm",
+        "en": "Discard",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Jeter",
+        "pt": "Descartar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "keybind_menu_restore_default",
+      "lang": {
+        "vn": "Phục Hồi Mặc Định",
+        "en": "Restore Default",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Restaurer les valeurs par défaut",
+        "pt": "Restaurar padrão",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_GamepadLayout_Auto",
+      "lang": {
+        "vn": "Tự Động",
+        "en": "Auto Detect",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Détection automatique",
+        "pt": "Automático",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_GamepadLayout_XBox",
+      "lang": {
+        "vn": "XBox",
+        "en": "XBox",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Xbox",
+        "pt": "Xbox",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_GamepadLayout_Playstation",
+      "lang": {
+        "vn": "Playstation",
+        "en": "Playstation",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "PlayStation",
+        "pt": "Playstation",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_GamepadLayout_Switch",
+      "lang": {
+        "vn": "Nintendo Switch",
+        "en": "Nintendo Switch",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Nintendo Switch",
+        "pt": "Nintendo Switch",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_GamepadLayout_Steam",
+      "lang": {
+        "vn": "Steam",
+        "en": "Steam",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Steam",
+        "pt": "Steam",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

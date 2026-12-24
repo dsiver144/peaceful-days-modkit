@@ -1,0 +1,306 @@
+{
+	"bodyTypes": {
+		"Male": [
+			{
+				"name": "Type 1",
+				"path": "Male/Character Base - Male - Body"
+			}
+		],
+		"Female": [
+			{
+				"name": "Type 1",
+				"path": "Female/Character Base - Female - Body"
+			}
+		]
+	},
+	"eyesColors": {
+		"d95757": [146.897, 1.839],
+		"e58c57": [180.0, 1.839],
+		"cfb42d": [-161.379, 1.31],
+		"9de079": [-120.0, 1.0],
+		"1abd33": [-115.863, 1.517],
+		"79e0ca": [-12.0, 0.8],
+		"79b9e0": [0.0, 1.0],
+		"7982e0": [12.414, 1.172],
+		"9d79e0": [45.517, 1.0],
+		"e079d9": [120.0, 1.0],
+		"e079ca": [95.172, 1.0],
+		"ed9ad1": [102.517, 0.7]
+	},
+	"bodyPalettes": {
+		"#f6d896": "Body 0.png",
+		"#eec979": "Body 1.png",
+		"#ca9f70": "Body 4.png",
+		"#b68d61": "Body 2.png",
+		"#8d6d49": "Body 3.png",
+		"#775a3b": "Body 5.png"
+	},
+	"hairTypes": {
+		"Male": [
+			{
+				"name": "Type 1",
+				"path": "Male/Hair/Character Base - Male - Hair - 1"
+			},
+			{
+				"name": "Type 2",
+				"path": "Male/Hair/Character Base - Male - Hair - 2"
+			},
+			{
+				"name": "Type 3",
+				"path": "Male/Hair/Character Base - Male - Hair - 3"
+			},
+			{
+				"name": "Type 4",
+				"path": "Male/Hair/Character Base - Male - Hair - 4"
+			},
+			{
+				"name": "Type 5",
+				"path": "Male/Hair/Character Base - Male - Hair - 5"
+			},
+			{
+				"name": "Type 6",
+				"path": "Male/Hair/Character Base - Male - Hair - 6"
+			}
+		],
+		"Female": [
+			{
+				"name": "Type 1",
+				"path": "Female/Hair/Character Base - Female - Hair - 1"
+			},
+			{
+				"name": "Type 2",
+				"path": "Female/Hair/Character Base - Female - Hair - 2"
+			},
+			{
+				"name": "Type 3",
+				"path": "Female/Hair/Character Base - Female - Hair - 3"
+			},
+			{
+				"name": "Type 4",
+				"path": "Female/Hair/Character Base - Female - Hair - 4"
+			},
+			{
+				"name": "Type 5",
+				"path": "Female/Hair/Character Base - Female - Hair - 5"
+			}
+		]
+	},
+	"shirtTypes": {
+		"Male": [
+			{
+				"name": "Type 1",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 1 - Top"
+			},
+			{
+				"name": "Type 2",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 2 - Top"
+			},
+			{
+				"name": "Type 3",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 3 - Top"
+			},
+			{
+				"name": "Type 4",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 4 - Top"
+			},
+			{
+				"name": "Type 5",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 5 - Top"
+			},
+			{
+				"name": "Type 6",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 6 - Top"
+			}
+		],
+		"Female": [
+			{
+				"name": "Type 1",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 1 - Top"
+			},
+			{
+				"name": "Type 2",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 2 - Top"
+			},
+			{
+				"name": "Type 3",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 3 - Top"
+			},
+			{
+				"name": "Type 4",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 4 - Top"
+			},
+			{
+				"name": "Type 5",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 5 - Top"
+			}
+		]
+	},
+	"pantsTypes": {
+		"Male": [
+			{
+				"name": "Type 1",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 1 - Bottom"
+			},
+			{
+				"name": "Type 2",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 2 - Bottom"
+			},
+			{
+				"name": "Type 3",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 3 - Bottom"
+			},
+			{
+				"name": "Type 4",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 4 - Bottom"
+			},
+			{
+				"name": "Type 5",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 5 - Bottom"
+			},
+			{
+				"name": "Type 5",
+				"path": "Male/Clothes/Character Base - Male - Clothes - 6 - Bottom"
+			}
+		],
+		"Female": [
+			{
+				"name": "Type 1",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 1 - Bottom"
+			},
+			{
+				"name": "Type 2",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 2 - Bottom"
+			},
+			{
+				"name": "Type 3",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 3 - Bottom"
+			},
+			{
+				"name": "Type 4",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 4 - Bottom"
+			},
+			{
+				"name": "Type 5",
+				"path": "Female/Clothes/Character Base - Female - Clothes - 5 - Bottom"
+			}
+		]
+	},
+	"items": {
+		"Male": [
+			{
+				"type": "Hoe",
+				"overPath": "Male/Items/Over/Character Base - Tools - Hoe",
+				"underPath": "Male/Items/Under/Character Base - Tools - Under - Hoe",
+				"colorChangeable": true,
+				"underColorChangeable": true
+			},
+			{
+				"type": "Axe",
+				"overPath": "Male/Items/Over/Character Base - Tools - Axe",
+				"underPath": "Male/Items/Under/Character Base - Tools - Under - Axe",
+				"colorChangeable": true,
+				"underColorChangeable": true
+			},
+			{
+				"type": "Sickle",
+				"overPath": "Male/Items/Over/Character Base - Tools - Scythe",
+				"underPath": "Male/Items/Under/Character Base - Tools - Under - Scythe",
+				"colorChangeable": true,
+				"underColorChangeable": true
+			},
+			{
+				"type": "Hammer",
+				"overPath": "Male/Items/Over/Character Base - Tools - Hammer",
+				"underPath": "Male/Items/Under/Character Base - Tools - Under - Hammer",
+				"colorChangeable": true,
+				"underColorChangeable": false
+			},
+			{
+				"type": "SeedPack",
+				"overPath": "Male/Items/Over/Character Base - Tools - Seed Sack",
+				"underPath": null
+			},
+			{
+				"type": "Fertilizer",
+				"overPath": "Male/Items/Over/Character Base - Tools - Seed Sack",
+				"underPath": null
+			},
+			{
+				"type": "SpeedGrower",
+				"overPath": "Male/Items/Over/Character Base - Tools - Seed Sack",
+				"underPath": null
+			},
+			{
+				"type": "WateringCan",
+				"overPath": "Male/Items/Over/Character Base - Tools - Watering Can",
+				"underPath": null,
+				"colorChangeable": true,
+				"underColorChangeable": false
+			},
+			{
+				"type": "FishingRod",
+				"overPath": "Male/Items/Over/Character Base - Tools - Fishing Rod",
+				"underPath": "Male/Items/Under/Character Base - Tools - Under - Fishing Rod",
+				"colorChangeable": true,
+				"underColorChangeable": true
+			}
+		],
+		"Female": [
+			{
+				"type": "Hoe",
+				"overPath": "Female/Items/Over/Character Base - Tools - Hoe",
+				"underPath": "Female/Items/Under/Character Base - Tools - Under - Hoe",
+				"colorChangeable": true,
+				"underColorChangeable": true
+			},
+			{
+				"type": "Axe",
+				"overPath": "Female/Items/Over/Character Base - Tools - Axe",
+				"underPath": "Female/Items/Under/Character Base - Tools - Under - Axe",
+				"colorChangeable": true,
+				"underColorChangeable": false
+			},
+			{
+				"type": "Sickle",
+				"overPath": "Female/Items/Over/Character Base - Tools - Scythe",
+				"underPath": "Female/Items/Under/Character Base - Tools - Under - Scythe",
+				"colorChangeable": true,
+				"underColorChangeable": true
+			},
+			{
+				"type": "Hammer",
+				"overPath": "Female/Items/Over/Character Base - Tools - Hammer",
+				"underPath": "Female/Items/Under/Character Base - Tools - Under - Hammer",
+				"colorChangeable": true,
+				"underColorChangeable": false
+			},
+			{
+				"type": "SeedPack",
+				"overPath": "Female/Items/Over/Character Base - Tools - Seed Sack",
+				"underPath": null
+			},
+			{
+				"type": "Fertilizer",
+				"overPath": "Female/Items/Over/Character Base - Tools - Seed Sack",
+				"underPath": null
+			},
+			{
+				"type": "SpeedGrower",
+				"overPath": "Female/Items/Over/Character Base - Tools - Seed Sack",
+				"underPath": null
+			},
+			{
+				"type": "WateringCan",
+				"overPath": "Female/Items/Over/Character Base - Tools - Watering Can",
+				"underPath": null
+			},
+			{
+				"type": "FishingRod",
+				"overPath": "Female/Items/Over/Character Base - Tools - Fishing Rod",
+				"underPath": "Female/Items/Under/Character Base - Tools - Under - Fishing Rod",
+				"colorChangeable": true,
+				"underColorChangeable": true
+			}
+		]
+	}
+}

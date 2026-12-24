@@ -1,0 +1,244 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "blacksmith_shop",
+    "StartPosition": {
+        "X": 28,
+        "Y": 20
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "town_center",
+            "Comment": "Walk outside before work.",
+            "Position": {
+                "X": 147,
+                "Y": 25
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1",
+            "MapId": "blacksmith_shop",
+            "Comment": "Go back to open shop.",
+            "Position": {
+                "X": 24,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "7:50",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_NonMonday",
+            "MapId": "town_center",
+            "Comment": "Walk outside the bar.",
+            "Position": {
+                "X": 36,
+                "Y": 69
+            },
+            "Direction": "down",
+            "Time": "17:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3_NonMonday",
+            "MapId": "bar",
+            "Comment": "Walk inside the bar.",
+            "Position": {
+                "X": 27,
+                "Y": 29
+            },
+            "Direction": "right",
+            "Time": "19:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_Monday",
+            "MapId": "town_northeast",
+            "Comment": "Walk to the mountain.",
+            "Position": {
+                "X": 34,
+                "Y": 8
+            },
+            "Direction": "down",
+            "Time": "17:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3_Monday",
+            "MapId": "mine_top_floor",
+            "Comment": "Walk into the mine.",
+            "Position": {
+                "X": 26,
+                "Y": 16
+            },
+            "Direction": "right",
+            "Time": "19:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4",
+            "MapId": "blacksmith_shop",
+            "Comment": "Walk back home.",
+            "Position": {
+                "X": 28,
+                "Y": 20
+            },
+            "Direction": "up",
+            "Time": "22:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "mine_top_floor",
+            "Comment": "Walk to mine top floor.",
+            "Position": {
+                "X": 26,
+                "Y": 16
+            },
+            "Direction": "right",
+            "Time": "6:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "town_hall",
+            "Comment": "Walk to town hall.",
+            "Position": {
+                "X": 13,
+                "Y": 27
+            },
+            "Direction": "up",
+            "Time": "9:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "Walk to restaurant.",
+            "Position": {
+                "X": 24,
+                "Y": 23
+            },
+            "Direction": "left",
+            "Time": "11:25",
+            "Weather": "any",
+            "Weekdays": [
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to town south.",
+            "Position": {
+                "X": 95,
+                "Y": 104
+            },
+            "Direction": "down",
+            "Time": "13:45",
+            "Weather": "good",
+            "Weekdays": [
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3_BadWeather",
+            "MapId": "carpenter_shop",
+            "Comment": "Walk to carpenter shop.",
+            "Position": {
+                "X": 20,
+                "Y": 20
+            },
+            "Direction": "right",
+            "Time": "13:45",
+            "Weather": "bad",
+            "Weekdays": [
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "bar",
+            "Comment": "Walk to the bar.",
+            "Position": {
+                "X": 27,
+                "Y": 29
+            },
+            "Direction": "right",
+            "Time": "17:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "blacksmith_shop",
+            "Comment": "Walk back home.",
+            "Position": {
+                "X": 28,
+                "Y": 20
+            },
+            "Direction": "up",
+            "Time": "22:55",
+            "Weather": "any",
+            "Weekdays": [
+                "Friday"
+            ]
+        }
+    ]
+}

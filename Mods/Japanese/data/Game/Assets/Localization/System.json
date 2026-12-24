@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "key": "Lb_Title_Option_NewGame",
+      "lang": {
+        "jp": "新しい生活を始める"
+      }
+    },
+    {
+      "key": "Lb_Title_Option_LoadGame",
+      "lang": {
+        "jp": "つづきから"
+      }
+    },
+    {
+      "key": "Lb_Title_Option_Options",
+      "lang": {
+        "jp": "設定"
+      }
+    },
+    {
+      "key": "Lb_Title_Option_Credits",
+      "lang": {
+        "jp": "クレジット"
+      }
+    },
+    {
+      "key": "Lb_Title_Option_Exit",
+      "lang": {
+        "jp": "ゲームを終了"
+      }
+    }
+  ]
+}

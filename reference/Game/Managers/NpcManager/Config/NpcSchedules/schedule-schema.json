@@ -1,0 +1,190 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "StartMapId": {
+      "type": "string",
+      "enum": [
+        "town_center",
+        "restaurant",
+        "restaurant_f2",
+        "bar",
+        "town_hall",
+        "charles_family_house",
+        "sapling_shop",
+        "post_office",
+        "carpenter_shop",
+        "forest",
+        "blacksmith_shop",
+        "grocery_store",
+        "clinic",
+        "nora_house",
+        "lighthouse",
+        "dylan_ship",
+        "exhibition_room",
+        "powerplant",
+        "livestock_shop",
+        "player_farm",
+        "player_home",
+        "fishing_shop",
+        "goddess_summit",
+        "town_northeast",
+        "mine_top_floor"
+      ]
+    },
+    "StartPosition": {
+      "type": "object",
+      "properties": {
+        "X": {
+          "type": "integer"
+        },
+        "Y": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "X",
+        "Y"
+      ]
+    },
+    "StartDirection": {
+      "type": "string",
+      "enum": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ]
+    },
+    "Schedules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ID": {
+            "type": "string",
+            "pattern": "^Routine_(.+)$"
+          },
+          "MapId": {
+            "type": "string",
+            "enum": [
+              "town_center",
+              "restaurant",
+              "restaurant_f2",
+              "bar",
+              "town_hall",
+              "charles_family_house",
+              "sapling_shop",
+              "post_office",
+              "carpenter_shop",
+              "forest",
+              "blacksmith_shop",
+              "grocery_store",
+              "clinic",
+              "nora_house",
+              "lighthouse",
+              "dylan_ship",
+              "exhibition_room",
+              "powerplant",
+              "livestock_shop",
+              "player_farm",
+              "player_home",
+              "fishing_shop",
+              "goddess_summit",
+              "town_northeast",
+              "mine_top_floor"
+            ]
+          },
+          "Comment": {
+            "type": "string"
+          },
+          "Position": {
+            "type": "object",
+            "properties": {
+              "X": {
+                "type": "integer"
+              },
+              "Y": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "X",
+              "Y"
+            ]
+          },
+          "Direction": {
+            "type": "string",
+            "enum": [
+              "up",
+              "down",
+              "left",
+              "right"
+            ]
+          },
+          "Time": {
+            "type": "string",
+            "pattern": "^\\d{1,2}:\\d{2}$"
+          },
+          "Weather": {
+            "type": "string",
+            "enum": [
+              "any",
+              "good",
+              "bad"
+            ]
+          },
+          "Weekdays": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+              ]
+            }
+          },
+          "Partners": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "FlagsRequired": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "Priority": {
+            "type": "integer"
+          },
+          "DirectionLocked": {
+            "type": "boolean"
+          },
+          "SpecialIdleTexture": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ID",
+          "MapId",
+          "Comment",
+          "Position",
+          "Direction",
+          "Time",
+          "Weather",
+          "Weekdays"
+        ]
+      }
+    }
+  },
+  "required": [
+    "Schedules"
+  ]
+}

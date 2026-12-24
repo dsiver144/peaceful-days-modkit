@@ -1,0 +1,3611 @@
+{
+  "name": "System Dialogue Loc",
+  "data": [
+    {
+      "key": "Lb_ElixirUsed",
+      "lang": {
+        "vn": "Bạn cảm thấy một cảm giác sảng khoái lan toả khắp cơ thể.<Page>Thể lực của bạn đã được tăng lên 50%!",
+        "en": "You feel a refreshing sensation spread throughout your body.<Page>Your max stamina has been increased by 50%!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu sens un frisson te parcourir. Ton corps semble plus robuste maintenant.<Page>Ton endurance max a été augmentée de 50% !",
+        "pt": "Você sente uma sensação refrescante espalhando por todo seu corpo.<Page>Sua energia máxima foi aumentada em 50%!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ShowcaseableInfo",
+      "lang": {
+        "vn": "Bạn có thể đặt một số vật phẩm đặc biệt lên vật dụng này để sử dụng.",
+        "en": "You can place certain special items on this object to use.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu peux poser certains objets spéciaux ici pour les utiliser.",
+        "pt": "Você pode colocar certos objetos especiais nisto para usá-lo.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_SleepBlocker",
+      "lang": {
+        "vn": "Có lẻ mình không nên đi ngủ vào lúc này.",
+        "en": "Maybe I shouldn't go to sleep right now.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu ne devrais peut-être pas dormir maintenant.",
+        "pt": "É melhor eu não ir dormir agora.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_SleepFireplaceWarning",
+      "lang": {
+        "vn": "Có vẻ như trời có vẻ hơi lạnh vào ban đêm... Bạn có chắc chắn muốn đi ngủ mà không đốt lửa sưởi ấm không?",
+        "en": "It seems like it might be a bit chilly at night... Are you sure you want to go to sleep without lighting a fire to keep warm?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il risque de faire un peu froid la nuit... Es-tu sûr de vouloir dormir sans allumer un feu pour te réchauffer ?",
+        "pt": "Parece que pode estar um pouco frio à noite... Tem certeza de que quer dormir sem acender uma fogueira para se aquecer?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_CannotGoOutOfTown",
+      "lang": {
+        "vn": "Có vẻ như bạn cảm thấy không có lý do gì để rời khỏi thị trấn.",
+        "en": "It seems like you feel there's no reason to leave the town.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as aucune raison de quitter la ville pour l'instant.",
+        "pt": "Você sente que não há motivo para sair da cidade.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_IntroDemo",
+      "lang": {
+        "vn": "Đây là Demo của Peaceful Days!<Page>Trong bản Demo này, bạn sẽ được trải nghiệm 5 ngày đầu tiên của Mùa Xuân.<Page>Có thể bạn sẽ gặp một số lỗi về chính tả hoặc crash trong quá trình chơi.<Page>Tôi rất mong được nhận được phản hồi của bạn về Demo này!<Page>Chúc bạn có những phút giây vui vẻ!",
+        "en": "This is the Demo of Peaceful Days!<Page>In this demo, you will experience the first 5 days of Spring.<Page>You may encounter some typos or crashes during gameplay.<Page>I look forward to receiving your feedback on this demo!<Page>Have fun!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Voici la démo de Peaceful Days !<Page>Dans cette démo, tu peux jouer les 5 premiers jours du Printemps.<Page>Il se peut que tu observes quelques fautes de frappe ou que tu subisses des crashs en jouant.<Page>N'hésite pas à nous signaler tout problème que tu rencontres !<Page>Amuse-toi bien !",
+        "pt": "Esta é a versão de demonstração do Dias de Paz!<Page>Nesta demonstração, você irá jogar os primeiros 5 dias da primavera.<Page>Você pode encontrar erros de digitação ou travamentos durante o jogo.<Page>Estou ansioso para receber seus comentários sobre esta demonstração!<Page>Divirta-se!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_EndDemo",
+      "lang": {
+        "vn": "Cảm ơn bạn đã chơi Demo của Peaceful Days!<Page>Tôi hi vọng bạn đã có những phút giây thư giãn và vui vẻ!<Page>Hãy để phản hồi cho chúng tôi nếu bạn có bất kỳ ý kiến nào về trò chơi này nhé!<Page>Mọi người có thể ủng hộ bằng cách Wishlist.<Page>Trò chơi sẽ sớm được ra bắt bản 1.0 vào cuối năm nay hoặc đầu năm sau!",
+        "en": "Thank you for playing the Demo of Peaceful Days!<Page>I hope you had a relaxing and enjoyable time!<Page>Please leave feedback if you have any opinions about this game!<Page>Everyone can support by adding it to their Wishlist.<Page>The game will soon be released in version 1.0 at the end of this year or early next year!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Merci d'avoir joué à la démo de Peaceful Days !<Page>J'espère que tu as passé un bon moment !<Page>N'hésite pas à partager ton ressenti sur le jeu !<Page>Tu peux également nous soutenir en l'ajoutant à ta liste de souhaits.<Page>La version 1.0 du jeu sortira bientôt, à la fin de cette année ou au début de l'année prochaine !",
+        "pt": "Obrigado por jogar a versão de demonstração do Dias de Paz!<Page>Espero que você tenha tido um momento relaxante e agradável!<Page>Deixe um comentário se tiver alguma opinião sobre o jogo!<Page>Todos podem apoiar também adicionando-o à sua lista de desejos.<Page>O jogo será lançado em breve na versão 1.0 no final deste ano ou no início do próximo ano!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_Intro0",
+      "lang": {
+        "vn": "...<Page><P>!<Page>Tỉnh dậy đi nào, <P>!",
+        "en": "...<Page><P>!<Page>Wake up, <P>!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...<Page><P> !<Page>Réveille-toi, <P> !",
+        "pt": "...<Page><P>!<Page>Acorde, <P>!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_Intro1",
+      "lang": {
+        "vn": "Phía bên này nè!",
+        "en": "Over here!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Par ici !",
+        "pt": "Bem aqui!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_Intro7",
+      "lang": {
+        "vn": "Và cuộc sống mới của bạn sẽ bắt đầu từ đây!",
+        "en": "And your new life will start from here!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ton aventure commence ici !",
+        "pt": "E sua nova vida começará a partir daqui!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_PearlDisplayMessage",
+      "lang": {
+        "vn": "Một viên ngọc trai có màu sắc tuyệt đẹp!",
+        "en": "A pearl with beautiful colors!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Une perle aux couleurs magnifiques !",
+        "pt": "Uma pérola com lindas cores!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_sunny",
+      "lang": {
+        "vn": "...Zzz... Ngày mai sẽ là một ngày <System>nắng đẹp<Normal>, hãy nhớ tưới nước cho khu vườn của mình nhé...<Page>Chúc mọi người một ngày tốt lành!",
+        "en": "...Zzz... Tomorrow will be a beautiful <System>sunny day<Normal>, remember to water your crops...<Page>Wishing everyone a good day!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Demain il fera <System>beau<Normal>, pensez à arroser vos cultures...<Page>Bonne journée à tous !",
+        "pt": "...Zzz... Amanhã será um lindo <System>dia ensolarado<Normal>, lembre-se de regar suas plantações...<Page>Desejamos a todos um bom dia!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_rainy",
+      "lang": {
+        "vn": "...Zzz... Ngày mai sẽ là một <System>ngày mưa<Normal>. Thay vì tưới nước cho cây cối, bạn hãy dành thời gian nghĩ ngơi nhé!",
+        "en": "...Zzz... Tomorrow will be a <System>rainy day<Normal>. Instead of watering the plants, you should take some time to rest!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Demain il va <System>pleuvoir<Normal>. Pas la peine d'arroser vos plantes, prennez un peu de repos !",
+        "pt": "...Zzz... Amanhã será um <System>dia chuvoso<Normal>. Em vez de regar as plantas, você pode tirar um tempo para descansar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_cloudy",
+      "lang": {
+        "vn": "...Zzz... Ngày mai sẽ là một ngày <System>nhiều mây<Normal>. Tôi đặc biệt thích những ngày như vậy, bạn cũng vậy chứ?",
+        "en": "...Zzz... Tomorrow will be a <System>cloudy day<Normal>. I especially like days like that, do you?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Demain il fera un temps<System>nuageux<Normal>. J'aime particulièrement ces journées-là, pas vous ?",
+        "pt": "...Zzz... Amanhã será um <System>dia nublado<Normal>. Eu gosto muito de dias assim, e você?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_windy",
+      "lang": {
+        "vn": "...Zzz... Ngày mai sẽ là một ngày có <System>gió lớn<Normal>, tuy nhiên điều đó không ảnh hưởng gì cả, hãy tận hưởng những cơn gió mát mẻ!",
+        "en": "...Zzz... Tomorrow will be a <System>windy day<Normal>, however, it doesn't affect anything, enjoy the cool breeze!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Demain il y aura beaucoup de <System>vent<Normal>, mais ça ne changera rien, profitez de la brise !",
+        "pt": "...Zzz... Amanhã será um <System>dia ventoso<Normal>, mas isso não afeta nada, aproveite a brisa fresca!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_thunderstorm",
+      "lang": {
+        "vn": "...Zzz... Có vẻ như ngày mai sẽ có <System>sấm chớp kèm mưa to<Normal>, hãy nhớ cẩn thận khi ra ngoài nhé!",
+        "en": "...Zzz... It seems that tomorrow will have <System>thunderstorms with heavy rain<Normal>, remember to be careful when going out!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Des <System>orages avec de fortes pluies<Normal> sont attendus pour demain, faites attention en sortant !",
+        "pt": "...Zzz... Parece que amanhã terá <System>chuva forte com trovoadas<Normal>, lembre-se de ter cuidado ao sair!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_snowy",
+      "lang": {
+        "vn": "...Zzz... Ngày mai sẽ là một ngày tuyết rơi<Normal>, nhớ mặc ấm khi ra ngoài nhé!",
+        "en": "...Zzz... Tomorrow will be a <System>snowy day<Normal>, remember to dress warmly when going out!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Demain il va <System>neiger<Normal>, habillez-vous chaudement pour sortir !",
+        "pt": "...Zzz... Amanhã será um <System>dia nevado<Normal>, lembre-se de se agasalhar bem antes sair!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_foggy",
+      "lang": {
+        "vn": "...Zzz... Ngày mai sẽ là một ngày <System>sương mù<Normal>, đừng va phải ai đó khi di chuyển nhé!",
+        "en": "...Zzz... Tomorrow will be a <System>foggy day<Normal>, don't bump into anyone when moving!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Demain il y aura beaucoup de <System>brouillard<Normal>, faites attention à ne bousculer personne en vous déplaçant !",
+        "pt": "...Zzz... Amanhã será um <System>dia nebuloso<Normal>, cuidado para não esbarrar em ninguém!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_storm",
+      "lang": {
+        "vn": "...Zzz... Ôi không, ngày mai sẽ có <System>cơn bão lớn<Normal>, hãy chắc chắn rằng bạn đã chuẩn bị sẵn sàng!",
+        "en": "...Zzz... Oh no, tomorrow will have <System>a big storm<Normal>, make sure you are prepared!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Oh non, <System>une grosse tempête<Normal> approche et sera là demain, préparez-vous bien !",
+        "pt": "...Zzz... Ah não, amanhã terá <System>uma grande tempestade<Normal>, certifique-se de estar preparad<Pro:o,a>!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadioMessage_snowstorm",
+      "lang": {
+        "vn": "...Zzz... Ôi không, ngày mai sẽ có <System>cơn bão tuyết lớn<Normal>, hãy chắc chắn rằng bạn đã chuẩn bị sẵn sàng!",
+        "en": "...Zzz... Oh no, Tomorrow wll have <System>a big snowstorm<Normal>, make sure you are prepared!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Zzz... Oh non, demain il y aura <System>une grosse tempête de neige<Normal>, préparez-vous bien !",
+        "pt": "...Zzz... Ah não, amanhã terá <System>uma grande nevasca<Normal>, certifique-se de estar preparad<Pro:o,a>!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_Obtain_MasterGloves",
+      "lang": {
+        "vn": "Bạn đã nhận được <Item:MasterGloves>!<Page>Chiếc găng tay là kết quả từ việc kết hợp tất cả các loại găng tay khác nhau. Giờ đây, bạn có thể làm việc hiệu quả hơn bao giờ hết!",
+        "en": "You have obtained <Item:MasterGloves>!<Page>The gloves are the result of combining all different types of gloves. Now, you can work more efficiently than ever!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as obtenu <Item:MasterGloves> !<Page>Ces gants possèdent les caratéristiques de tous les types de gants. Tu peux désormais travailler plus efficacement que jamais !",
+        "pt": "Você obteve as <Item:MasterGloves>!<Page>Essas luvas são o resultado da combinação de todos os diferentes tipos de luvas. Agora, você pode trabalhar com mais eficiência do que nunca!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "MiningRobot_InteractMsg",
+      "lang": {
+        "vn": "...Zzz... Tôi là <System>Beta<Normal>, một robot khai thác mỏ. Bạn có muốn tôi bắt đầu khai thác không?",
+        "en": "...Zzz... I am <System>Beta<Normal>, a mining robot. Do you want me to start mining?",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "...Zzzz... Je suis <System>Beta<Normal>, un robot mineur. Tu veux que je commence à miner ?",
+        "pt": "...Zzz... Me chamo <System>Beta<Normal>, sou um robô minerador. Deseja que eu comece a minerar?",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "MiningRobot_AlreadyWorkingMsg",
+      "lang": {
+        "vn": "Có vẻ như <System>Beta<Normal> đang bận rộn với công việc khai thác mỏ... Hãy quay lại sau.",
+        "en": "It seems that <System>Beta<Normal> is busy with mining... Please come back later.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<System>Beta<Normal> est occupé à miner... Reviens plus tard.",
+        "pt": "Parece que <System>Beta<Normal> está ocupado minerando... Por favor, volte mais tarde.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "MiningRobot_NotEnoughEnergyMsg",
+      "lang": {
+        "vn": "...Beep... Boop... Không đủ năng lượng cần thiết để làm việc... Yêu cầu 35 điểm năng lượng... Zzz...",
+        "en": "...Beep... Boop... Not enough energy to work... Requires 35 energy points... Zzz...",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "...Bip... Bop... Énergie insuffisante pour travailler... Besoin de 35 points d'énergie... Zzz...",
+        "pt": "...Bipe... Bop... Carga insuficiente para trabalhar... É necessário 35 pontos de carga... Zzz...",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_HelpingDrone_Questions",
+      "lang": {
+        "vn": "...Beep... Boop... Xin chào, tôi là <System>Alpha<Normal>, một chiếc drone giúp đỡ bạn trong việc làm nông. Bạn cần tôi trợ giúp gì không?",
+        "en": "...Beep... Boop... Hello, I'm <System>Alpha<Normal>, a drone that helps you with farming. Do you need my help?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Bip... Bop... Bonjour, je suis <System>Alpha<Normal>, un drone capable de t'aider pour l'agriculture. As-tu besoin d'aide ?",
+        "pt": "...Bipe... Bop... Olá, me chamo <System>Alfa<Normal>, sou um drone que te ajuda a cuidar da fazenda. Você precisa de minha ajuda?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_HelpingDrone_NotEnoughEnergy",
+      "lang": {
+        "vn": "...Beep... Boop... Không đủ năng lượng cần thiết để làm việc... Yêu cầu 50 điểm năng lượng.",
+        "en": "...Beep... Boop... Not enough energy to work... Requires 50 energy points.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Bip... Bop... Énergie insuffisante pour travailler... Besoin de 50 points d'énergie... Zzz....",
+        "pt": "...Bipe... Bop... Carga insuficiente para trabalhar... É necessário 50 pontos de carga.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_HelpingDrone_RestRequired",
+      "lang": {
+        "vn": "...Beep... Boop... Hiện tôi không thể tiếp tục làm việc... Xin hãy quay trở lại vào ngày mai.",
+        "en": "...Beep... Boop... I can't continue working... Please come back tomorrow.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Bip... Bop... Je ne peux plus travailler aujourd'hui... Reviens demain.",
+        "pt": "...Bipe... Bop... Não posso continuar trabalhando... Por favor, volte amanhã.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_HelpingDrone_NoWorkUnits",
+      "lang": {
+        "vn": "...Beep... Boop... Có vẻ như không có việc gì để làm trên nông trại của bạn... Hãy chắc chắn rằng bạn đã chuẩn bị các ô đất trồng trọt với <Item:Hoe> hoặc nhớ cho thêm hạt giống vào kho đồ của tôi.",
+        "en": "...Beep... Boop... It seems that there is nothing to do on your farm... Make sure you have prepared the planting plots with <Item:Hoe> or remember to add seeds to my inventory.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Bip... Bop... Il n'y a rien à faire sur ta ferme... Laboure des parcelles avec ta <Item:Hoe> ou ajoute des graines à mon inventaire.",
+        "pt": "...Bipe... Bop... Parece que não há nada que eu possa fazer na sua fazenda... Certifique-se de ter preparado o terreno com sua <Item:Hoe> ou lembre-se de adicionar sementes ao meu inventário.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_HelpingDrone_Farming_NoItem",
+      "lang": {
+        "vn": "...Beep...Boop... Tôi cần bạn cung cấp hạt giống hoặc phân bón để có thể làm việc... Xin hãy dùng chức năng Xem Kho Đồ.",
+        "en": "...Beep...Boop... I need you to provide seeds or fertilizers to work... Please use the View Inventory function.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Bip... Bop... J'ai besoin de graines ou d'engrais pour travailler... Utilise la fonction Voir l'inventaire.",
+        "pt": "...Bipe... Bop... Preciso que me forneça sementes ou fertilizantes para que eu possa trabalhar... Use a função ver inventário.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_KickoutFromNpcHouse",
+      "lang": {
+        "vn": "Có vẻ như đã trễ rồi, chúng ta không nên làm phiền họ nữa. Về thôi.",
+        "en": "It seems like it's late, we shouldn't bother them anymore. Let's go home.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il se fait tard, tu ne devrais pas déranger les gens à cette heure là. Tu ferais mieux de rentrer chez toi !",
+        "pt": "Já está bem tarde, é melhor não incomodar. Vamos para casa.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_DoorLocked",
+      "lang": {
+        "vn": "Cửa đã bị khoá.",
+        "en": "The door is locked.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La porte est verrouillée.",
+        "pt": "A porta está trancada.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_WorkbenchStatus",
+      "lang": {
+        "vn": "Một chiếc bàn làm việc cũ kỹ.<Page>Hình như nó đã bị hỏng một chút.",
+        "en": "An old workbench.<Page>It seems to be a bit broken.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Un vieil établi.<Page>Il a l'air un peu abîmé.",
+        "pt": "Uma bancada de trabalho velha.<Page>Parece estar um pouco quebrada.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_WorkbenchNeedRepair",
+      "lang": {
+        "vn": "Có lẻ đây là chiếc bàn làm việc mà <Npc:Robert> đã nói đến.<Page>Nó cần được sửa chữa trước khi có thể sử dụng. Mình nên thử tìm <Npc:Cheng> để hỏi ý kiến.",
+        "en": "This must be the workbench <Npc:Robert> mentioned.<Page>It needs to be repaired before it can be used. I should try to find <Npc:Cheng> for advice.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ça doit être l'établi dont parlait <Npc:Robert>.<Page>J'ai besoin de le réparer avant de pouvoir l'utiliser. Je devrais aller voir <Npc:Cheng> pour lui demander des conseils.",
+        "pt": "Esta deve ser a bancada de trabalho que <Npc:Robert> mencionou.<Page>Ela precisa ser consertada antes de poder ser usada. É melhor pedir umas dicas a <Npc:Cheng>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_WorkbenchRepairRequirements",
+      "lang": {
+        "vn": "Cần 20 <Item:Lumber> để sửa chữa chiếc bàn làm việc này.",
+        "en": "Need 20 <Item:Lumber> to repair this workbench.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il te faut 20 <Item:Lumber> pour réparer cet établi.",
+        "pt": "Preciso de 20 <Item:Lumber><Color:dd9a53>s<Normal> para consertar esta bancada de trabalho.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_WorkbenchRepairConfirmation",
+      "lang": {
+        "vn": "Bạn có muốn sửa chữa chiếc bàn làm việc này không?",
+        "en": "Do you want to repair this workbench?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparer l'établi ?",
+        "pt": "Deseja consertar esta bancada?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_WorkbenchRepairSuccess",
+      "lang": {
+        "vn": "Sửa chữa hoàn thành!<Page>Giờ đây bạn có thể sử dụng chiếc bàn làm việc này để chế tạo đồ vật.",
+        "en": "Repair completed!<Page>Now you can use this workbench to craft items.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Réparation terminée !<Page>Tu peux maintenant fabriquer des objets avec cet établi.",
+        "pt": "Conserto concluído!<Page>Agora você pode usar esta bancada de trabalho para criar objetos.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RequestBoard_Status",
+      "lang": {
+        "vn": "Một chiếc bảng dán đầy thông báo của những người dân trong thị trấn.<Page>Có thể mình có thể giúp họ một tay sau này.",
+        "en": "A board full of requests from the townsfolk.<Page>Maybe I can help them later.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Un tableau sur lequel les habitants peuvent afficher leurs requêtes.<Page>Je pourrai peut-être les aider plus tard.",
+        "pt": "Um quadro repleto de pedidos dos moradores da cidade.<Page>Talvez mais tarde eu possa dar uma ajuda a eles.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_TownBrokenFence_FixFence",
+      "lang": {
+        "vn": "Bạn có muốn dùng 10 <Item:Lumber> để sửa chữa hàng rào này không?",
+        "en": "Do you want to use 10 <Item:Lumber> to repair this fence?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utiliser 10 <Item:Lumber> pour réparer cette clôture ?",
+        "pt": "Deseja usar 10 <Item:Lumber><Color:dd9a53>s<Normal> para consertar esta cerca?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_TownBrokenFence_FixFence_NotEnoughLumber",
+      "lang": {
+        "vn": "Bạn không có đủ <Item:Lumber> để sửa chữa hàng rào này. Cần 10 <Item:Lumber>.",
+        "en": "You don't have enough <Item:Lumber> to repair this fence. Need 10 <Item:Lumber>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as pas assez de <Item:Lumber> pour réparer cette clôture. Il en faut 10.",
+        "pt": "Você não tem <Item:Lumber><Color:dd9a53>s<Normal> o suficiente para consertar esta cerca. É necessário 10 <Item:Lumber><Color:dd9a53>s<Normal>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_TownLamppost_Repair",
+      "lang": {
+        "vn": "Bạn có muốn sử dụng 2 <Item:Wire> để sửa chữa cột đèn này không?",
+        "en": "Do you want to use 2 <Item:Wire> to repair this lamppost?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utiliser 2 <Item:Wire> pour réparer ce lampadaire ?",
+        "pt": "Deseja usar 2 <Item:Wire><Color:dd9a53>s<Normal> para consertar este poste?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_TownLamppost_Repair_NotEnoughWire",
+      "lang": {
+        "vn": "Bạn không có đủ <Item:Wire> để sửa chữa cột đèn này. Cần 2 <Item:Wire>.",
+        "en": "You don't have enough <Item:Wire> to repair this lamppost. Need 2 <Item:Wire>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as pas assez de <Item:Wire> pour réparer ce lampadaire. Il en faut 2.",
+        "pt": "Você não tem <Item:Wire><Color:dd9a53>s<Normal> o suficiente para consertar este poste. É necessário 2 <Item:Wire><Color:dd9a53>s<Normal>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_CharlesMachinePartMakerHiddenRecipe",
+      "lang": {
+        "vn": "Có một số ghi chép về công thức chế tạo cột đèn ở đây.<Page>Có vẻ như sẽ phải cần một loại máy móc có thể chế tạo các bộ phận quan trọng của cột đèn.<Page>Có một bản thiết kế của <Item:MachinePartMaker> ở đây, có vẻ như chúng ta có thể thử chế tạo nó.",
+        "en": "There are some notes about the lamppost crafting recipe here.<Page>It seems that a machine capable of crafting important parts for the lamppost is needed.<Page>There is a design for <Item:MachinePartMaker> here, it seems we can try to craft it.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il y a des notes concernant les lampadaires.<Page>On dirait qu'il faut une machine capable de fabriquer des composants spécifiques.<Page>Il y a le plan de l'<Item:MachinePartMaker>, on devrait essayer d'en fabriquer un.",
+        "pt": "Há algumas anotações aqui da receita para construir um poste de luz.<Page>Parece ser necessário uma máquina capaz de criar peças importantes para o poste.<Page>Há um desenho de um <Item:MachinePartMaker> aqui, parece que podemos tentar construí-lo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_BrokenGenerator",
+      "lang": {
+        "vn": "Có vẻ như chiếc máy phát điện này đã bị hỏng một bộ phận quan trọng nào đó.<Page>Hãy quay về báo lại cho <Npc:Robert> biết.",
+        "en": "It seems that this generator has a broken part.<Page>Go back and report to <Npc:Robert>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il semble qu'une pièce de ce générateur soit cassée.<Page>Retourne faire ton rapport à <Npc:Robert>.",
+        "pt": "Parece que este gerador está com uma peça quebrada.<Page>Avise para <Npc:Robert>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_NoAccessKeyToPowerplant",
+      "lang": {
+        "vn": "Có vẻ như bạn không có chìa khoá để vào nhà máy điện này.",
+        "en": "It seems that you don't have the key to enter this power plant.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La porte est verrouillée. Tu n'as pas la clé pour entrer dans la centrale.",
+        "pt": "Parece que você não tem a chave para entrar nesta usina.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_FixGenerator_NotEnoughMaterials",
+      "lang": {
+        "vn": "Bạn không có đủ nguyên liệu để sửa chữa máy phát điện này.",
+        "en": "You don't have enough materials to repair this generator.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as pas assez de matériaux pour réparer ce générateur.",
+        "pt": "Você não tem os materiais necessários para consertar o gerador.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_EarthGuardianDream",
+      "lang": {
+        "vn": "...<Page>Con có nghe thấy ta không, <P>?<Page>...<Page>Một trong các vị thần bảo hộ của vùng đất này đang bị giam cầm và cần sự giải cứu.<Page>Con hãy mau chóng tìm kiếm sự giúp đỡ của những vị thần còn lại...<Page>...<Page>Hãy tìm kiếm Earth Guardian...<Page>... Hãy hướng lên phía bắc nông trại!",
+        "en": "...<Page>Can you hear me, <P>?<Page>...<Page>One of the guardian gods of this land is imprisoned and needs rescue.<Page>You must quickly seek help from the remaining Guardians...<Page>...<Page>Seek out the Earth Guardian...<Page>... Head north from the farm!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...<Page><P> ...<Page> <P> !<Page> Tu m'entends ?<Page>...<Page>Un des dieux gardiens est emprisonné.<Page>Tu dois vite aller chercher de l'aide...<Page>...<Page>Va voir le Gardien de la Terre...<Page>... Dirige-toi au nord depuis ta ferme !",
+        "pt": "...<Page><P>, consegue me ouvir?<Page>...<Page>Um dos deuses guardiões desta terra está preso e precisa que você o resgate.<Page>Você deve ir correndo pedir a ajuda dos guardiões restantes...<Page>...<Page>Procure o Guardião da Terra...<Page>... Saia da fazenda em direção ao norte!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_SeaGuardianDream",
+      "lang": {
+        "vn": "...<Page>Con có nghe thấy ta không, <P>?<Page>...<Page>Một hòn đảo đã được nổi lên từ đáy biển.<Page>Con hãy mau chóng tìm cách đến đó...<Page>Vị thần bảo hộ biển cả sẽ là mảnh ghép cuối cùng trong cuộc hành trình giải cứu này!",
+        "en": "...<Page>Can you hear me, <P>?<Page>...<Page>An island has risen from the depths of the sea.<Page>You must quickly find a way to get there...<Page>The Sea Guardian will be the final piece in this rescue journey!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...<Page><P> ...<Page> <P> !<Page> Tu m'entends ?<Page>...<Page>Une île est sortie des profondeurs de la mer.<Page>Tu dois vite trouver un moyen d'y aller...<Page>Trouver le Gardien des mers est la dernière étape de ta mission !",
+        "pt": "...<Page><P>, consegue me ouvir?<Page>...<Page>Uma ilha surgiu das profundezas do mar.<Page>Você deve ir correndo procurar uma maneira de chegar lá...<Page>O Guardião do Mar será o último passo desta jornada de resgate!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianCutscene_Step0",
+      "lang": {
+        "vn": "Nhà ngươi là ai mà dám đánh thức ta dậy?!",
+        "en": "Who dares to wake me up?!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Qui ose me réveiller ?!",
+        "pt": "Quem ousa me acordar?!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianCutscene_Step1",
+      "lang": {
+        "vn": "...Thì ra là ngươi được Nữ Thần cử đến à...",
+        "en": "...So you are the one sent by the Goddess...",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...Ainsi, tu es <Pro:celui,celle> que la Déesse a <Pro:envoyé,envoyée> pour nous sauver...",
+        "pt": "...Então você é <Pro:o,a> escolhid<Pro:o,a> que a Deusa enviou...",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianCutscene_Step2",
+      "lang": {
+        "vn": "Ta đã mất niềm tin vào con người từ lâu rồi, nhưng chắc hẳn phải có lý do gì đó khiến Nữ Thần lại chọn ngươi.<Page>Được rồi!<Page>Ta sẽ giúp ngươi tìm kiếm những người anh em của ta, nhưng trước tiên, hãy chứng minh cho ta thấy ngươi xứng đáng với sự giúp đỡ của ta!",
+        "en": "I have lost faith in humans for a long time, but there must be a reason why the Goddess chose you.<Page>Alright!<Page>I will help you find my siblings, but first, prove to me that you are worthy of my help!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il y a bien longtemps que je ne fais plus confiance aux humains... mais si la Déesse t'a <Pro:choisi,choisie>, il doit y avoir une raison.<Page>....<Page>C'est d'accord !<Page>Je t'aiderai à trouver mes frères et sœurs, mais d'abord, prouve moi que tu mérites mon aide !",
+        "pt": "Eu perdi a fé na humanidade há muito tempo, mas deve haver uma razão pela qual a Deusa te escolheu.<Page>Certo!<Page>Vou ajudá-l<Pro:o,a> a encontrar meus irmãos, mas primeiro, prove-me que você é dign<Pro:o,a> da minha ajuda!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianCutscene_Step3",
+      "lang": {
+        "vn": "Con người thời xưa từng rất tôn trọng các vị thần bảo hộ, họ cống nạp cho ta những nông sản tốt nhất của họ.<Page>Ta muốn ngươi thực hiện lại điều đó, hãy mang cho ta 4 loại nông sản khác nhau<Page>Hơn nữa mỗi lần cống nạp ta sẽ yêu cầu một loại nông sản có chất lượng cao hơn lần trước.<Page>Khi nào ngươi đã cống nạp đủ, ta sẽ giúp ngươi!",
+        "en": "In ancient times, humans used to respect the guardian gods, they offered me their best crops.<Page>I want you to do the same, bring me 4 different types of crops.<Page>Furthermore, each time you make an offering, I will require a crop of higher quality than the last.<Page>Once you have made enough offerings, I will help you!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Autrefois, les humains honoraient les dieux gardiens en leur offrant leurs meilleures récoltes.<Page>Fais en autant ! Et apporte-moi 4 types de légumes différents.<Page>Mais attention, chaque légume devra avoir une qualité supérieure au précédent.<Page>Quand tu m'auras apporté toutes les offrandes, je t'aiderai !",
+        "pt": "Nos tempos antigos, os humanos costumavam respeitar os deuses guardiões, eles me ofereciam suas melhores plantações.<Page>E eu quero que você faça o mesmo, traga-me 4 tipos diferentes de plantações.<Page>Além disso, cada vez que você fizer uma oferenda, exigirei uma plantação de maior qualidade do que a anterior.<Page>Uma vez que fizer oferendas o suficiente, irei te ajudar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianCutscene_Step4",
+      "lang": {
+        "vn": "Tốt lắm!<Page>Ta sẽ ở đây đợi ngươi.<Page>Thú thật thì ta chưa hẳn mất niềm tin vào con ngươi, có lẻ ngươi sẽ là người đầu tiên làm ta thay đổi suy nghĩ về con người.",
+        "en": "Good job!<Page>I will wait for you here.<Page>To be honest, I haven't completely lost faith in humans, maybe you will be the first to change my mind about them.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Au travail !<Page>Je t'attendrai ici.<Page>Pour être honnête, je n'ai plus du tout foi en l'humanité... peut-être seras-tu <Pro:celui,celle> qui parviendra à me faire changer d'avis ?",
+        "pt": "Bom trabalho!<Page>Vou te esperar aqui.<Page>Para ser honesto, eu não perdi completamente a fé na humanidade, talvez você seja <Pro:o,a> primeir<Pro:o,a> a me fazer mudar de ideia.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering",
+      "lang": {
+        "vn": "Nhà người đến để cống nạp cho ta à?",
+        "en": "Are you here to make an offering?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as apporté une offrande ?",
+        "pt": "Está pront<Pro:o,a> para fazer uma oferenda?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering_NoItem",
+      "lang": {
+        "vn": "Trên tay ngươi đang không có gì cả!<Page>Đừng đến tìm ta với tay không như vậy chứ!",
+        "en": "You are not holding anything!<Page>Don't come to me empty-handed!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu ne tiens rien dans tes mains !<Page>Ne viens pas les mains vides !",
+        "pt": "Você não está segurando nada!<Page>Não venha diante de mim com as mãos vazias!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering_NotCrop",
+      "lang": {
+        "vn": "Vật phẩm trên tay ngươi không phải là nông sản.",
+        "en": "The item you are holding is not a crop.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Ce que tu tiens n'est pas un légume...",
+        "pt": "O objeto que você está segurando não é uma plantação.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering_QualityNotEnough",
+      "lang": {
+        "vn": "Chất lượng nông sản ngươi mang đến không đủ. Chúng phải có Lv.{0} hoặc cao hơn!",
+        "en": "The quality of the crop you brought is not enough. It must be Lv.{0} or higher!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "La qualité de la culture que tu m'apportes n'est pas suffisante. Elle doit être Lv.{0} ou plus !",
+        "pt": "A qualidade da plantação que você trouxe não é suficiente. Deve ser pelo menos nível {0} ou superior!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering_AlreadyAdded",
+      "lang": {
+        "vn": "Có vẻ ta cần một loại nông sản khác.<Page>Đây là danh sách các loại nông sản mà ngươi đã cống nạp cho ta: {0}",
+        "en": "It seems I need a different type of crop.<Page>Here is the list of crops you have offered to me: {0}",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Il me faut un légume différent.<Page>Voici la liste de ceux que tu m'as déjà offerts : {0}",
+        "pt": "Parece que preciso de um tipo diferente de plantação.<Page>Aqui está a lista de plantações que você já me ofereceu: {0}",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering_Fail",
+      "lang": {
+        "vn": "Có vẻ như ngươi không có thứ mà ta cần!<Page>Nông sản phải khác nhau và có chất lượng đúng như ta yêu cầu!",
+        "en": "It seems that you don't have what I need!<Page>The crops must be different and of the quality I require!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as pas ce qu'il me faut !<Page>Les légumes doivent être différents et de la qualité demandée !",
+        "pt": "Parece que você não tem o que eu preciso!<Page>As plantações devem ser diferentes e da qualidade que eu exijo!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering_Success",
+      "lang": {
+        "vn": "Tốt lắm!<Page>Vẫn còn thêm {0} loại nông sản khác mà ta cần, hãy mang chúng đến đây khi nào ngươi có thể.",
+        "en": "Good job!<Page>There are still {0} more types of crops I need, bring them here when you can.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "J'accepte cette offrande !<Page>Il me faut encore {0} légume(s), apporte-le(s) quand tu peux.",
+        "pt": "Bom trabalho!<Page>Ainda há mais {0} tipos de plantações de que preciso, traga-as aqui quando puder.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianOffering_Complete",
+      "lang": {
+        "vn": "Ngươi đã làm rất tốt!<Page>Hãy tìm kiếm những vị thần khác!",
+        "en": "You have done very well!<Page>Seek out the other Guardians!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "He bien... On dirait que tu as tenu tes engagements ! Tu t'en es très bien <Pro:sorti,sortie> !<Page>Tu dois parler aux autres Gardiens maintenant !",
+        "pt": "Você fez muito bem!<Page>Procure os outros guardiões!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianFinishedOfferingCutscene_Step0",
+      "lang": {
+        "vn": "Ngươi làm tốt lắm!<Page>Ngươi đã chứng minh được rằng ngươi xứng đáng với sự giúp đỡ của ta.<Page>Ta sẽ giúp ngươi tìm kiếm những vị thần khác.",
+        "en": "You did well!<Page>You have proven that you are worthy of my help.<Page>I will help you find the other Guardians.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as réussi !<Page>Tu m'as prouvé que tu es digne de ta mission.<Page>Je vais t'aider.",
+        "pt": "Você se saiu bem!<Page>Você provou que é dign<Pro:o,a> da minha ajuda.<Page>Vou te ajudar a encontrar os outros guardiões.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianFinishedOfferingCutscene_Step1",
+      "lang": {
+        "vn": "Hãy nhận lấy thứ này, nó là chìa khoá để tiếp cận những vị thần khác.<Page>Hãy tiến vào khu rừng phía bắc thị trấn!",
+        "en": "Take this, it is the key to approach the other Guardians.<Page>Head into the forest north of the town!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Prends ceci, c'est la clé pour trouver les autres Gardiens.<Page>Va dans la forêt au nord de la ville !",
+        "pt": "Pegue isto, é a chave para se aproximar dos outros guardiões.<Page>Vá para a floresta ao norte da cidade!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EarthGuardianFinishedOfferingCutscene_Step2",
+      "lang": {
+        "vn": "Cố lên, <P>!<Page>Ta sẽ luôn theo dõi ngươi từ đây!",
+        "en": "Good luck, <P>!<Page>I will always watch over you from here!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonne chance, <P> !<Page>Je veillerai sur toi de loin !",
+        "pt": "Boa sorte, <P>!<Page>A partir de agora eu irei sempre cuidar de você!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ForestGuardianIntro_Step0",
+      "lang": {
+        "vn": "...*Có một giọng nói từ xa vọng tới*...<Page>Chào mừng đến với khu rừng của ta!<Page>Ta là Thần Rừng, người bảo hộ của khu rừng này!<Page>Ta đã nghe về ngươi từ Earth Guardian.<Page>Dù ngươi được đích thân Nữ Thần lựa chọn, nhưng ta vẫn muốn kiểm tra xem ngươi có xứng đáng với sự giúp đỡ của ta hay không.",
+        "en": "...*A distant voice echoes*...<Page>Welcome to my forest!<Page>I am the Forest Guardian, the protector of this forest!<Page>I have heard about you from the Earth Guardian.<Page>Even though you were chosen by the Goddess herself, I still want to test if you are worthy of my help.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...*Une voix lointaine résonne*...<Page>Bienvenue !<Page>Je suis le Gardien de la Forêt, protecteur de ces bois !<Page>Le Gardien de la Terre m'a parlé de toi.<Page>Même si la Déesse t'a <Pro:choisi,choisie>, je veux être certain que tu es digne de cette mission.",
+        "pt": "...Uma voz ecoa de longe...<Page>Bem-vind<Pro:o,a> à minha floresta!<Page>Eu sou o Guardião da Floresta, o defensor deste lugar!<Page>O Guardião da Terra me contou que você viria.<Page>Mesmo que tenha sido escolhid<Pro:o,a> pela própria Deusa, eu ainda quero testar se você é dign<Pro:o,a> da minha ajuda.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ForestGuardianIntro_Step1",
+      "lang": {
+        "vn": "Những con thú trong khu rừng này được ta iểm phép có thể trò chuyện với con người.<Page>Hãy đi nói chuyện và giúp đỡ chúng, và ta sẽ cho phép ngươi gặp ta!",
+        "en": "The animals in this forest are enchanted by me to be able to talk to humans.<Page>Go talk to them and help them, and I will allow you to meet me!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ma magie permet aux animaux de cette forêt de communiquer avec les humains.<Page>Va leur parler et aide-les, ensuite je t'aiderai !",
+        "pt": "Os animais desta floresta ficam encantados por eu poder falar com humanos.<Page>Vá falar com eles e ajude-os, e eu permitirei que você me encontre!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BeaverMeetCutscene_Step0",
+      "lang": {
+        "vn": "Đã lâu lắm rồi mới có con người nào đến đây!<Page>Chắc hẳn bạn là người được Nữ Thần lựa chọn.",
+        "en": "It's been a long time since a human came here!<Page>You must be the one chosen by the Goddess.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cela fait longtemps qu'aucun humain n'est venu ici !<Page>Tu dois être <Pro:celui,celle> dont la Déesse a parlé.",
+        "pt": "Faz muito tempo desde que qualquer humano veio aqui!<Page>Você deve ser <Pro:o,a> escolhid<Pro:o,a> pela Deusa.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BeaverMeetCutscene_Step1",
+      "lang": {
+        "vn": "Nhà của tôi vừa bị phá huỷ bởi một trận mưa lớn gần đây.<Page>Tôi luôn muốn một ngôi nhà bằng gỗ cứng cáp hơn, nhưng tôi không thể tự mình làm được.<Page>Bạn có thể giúp tôi không?",
+        "en": "My house was just destroyed by a recent heavy rain.<Page>I always wanted a sturdier wooden house, but I can't do it myself.<Page>Can you help me?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ma maison a été détruite par les dernières innondations.<Page>Je voudrais une maison en bois plus solide, mais je ne peux pas la construire seul.<Page>Peux-tu m'aider ?",
+        "pt": "Minha casa recentemente foi destruída por uma chuva forte.<Page>Sempre desejei uma casa de madeira robusta, mas não consigo fazer isso sozinho.<Page>Você pode me ajudar?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BeaverMeetCutscene_Step2",
+      "lang": {
+        "vn": "Thật tốt quá!<Page>Thần Rừng chắc hẳn sẽ rất hài lòng nếu bạn có thể giúp tôi.<Page>Tôi nghĩ rằng bạn có thể thu thập 30 <Item:HardwoodLumber>, tôi và bạn có thể cùng nhau xây dựng ngôi nhà mới này!",
+        "en": "That's awesome!<Page>The Forest Guardian will surely be pleased if you can help me.<Page>I think you can gather 30 <Item:HardwoodLumber>, and we can build this new house together!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Génial !<Page>Le Gardien de la Forêt sera sûrement content si tu m'aides.<Page>Si tu peux rassembler 30 <Item:HardwoodLumber>, je pense que ce sera suffisant pour construire ma nouvelle maison !",
+        "pt": "Isso é ótimo!<Page>O Guardião da Floresta certamente ficará satisfeito se puder me ajudar.<Page>Você pode coletar <Item:HardwoodLumber> (30), e nós podemos construir esta nova casa juntos!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BeaverAnimal_NoLumber",
+      "lang": {
+        "vn": "Có vẻ như bạn không có đủ <Item:HardwoodLumber>! Tôi cần 30 <Item:HardwoodLumber> để xây dựng ngôi nhà mới này.",
+        "en": "It seems that you don't have enough <Item:HardwoodLumber>! I need 30 <Item:HardwoodLumber> to build this new house.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as pas assez de <Item:HardwoodLumber> ! Il m'en faut 30 pour construire ma nouvelle maison.",
+        "pt": "Parece que você não tem <Item:HardwoodLumber> o suficiente! Preciso de <Item:HardwoodLumber> (30) para construir a casa nova.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BeaverAnimal_Thankyou",
+      "lang": {
+        "vn": "Cảm ơn đã giúp tôi xây dựng ngôi nhà mới!",
+        "en": "Thank you for helping me build this new house!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Merci de m'avoir aidé à construire ma nouvelle maison !",
+        "pt": "Obrigado por me ajudar a construir minha nova casa!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BeaverLumberCutscene_Step0",
+      "lang": {
+        "vn": "Bạn đã thu thập đủ <Item:HardwoodLumber> rồi à?<Page>Tốt quá!<Page>Hãy cùng nhau xây dựng ngôi nhà mới này nào!",
+        "en": "Have you gathered enough <Item:HardwoodLumber>?<Page>Great!<Page>Let's build this new house together!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as rassemblé assez de <Item:HardwoodLumber> ?<Page>Super !<Page>Construisons cette maison ensemble !",
+        "pt": "Você já coletou <Item:HardwoodLumber> o suficiente?<Page>Ótimo!<Page>Vamos construir minha nova casa juntos!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BeaverLumberCutscene_Step1",
+      "lang": {
+        "vn": "Woa!!<Page>Nó còn đẹp hơn tôi tưởng tượng!<Page>Cảm ơn bạn rất nhiều!<Page>Thần Rừng chắc hẳn sẽ rất vui khi biết rằng bạn đã giúp đỡ tôi!",
+        "en": "Woa!!<Page>It's even more beautiful than I imagined!<Page>Thank you so much!<Page>The Forest Guardian will surely be happy to know that you helped me!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ouah !!<Page>C'est encore plus beau que je ne l'imaginais !<Page>Merci beaucoup !<Page>Le Gardien de la Forêt sera heureux d'apprendre que tu m'as aidé !",
+        "pt": "Uau!!<Page>Está ainda mais bonita do que eu imaginava!<Page>Muito obrigado mesmo!<Page>O Guardião da Floresta vai ficar muito feliz em saber que você me ajudou!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "BabyRabbitMessage",
+      "lang": {
+        "vn": "Mama!<Page>Bạn không phải là mẹ tôi...",
+        "en": "Mama!<Page>You are not mama...",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Maman !<Page>... Mais.....<Page>Tu n'es pas ma maman... !",
+        "pt": "Mamãe!<Page>Você não é mamãe...",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RabbitMeetCutscene_Step0",
+      "lang": {
+        "vn": "Chào con người!<Page>Tôi vừa mới sinh con và hiện tại chúng tôi đang rất đói.<Page>Bạn có thể giúp chúng tôi không?",
+        "en": "Hello human!<Page>I just gave birth to my babies and we are very hungry right now.<Page>Can you help us?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <Pro:humain,humaine> !<Page>Je viens d'avoir des bébés et nous avons très faim.<Page>Peux-tu nous aider ?",
+        "pt": "Olá, human<Pro:o,a>!<Page>Acabei de dar à luz meus bebês e estamos com muita fome.<Page>Você pode ajudar a gente?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RabbitMeetCutscene_Step1",
+      "lang": {
+        "vn": "Tôi thật sự cảm ơn bạn nếu bạn có thể mang cho chúng tôi một ít <Item:Carrot>.<Page>Chúng tôi cần 10 củ cà rốt để nuôi con của mình.",
+        "en": "I would really appreciate it if you could bring us some <Item:Carrot>.<Page>We need 10 carrots to feed our baby.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "J'ai besoin que tu nous apportes des <Item:Carrot>.<Page>Il nous en faudrait 10 pour nourrir tous mes petits.",
+        "pt": "Eu realmente agradeceria muito se você pudesse nos trazer algumas <Item:Carrot><Color:dd9a53>s<Normal>.<Page>Precisamos de 10 cenouras para alimentar os bebês.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Rabbit_NotEnoughCarrot",
+      "lang": {
+        "vn": "Có vẻ như bạn không có đủ <Item:Carrot>!<Page>Tôi cần 10 củ <Item:Carrot> để nuôi con của mình.",
+        "en": "It seems that you don't have enough <Item:Carrot>!<Page>I need 10 <Item:Carrot>s to feed my baby.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as pas assez de <Item:Carrot> !<Page>Il m'en faut 10 pour nourrir tous mes petits.",
+        "pt": "Parece que você não tem <Item:Carrot><Color:dd9a53>s<Normal> o suficiente!<Page>Preciso de 10 <Item:Carrot><Color:dd9a53>s<Normal> para alimentar meus bebês.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Rabbit_CarrotDelivered",
+      "lang": {
+        "vn": "Thật sự cảm ơn bạn nhiều!<Page>Với số cà rốt này, chúng tôi có thể nuôi con của mình lớn lên khỏe mạnh.<Page>Thần Rừng chắc hẳn sẽ rất vui khi biết rằng bạn đã giúp đỡ chúng tôi!",
+        "en": "Thank you so much!<Page>With this amount of carrots, we can raise our baby healthy.<Page>The Forest Guardian will surely be happy to know that you helped us!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Merci infiniment !<Page>Avec tout ça, nous pourrons nourrir et garder nos bébés en bonne santé.<Page>Le Gardien de la Forêt sera content d'apprendre que tu nous as aidés !",
+        "pt": "Muito obrigada!<Page>Com essa quantidade de cenouras, os bebês podem crescer saudáveis.<Page>O Guardião da Floresta vai ficar muito feliz em saber que você ajudou a gente!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Rabbit_ThankYou",
+      "lang": {
+        "vn": "Cảm ơn bạn đã giúp đỡ chúng tôi!",
+        "en": "Thank you for helping us!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Merci de nous avoir aidés !",
+        "pt": "Obrigada por nos ajudar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronAnimal_NoMedicine",
+      "lang": {
+        "vn": "Tôi đang thật sự rất đau...<Page>Xin hãy mang gì đó đến giúp tôi!",
+        "en": "I am really in pain...<Page>Please bring something to help me!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "J'ai vraiment mal...<Page>S'il te plaît, apporte quelque chose pour me soulager !",
+        "pt": "Estou com muita dor...<Page>Por favor, traga algo pra me ajudar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronAnimal_Thankyou",
+      "lang": {
+        "vn": "Thật sự cảm ơn bạn đã giúp chữa trị vết thương cho tôi!",
+        "en": "Thank you so much for helping me heal my wound!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Merci beaucoup d'avoir soigné ma blessure !",
+        "pt": "Muito obrigado por ajudar a curar minha ferida!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronMeetCutscene_Step0",
+      "lang": {
+        "vn": "Ồ, là con ngươi!<Page>Tôi đã nghe nói về bạn từ Thần Rừng.<Page>Hiện tại tôi đang bị thương và cần sự giúp đỡ của bạn.",
+        "en": "Oh, it's you!<Page>I have heard about you from the Forest Guardian.<Page>Right now I am injured and need your help.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Oh, c'est toi !<Page>Le Gardien de la Forêt m'a parlé de toi.<Page>Je suis blessé et j'ai besoin d'aide.",
+        "pt": "Ah, é você!<Page>O Guardião da Floresta me contou que você viria.<Page>No momento estou ferido e preciso de ajuda.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronMeetCutscene_Step1",
+      "lang": {
+        "vn": "Trong thị trấn chắc hẳn sẽ có một người có thể giúp tôi chữa trị vết thương này.<Page>Hãy thử tìm họ để hỏi xem họ có thể giúp gì cho tôi không.",
+        "en": "In the town, there must be someone who can help me heal this wound.<Page>Try to find them and see if they can help me.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "En ville, il doit y avoir quelqu'un qui peut m'aider à guérir.<Page>Essaie de le trouver.",
+        "pt": "Deve ter alguém na cidade que pode me ajudar a curar essa ferida.<Page>Tente encontrar e ver se eles podem me ajudar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronMeetCutscene_Step2",
+      "lang": {
+        "vn": "Tôi sẽ rất vui nếu có thể đi lại bình thường trở lại.<Page>Thần Rừng chắc hẳn sẽ hài lòng nếu bạn có thể giúp tôi.",
+        "en": "I would be very happy if I could walk normally again.<Page>The Forest Guardian will surely be pleased if you can help me.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Je serais très heureux de pouvoir re marcher normalement.<Page>Le Gardien de la Forêt sera content si tu peux m'aider.",
+        "pt": "Eu ficaria muito feliz se pudesse andar normalmente de novo.<Page>O Guardião da Floresta certamente ficará satisfeito se puder me ajudar.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronHelpingCutscene_Step0",
+      "lang": {
+        "vn": "Ồ, bạn đã trở lại rồi đấy à!<Page>Hãy cho tôi biết xem bạn đã tìm được người có thể giúp tôi chữa trị vết thương này chưa?",
+        "en": "Oh, you are back!<Page>Let me know if you have found someone who can help me heal this wound?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Oh, te revoilà !<Page>Dis-moi si tu as trouvé quelqu'un qui peut soigner ma blessure.",
+        "pt": "Ah, você voltou!<Page>Me diga se encontrou alguém que pode me ajudar a curar essa ferida?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronHelpingCutscene_Step1",
+      "lang": {
+        "vn": "Bạn đã nhận được một loại thuốc đặc biệt để chữa trị vết thương à?<Page>Tuyệt vời ông mặt trời!",
+        "en": "You have received a special medicine to heal the wound?<Page>Awesome!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as trouvé de quoi soigner ma blessure ?<Page>Génial !",
+        "pt": "Você recebeu um remédio especial para curar a ferida?<Page>Perfeito!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HeronHelpingCutscene_Step2",
+      "lang": {
+        "vn": "Hiệu quả của nó thật tuyệt vời!<Page>Tôi không còn cảm thấy đau nữa!<Page>Cảm ơn bạn rất nhiều!<Page>Thần Rừng chắc hẳn sẽ rất vui khi biết rằng bạn đã giúp đỡ tôi!<Page>Hãy nhận lấy thứ này, nó là một quả trứng quý giá của tôi.<Page>Hãy giữ gìn nó cẩn thận nhé!",
+        "en": "The effect is amazing!<Page>I don't feel any pain anymore!<Page>Thank you so much!<Page>The Forest Guardian will surely be happy to know that you helped me!<Page>Take this, it is a precious egg of mine.<Page>Take good care of it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "C'est incroyable !<Page>Je ne ressens plus aucune douleur !<Page>Merci infiniment !<Page>Le Gardien de la Forêt sera content d'apprendre que tu m'as aidé !<Page>Prends ceci, c'est un de mes œuf... il est précieux, alors prends-en bien soin !",
+        "pt": "Ele fez efeito muito rápido!<Page>Não sinto nenhuma dor!<Page>Muito obrigado mesmo!<Page>O Guardião da Floresta vai ficar muito feliz em saber que você me ajudou!<Page>Pegue isso, é um ovo meu muito precioso.<Page>Cuide bem dele!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraBabyAnimal_Lost",
+      "lang": {
+        "vn": "...*Khóc*...<Page>Con bị lạc mẹ rồi...<Page>Con không biết phải làm gì bây giờ...",
+        "en": "...*Crying*...<Page>I lost my mom...<Page>I don't know what to do now...",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...*Pleure*...<Page>J'ai perdu ma maman...<Page>Je ne sais pas quoi faire...",
+        "pt": "...Sniff...<Page>Eu me perdi da mamãe...<Page>Não sei o que fazer...",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraBabyAnimal_Message",
+      "lang": {
+        "vn": "Xin chào con người!",
+        "en": "Hello human!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <Pro:humain,humaine> !",
+        "pt": "Olá, human<Pro:o,a>!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraAnimal_NoHelp",
+      "lang": {
+        "vn": "Xin hãy giúp tôi tìm đứa con thất lạc!",
+        "en": "Please help me find my lost baby!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Aide-moi à retrouver mon bébé, s'il te plaît !",
+        "pt": "Por favor, me ajude a encontrar meu bebê perdido!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraMeetCutscene_Step0",
+      "lang": {
+        "vn": "Xin chào người lạ!<Page>Khu rừng này đã vắng bóng con người trong một thời gian dài.<Page>Chắc hẳn phải có lý do gì đó khiến bạn phải đến đây.",
+        "en": "Hello stranger!<Page>This forest has been devoid of humans for a long time.<Page>There must be a reason why you came here.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <Pro:étranger,étrangère> !<Page>Cela fait bien longtemps qu'aucun humain n'était venu dans cette forêt.<Page>Tu dois être ici pour une bonne raison.",
+        "pt": "Olá, estranh<Pro:o,a>.<Page>Esta floresta está desprovida de humanos há muito tempo.<Page>Deve haver uma razão de você estar aqui.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraMeetCutscene_Step1",
+      "lang": {
+        "vn": "Gia đình tôi bị lạc mất một thành viên trong khi chúng tôi đi tìm thức ăn.<Page>Chúng tôi đã tìm kiếm khắp nơi nhưng vẫn không thấy nó đâu cả.<Page>Xin hãy giúp tôi tìm kiếm đứa con của tôi!",
+        "en": "My family lost a member while we were searching for food.<Page>We have searched everywhere but still can't find it.<Page>Please help me find my baby!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Un de nos bébés s'est perdu pendant que nous ramassions de la nourriture.<Page>Nous l'avons cherché partout mais sans succès.<Page>Aide-nous à le retrouver s'il te plaît !",
+        "pt": "Minha família perdeu um membro enquanto procurávamos comida.<Page>Procuramos em todos os lugares, mas ainda não conseguimos encontrar.<Page>Por favor, me ajude a encontrar meu bebê!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraMeetCutscene_Step2",
+      "lang": {
+        "vn": "Thần Rừng chắc hẳn sẽ rất vui khi thấy bạn giúp đỡ chúng tôi!<Page>Hãy đi tìm và quay lại báo cho tôi khi bạn tìm thấy nó nhé!",
+        "en": "The Forest Guardian will surely be happy to see you helping us!<Page>Go find it and come back to me when you find it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le Gardien de la Forêt sera heureux de te voir nous aider !<Page>Va le chercher et reviens me voir quand tu l'auras trouvé !",
+        "pt": "O Guardião da Floresta vai ficar muito feliz em ver você ajudando a gente!<Page>Vá procurar e volte quando encontrá-lo!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraFoundCutscene_Step0",
+      "lang": {
+        "vn": "Ồ, bạn đã tìm thấy đứa con của tôi rồi à!<Page>Tuyệt vời!<Page>Xin hãy dẫn tôi đến chỗ nó!",
+        "en": "Oh, you found my baby!<Page>Great!<Page>Please lead me to it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Oh, tu as trouvé mon bébé ?<Page>Super !<Page>Conduis-moi jusqu'à lui !",
+        "pt": "Ah, você encontrou meu bebê!<Page>Ótimo!<Page>Por favor, me leve até ele!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraFoundCutscene_Step1",
+      "lang": {
+        "vn": "Nói cảm ơn bạn ấy đi con!<Page>Nhờ bạn ấy mà ta có thể tìm thấy con đấy!",
+        "en": "Say thank you to them, my child!<Page>Thanks to them, we can find you!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Dis merci mon petit !<Page>Grâce à <Pro:lui,elle>, nous t'avons retrouvé !",
+        "pt": "Diga obrigado, filho!<Page>Foi por causa del<Pro:e,a> que achamos você!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraFoundCutscene_Step2",
+      "lang": {
+        "vn": "Được rồi!<Page>Một lần nữa xin cảm ơn đã giúp đỡ gia đình tôi!<Page>Thần Rừng chắc hẳn đã rất hài lòng khi thấy điều này!",
+        "en": "Alright!<Page>Once again, thank you for helping my family!<Page>The Forest Guardian must be very pleased to see this!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Encore merci d'avoir aidé ma famille !<Page>Le Gardien de la Forêt t'en sera reconnaissant !",
+        "pt": "Certo!<Page>Mais uma vez, obrigado por ajudar minha família!<Page>O Guardião da Floresta deve estar muito satisfeito em ver isso!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "CapybaraAnimal_Thankyou",
+      "lang": {
+        "vn": "Cảm ơn bạn đã giúp đỡ gia đình tôi!",
+        "en": "Thank you for helping my family!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Merci d'avoir aidé ma famille !",
+        "pt": "Obrigado por ajudar minha família!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ForestGuardianCutscene_Step0",
+      "lang": {
+        "vn": "Xin chào con người!<Page>Khá khen cho ngươi đã hoàn thành thử thách của ta một cách xuất sắc!<Page>Ta đã nghe về những việc ngươi đã làm cho các loài động vật trong khu rừng này.<Page>Ngươi có vẻ là người xứng đáng với sự giúp đỡ của ta!",
+        "en": "Hello human!<Page>Well done on completing my challenge excellently!<Page>I have heard about the things you did for the animals in this forest.<Page>You seem to be worthy of my help!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bonjour <Pro:humain,humaine> !<Page>Félicitation, tu as brillamment relevé mon défi !<Page>J'ai entendu parler de ce que tu as fait pour les animaux de cette forêt.<Page>Tu es maintenant digne de mon aide !",
+        "pt": "Olá, human<Pro:o,a>!<Page>Parabéns por concluir meu desafio com excelência!<Page>Ouvi falar das coisas que você fez pelos animais desta floresta.<Page>Você parece ser dign<Pro:o,a> da minha ajuda!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ForestGuardianCutscene_Step1",
+      "lang": {
+        "vn": "Ta có niềm tin mãnh liệt vào ngươi!<Page>Hãy nhận lấy thứ này để mở khoá con đường đến với vị thần tiếp theo!<Page>Hãy tiến ra phía biển!",
+        "en": "I have strong faith in you!<Page>Take this to unlock the path to the next Guardian!<Page>Head towards the sea!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "J'ai une grande confiance en toi !<Page>Prends ceci pour ouvrir la voie vers le prochain Gardien !<Page>Dirige-toi vers la mer !",
+        "pt": "Tenho muita fé em você!<Page>Use isso para desbloquear o caminho para o próximo Guardião!<Page>Vá em direção ao mar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ForestGuardianCutscene_Step2",
+      "lang": {
+        "vn": "Ta còn một món quà nhỏ dành cho ngươi nữa!<Page>Đây là <Item:Elixir>!<Page>Nó giúp ngươi có thể tăng vĩnh viễn năng lượng tối đa của mình!<Page>Ta nghĩ nó sẽ rất hữu ích cho ngươi trong cuộc hành trình này!",
+        "en": "I have a small gift for you too!<Page>This is an <Item:Elixir>!<Page>It helps you permanently increase your maximum energy!<Page>I think it will be very useful for you in this journey!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "J'ai aussi un petit cadeau pour toi !<Page>Voici un <Item:Elixir> !<Page>Il augmentera définitivement ton énergie max !<Page>Je pense que ça te sera très utile pour la suite !",
+        "pt": "Tenho um pequeno presente pra você também!<Page>Este é um <Item:Elixir>!<Page>Ele te ajuda a aumentar permanentemente sua energia máxima!<Page>Acredito que será muito útil para você nessa jornada!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ForestGuardian_AlreadyMet",
+      "lang": {
+        "vn": "Ta có niềm tin mãnh liệt vào ngươi!<Page>Ta sẽ cho phép ngươi sử dụng sức mạnh của mình nếu như ngươi có thể tìm thấy được vị thần cuối cùng.",
+        "en": "I have strong faith in you!<Page>I will allow you to use my power if you can find the last Guardian.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "J'ai confiance en toi !<Page>Je te confierai mon pouvoir si tu trouves le dernier Gardien.",
+        "pt": "Tenho muita fé em você!<Page>Permitirei que use meu poder se puder encontrar o último guardião.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_IslandRisen",
+      "lang": {
+        "vn": "Có vẻ như vừa xảy ra một trận động đất nhỏ ở ngoài khơi...<Page>Chắc hẳn mọi thứ vẫn ổn thôi.",
+        "en": "It seems that a small earthquake just happened offshore...<Page>Everything should be fine.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Un petit tremblement de terre vient d'avoir lieu au large...<Page>Tout devrait bien se passer.",
+        "pt": "Parece que um pequeno terremoto acabou de acontecer no mar...<Page>Mas vai ficar tudo bem.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_OldBoatInfo",
+      "lang": {
+        "vn": "Một chiếc thuyền cũ kỹ của ai đó.<Page>Có vẻ như không thể dùng nó nữa rồi.",
+        "en": "An old boat of someone.<Page>It seems that it can't be used anymore.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "C'est un vieux bateau abandonné.<Page>On dirait qu'il n'est pas utilisable en l'état.",
+        "pt": "O velho barco de alguém.<Page>Não parece que ainda pode ser usado.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_OldBoatInteractToIsland",
+      "lang": {
+        "vn": "Bạn có muốn sử dụng chiếc thuyền này để đến Hòn Đảo Của Thần Biên Cả?",
+        "en": "Do you want to use this boat to go to the Sea Guardian's Island?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utiliser le bateau pour aller sur l'île du Gardien des mers ?",
+        "pt": "Deseja usar este barco para ir à ilha do Guardião do Mar?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_OldBoatInteractToTown",
+      "lang": {
+        "vn": "Bạn có muốn sử dụng chiếc thuyền này để trở về Thị Trấn Aurora?",
+        "en": "Do you want to use this boat to return to the Aurora Town?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utiliser le bateau pour retourner à Aurora ?",
+        "pt": "Deseja usar este barco para retornar à cidade Aurora?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_OldBoatStormWeather",
+      "lang": {
+        "vn": "Trời đang có bão lớn, chúng ta không nên ra khơi lúc này.",
+        "en": "The weather is stormy, we shouldn't go out to sea right now.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il y a une tempête en ce moment, tu ne devrais pas aller en mer maintenant.",
+        "pt": "O tempo está com previsão de tempestade, melhor não ir para o mar agora.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_FirstTimeOnIslandStep0",
+      "lang": {
+        "vn": "...<Page>*Một giọng nói vang vọng từ xa*",
+        "en": "...<Page>*A voice echoes from afar*",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...<Page>*Une voix résonne au loin*",
+        "pt": "...<Page>Uma voz ecoa de longe...",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_FirstTimeOnIslandStep1",
+      "lang": {
+        "vn": "Ngươi là ai mà dám xâm phạm hòn đảo thiên liêng của ta?!",
+        "en": "Who dares to trespass on my sacred island?!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Qui ose profaner mon île sacrée ?!",
+        "pt": "Quem ousa invadir minha ilha sagrada?!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_FirstTimeOnIslandStep2",
+      "lang": {
+        "vn": "...<Page>Thì ra là ngươi được Nữ Thần lựa chọn à... Thú vị thật đấy!<Page>Ta không ngờ lại có ngày này một lần nữa...<Page>Dù ngươi đã thuyết phục được hai người anh em của ta nhưng ta vẫn không hoàn toàn tinh tưởng ngươi.<Page>Hãy chứng minh cho ta thấy được ngươi xứng đáng với sự giúp đỡ của ta!",
+        "en": "...<Page>So you are the one chosen by the Goddess... Interesting!<Page>I never expected this day to come again...<Page>Even though you have convinced my two siblings, I still don't fully trust you.<Page>Prove to me that you are worthy of my help!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...<Page>Alors tu es <Pro:l'élu,l'élue>... Intéressant !<Page>Je ne pensais pas que ce jour arriverait...<Page>Même si tu as le soutien de mes frères et sœurs, je ne suis pas encore totalement convaincu.<Page>Prouve moi que tu es digne de confiance !",
+        "pt": "...<Page>Então você é <Pro:o,a> escolhid<Pro:o,a> pela Deusa... Interessante!<Page>Eu nunca imaginei que esse dia aconteceria novamente...<Page>Mesmo que tenha convencido meus dois irmãos, ainda não confio totalmente em você.<Page>Prove-me que é dign<Pro:o,a> da minha ajuda!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_FirstTimeOnIslandStep3",
+      "lang": {
+        "vn": "...<Page>Ta hy vọng ngươi sẽ vượt qua các thử thách của ta!<Page>Ta sẽ đợi ngươi ở trong!",
+        "en": "...<Page>I hope you will pass my challenges!<Page>I will wait for you inside!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "...<Page>J'espère que tu réussiras mes épreuves !<Page>Je t'attendrai à l'intérieur !",
+        "pt": "...<Page>Espero que passe pelos meus desafios!<Page>Vou te aguardar lá dentro!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_SeaGuardianPearlFound",
+      "lang": {
+        "vn": "Có vẻ như đây là viên ngọc trai ma thuật mà Thần Biển Cả đã nói đến.<Page>Nhưng nó là một vật rất quý giá với gia đình <Npc:Robert>.<Page>Chúng ta nên đánh tráo nó với một viên ngọc trai khác để tránh bị phát hiện.",
+        "en": "It seems that this is the magical pearl that the Sea Guardian mentioned.<Page>But it is a very precious item to <Npc:Robert>'s family.<Page>We should swap it with another pearl to avoid being discovered.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il semblerait que ce soit la perle magique dont a parlé le Gardien de la Mer.<Page>Mais c'est un objet très précieux pour la famille de <Npc:Robert>.<Page>Tu devrais la remplacer par une autre perle identique pour que personne ne remarque la différence.",
+        "pt": "Parece que esta é a pérola mágica que o Guardião do Mar mencionou.<Page>Mas é um objeto muito precioso para a família do <Npc:Robert>.<Page>É melhor trocar por outra pérola para evitar que descubram.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_Elevator",
+      "lang": {
+        "vn": "Bạn muốn di chuyển đến tầng nào?",
+        "en": "Do you want to move to which floor?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Aller à quel étage ?",
+        "pt": "Deseja ir para qual andar?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadiantCorpGeneratorBroken",
+      "lang": {
+        "vn": "Có vẻ như toàn bộ máy phát điện ở đây đã bị hỏng.<Page>Có lẻ họ sẽ cử người xuống đây để sửa chữa nó.<Page>Chúng ta cần phải tận dùng khoản thời gian này để tìm kiếm <Npc:Charles>!",
+        "en": "It seems that the entire generator here is broken.<Page>Maybe they will send someone down here to repair it.<Page>We need to make the most of this time to search for <Npc:Charles>!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as saboté tous les générateurs.<Page>Cela devrait suffire à faire diversion pour les gardes.<Page>Maintenant, allons chercher <Npc:Charles> !",
+        "pt": "Parece que esse gerador está todo quebrado.<Page>Talvez eles mandem alguém aqui para consertá-lo.<Page>Precisamos aproveitar esse meio-tempo para procurar <Npc:Charles>!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RadiantCorpBf80PuzzleSolved",
+      "lang": {
+        "vn": "Có vẻ như bây giờ có thể đi vào tầng thứ 100 của Radiant Corp rồi!",
+        "en": "It seems that now we can go to the 100th floor of Radiant Corp now!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu peux maintenant accéder au 100e étage de la Radiant Corp !",
+        "pt": "Parece que agora podemos ir para o andar nº 100 da Corporação Radiante!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RadiantCorpSkyGuardianReachCutscene_Step0",
+      "lang": {
+        "vn": "Đừng tiến thêm một bước nào nữa!<Page>Nếu không ta sẽ thổi bay ngươi!",
+        "en": "Don't take another step!<Page>Or I will blow you away!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Ne fais pas un pas de plus !<Page>Ou tu auras des soucis !",
+        "pt": "Não se atreva a dar mais um passo!<Page>Ou irei acabar com você!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RadiantCorpSkyGuardianReachCutscene_Step1",
+      "lang": {
+        "vn": "Nếu ngươi vẫn ngoan cố tiến lên như vậy thì ta sẽ tung hết sức để kết liễu ngươi ngay bây giờ!",
+        "en": "If you keep stubbornly moving forward like that, I will use all my strength to finish you off right now!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Si tu continues d'avancer, j'utiliserai toute ma force sur toi !",
+        "pt": "Se você insistir em prosseguir, usarei todas as minhas forças para te destruir em um piscar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RadiantCorpSkyGuardianReachCutscene_Step3",
+      "lang": {
+        "vn": "Mẹ?!...",
+        "en": "Mom?!...",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Maman ?!...",
+        "pt": "Mamãe?!...",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RadiantCorpSkyGuardianReachCutscene_Step10",
+      "lang": {
+        "vn": "Không phải ai cũng như nhau đâu anh trai à!",
+        "en": "Not everyone is the same, brother!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Chaque humain est différent, grand frère !",
+        "pt": "Nem todos são iguais, irmão!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RadiantCorpSkyGuardianReachCutscene_End",
+      "lang": {
+        "vn": "Cuộc sống hoà bình đã trở lại với thị trấn Aurora.<Page>Hãy tận hưởng những ngày tháng bình yên này nhé!",
+        "en": "Peaceful life has finally returned to Aurora Town.<Page>Enjoy these peaceful days!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La paix est enfin revenue à Aurora.<Page>Tu vas maintenant pouvoir profiter un peu de ta vie à Aurora !",
+        "pt": "E enfim a vida na cidade Aurora voltou a ser pacata.<Page>Aproveite estes dias de paz!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_FinalEvent_NoTurningBack",
+      "lang": {
+        "vn": "Không còn đường lùi nữa rồi!<Page>Hãy tiến lại gần <Npc:SkyGuardian>!",
+        "en": "No turning back now!<Page>Approach <Npc:SkyGuardian>!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu ne peux plus faire marche arrière !<Page>Approche-toi du <Npc:SkyGuardian> !",
+        "pt": "Agora não tem mais volta.<Page>Aproxime-se do <Npc:SkyGuardian>!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RadiantCorpMainDoorLocked",
+      "lang": {
+        "vn": "Một cánh cửa kì lạ... Có vẻ như nó được iểm phép để không thể mở được. Phải có một cách nào đó để mở nó.",
+        "en": "A strange door... It seems to be enchanted to be unopenable. There must be a way to open it.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Une étrange porte... Elle est scellée par une sorte de magie. Il doit bien exister un moyen de l'ouvrir !",
+        "pt": "Uma porta estranha... Ela parece ter um encanto que a mantém fechada. Deve haver uma maneira de abri-la.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_RadiantCorpMainDoorAlreadyCompletedStory",
+      "lang": {
+        "vn": "Có lẽ chúng ta không còn gì để làm ở đây nữa rồi!",
+        "en": "Maybe we have nothing left to do here!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "On dirait qu'il n'y a plus rien à faire ici !",
+        "pt": "Talvez não tenhamos mais nada para fazer aqui!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_SecurityAgent",
+      "lang": {
+        "vn": "Không phận sự, miễn vào!",
+        "en": "No entry without permission!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Entrée interdite sans autorisation !",
+        "pt": "Entrada proibida sem autorização!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_ProblemIdea",
+      "lang": {
+        "vn": "Có vẻ như phải tìm cách gì đó để dụ hai tên bảo vệ này ra khỏi đây.",
+        "en": "It seems we need to find a way to lure these two guards out of here.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il faut trouver un moyen d'éloigner ces deux gardes d'ici...",
+        "pt": "Parece que precisamos encontrar uma maneira de atrair esses dois guardas para fora daqui.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_RequireTalkingToHarold",
+      "lang": {
+        "vn": "Có vẻ như chúng ta không nên tự ý khởi động trò chơi này mà không thông báo trước cho người phụ trách!",
+        "en": "It seems we shouldn't start this game without notifying the person in charge first!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Il faut parler à <Npc:Harold> avant de commencer ce jeu.",
+        "pt": "Parece que não deveríamos começar este jogo sem avisar o responsável antes!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_NotEnoughGold",
+      "lang": {
+        "vn": "Bạn không có đủ vàng!",
+        "en": "You don't have enough gold!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'as pas assez d'or !",
+        "pt": "Você não tem dinheiro suficiente!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_CropContestNotAccepted",
+      "lang": {
+        "vn": "Bạn chưa tham gia cuộc thi nông sản!<Page>Hãy nói chuyện với <Npc:Estrella> để tham gia cuộc thi này!",
+        "en": "You haven't joined the crop contest!<Page>Talk to <Npc:Estrella> to participate in this contest!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu n'es pas encore inscrit !<Page>Parle à <Npc:Estrella> pour participer au concours de récoltes !",
+        "pt": "Você ainda não se inscreveu no concurso de plantações!<Page>Fale com <Npc:Estrella> para participar deste concurso!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_CropContestNoItem",
+      "lang": {
+        "vn": "Bạn có thể đặt 3 loại nông sản bất kỳ của mùa này lên bàn để có thể bắt đầu cuộc thi.",
+        "en": "You can place 3 different crops of this season on the table to start the contest.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu dois déposer 3 différentes cultures de cette saison sur la table pour démarrer le concours.",
+        "pt": "Você precisa colocar 3 plantações diferentes desta estação na bancada para começar o concurso.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_CropContestTableFull",
+      "lang": {
+        "vn": "Bạn đã đặt đủ 3 loại nông sản trên bàn rồi!<Page>Hãy thông báo với <Npc:Estrella> để bắt đầu cuộc thi!",
+        "en": "You have placed enough 3 different crops on the table!<Page>Notify <Npc:Estrella> to start the contest!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu as déposé 3 cultures différentes sur la table !<Page>Préviens <Npc:Estrella> pour lancer le concours !",
+        "pt": "Você colocou 3 plantações diferentes na bancada!<Page>Avise para <Npc:Estrella> começar o concurso!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_AddItemCropContestPrompt",
+      "lang": {
+        "vn": "Bạn có muốn sử dụng <Item:{0}> để tham gia cuộc thi không?",
+        "en": "Do you want to use <Item:{0}> to participate in the contest?",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Utiliser <Item:{0}> pour participer au concours ?",
+        "pt": "Deseja usar <Item:{0}> para participar do concurso?",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_CropContestNotCrop",
+      "lang": {
+        "vn": "Bạn không thể sử dụng vật phẩm này để tham gia cuộc thi này!",
+        "en": "You cannot use this item to participate in this contest!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu ne peux pas utiliser ça pour participer au concours !",
+        "pt": "Você não pode usar isto para participar deste concurso!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_CropContestNotCorrectSeason",
+      "lang": {
+        "vn": "Bạn không thể sử dụng vật phẩm này để tham gia cuộc thi này!<Page>Chỉ những loại cây trồng có thể thu hoạch trong mùa này mới được sử dụng để tham gia cuộc thi!",
+        "en": "You cannot use this item to participate in this contest!<Page>Only crops that can be harvested in this season can be used to participate in the contest!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu ne peux pas utiliser ça pour ce concours !<Page>Seules les cultures de cette saison sont acceptées !",
+        "pt": "Você não pode usar isto para participar deste concurso!<Page>Apenas plantações colhidas nesta estação podem ser usadas para participar do concurso!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Dlg_ChristmasDayMinigameActive",
+      "lang": {
+        "vn": "Trò chơi tìm quà Giáng Sinh vẫn đang diễn ra, hãy quay lại sau nhé!",
+        "en": "The Christmas gift-finding game is still active, please come back later!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "La chasse aux cadeaux de Noël est encore en cours, reviens plus tard !",
+        "pt": "O jogo de encontrar presentes de Natal ainda está valendo, volte mais tarde!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_StellaHeartEvent1_Choice1",
+      "lang": {
+        "vn": "Cậu rất có hiếu với ông bà của mình!",
+        "en": "You are very filial to your grandparents!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu es très attentionnée avec ton grand-père !",
+        "pt": "Você tem muito respeito pelo seu avô!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_StellaHeartEvent1_Choice2",
+      "lang": {
+        "vn": "Trông công việc của cậu nhàn quá nhỉ!",
+        "en": "Your job seems so easy!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Ça n'a pas l'air trop dur !",
+        "pt": "Seu trabalho parece moleza!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_StellaHeartEvent5_Choice",
+      "lang": {
+        "vn": "Từ nay tớ sẽ luôn ở đi picnic cùng cậu.",
+        "en": "From now on, I will always go on picnics with you.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je n'irai plus jamais à un pique-nique sans toi !",
+        "pt": "A partir de agora, eu sempre vou em piqueniques com você.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_JasonHeartEvent1_Choice1",
+      "lang": {
+        "vn": "Bản nhạc khá là hay!",
+        "en": "It sounds quite nice!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "J'aime beaucoup cette mélodie !",
+        "pt": "Eu adoraria!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_JasonHeartEvent1_Choice2",
+      "lang": {
+        "vn": "Bản nhạc chưa được hay lắm.",
+        "en": "It feels off.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Il y a plein de fausses notes...",
+        "pt": "Não sei se é uma boa.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_JasonHeartEvent2_Choice1",
+      "dailyDialogue": false,
+      "emotion": "Normal",
+      "lang": {
+        "vn": "Rồi mọi thứ sẽ ổn thôi!",
+        "en": "Everything will be fine!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tout finira par s'arranger !",
+        "pt": "Vai ficar tudo bem!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_JasonHeartEvent2_Choice2",
+      "dailyDialogue": false,
+      "emotion": "Normal",
+      "lang": {
+        "vn": "Có vẻ cậu hơi nhạy cảm rồi đấy!",
+        "en": "You seem a bit sensitive!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu es un peu sensible, non ?",
+        "pt": "Você parece um pouco sensível!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent3_ExplainToJasonParent",
+      "lang": {
+        "vn": "Và bạn đã đứng ra để nói chuyện với bố mẹ <Npc:Jason> rằng cậu ấy đã cố gắng rất nhiều để theo đuổi giấc mơ của mình và cậu ấy hứa khi nào thực hiện được ước mơ sẽ về nhà thăm 2 người.",
+        "en": "And you stood up to talk to <Npc:Jason>'s parents that he has worked very hard to pursue his dreams and he promised that when he achieves his dream, he will come home to visit them.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu expliques à ses parents que <Npc:Jason> travaille dur pour réaliser ses rêves et qu'il a promis de revenir les voir quand il aura atteint ses objectifs.",
+        "pt": "Você interveio para dizer aos pais de <Npc:Jason> que ele trabalhou muito duro para perseguir seus sonhos e prometeu que, quando os realizar, voltará para casa para visitá-los.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent4_Choice",
+      "lang": {
+        "vn": "Tớ luôn tin tưởng cậu mà!",
+        "en": "I always believe in you!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Oui, je crois en toi !",
+        "pt": "Você consegue tudo o que quiser!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_OnTheirWay",
+      "lang": {
+        "vn": "<Npc:Jason> và <P> lên chuyến xe đi đến thành phố nơi <Npc:Jason> từng sinh sống để tham gia cuộc thi.",
+        "en": "<Npc:Jason> and <P> took a bus to the city where <Npc:Jason> used to live to participate in the contest.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Jason> et <P> prennent le bus vers la ville d'où <Npc:Jason> est originaire, pour participer au concours.",
+        "pt": "<Npc:Jason> e <P> pegaram um ônibus para a cidade onde <Npc:Jason> costumava morar para participar do concurso.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_Choice1",
+      "lang": {
+        "vn": "Tớ ổn mà!",
+        "en": "I'm fine!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Ça va !",
+        "pt": "Estou bem!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_GoToTheStage",
+      "lang": {
+        "vn": "<Npc:Jason> và <P> cùng nhau tiến vào nơi tổ chức cuộc thi.<Page>Họ gặp bố mẹ <Npc:Jason> ở đó.<Page>Bọn họ đã cùng nhau trò chuyện rất vui vẻ để đợi cuộc thi bắt đầu.",
+        "en": "<Npc:Jason> and <P> entered the contest venue together.<Page>They met <Npc:Jason>'s parents there.<Page>They all had a great conversation while waiting for the contest to begin.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Jason> et <P> entrent ensemble dans la salle du concours.<Page>Ils y croisent les parents de <Npc:Jason>.<Page>Tout le monde discute en attendant le début du concours.",
+        "pt": "<Npc:Jason> e <P> entraram no local do concurso juntos.<Page>Lá, eles conheceram os pais de <Npc:Jason>.<Page>Juntos todos tiveram uma ótima conversa enquanto esperavam o início do concurso.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_WaitingForHisTurn",
+      "lang": {
+        "vn": "Cuộc thi bắt đầu và <Npc:Jason> đang hồi hộp chờ đợi đến lượt của anh ấy.",
+        "en": "The contest has begun and <Npc:Jason> is nervously waiting for his turn.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Le concours commence et <Npc:Jason> attend son tour. Il est très nerveux...",
+        "pt": "O concurso começou e <Npc:Jason> está nervoso esperando por sua vez.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_JasonTurn",
+      "lang": {
+        "vn": "\"Xin mời thí sinh <Npc:Jason> lên sân khấu!<Page>\".<Page>Đó là lúc <Npc:Jason> bước lên sân khấu.<Page>Anh ấy ngay ngắn ngồi vào trước chiếc piano và bắt đầu chơi bản nhạc của anh ấy.",
+        "en": "\"Please welcome contestant <Npc:Jason> to the stage!\".<Page>That's when <Npc:Jason> steps onto the stage.<Page>He calmly sits down at the piano and starts playing his song.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "\"Veuillez accueillir <Npc:Jason> sur scène !\".<Page><Npc:Jason> monte sur scène.<Page>Il s'assoit calmement au piano et commence à jouer sa chanson.",
+        "pt": "“Por favor, recebam o participante <Npc:Jason> no palco!”<Page>Então <Npc:Jason> entra no palco.<Page>Ele calmamente se senta ao piano e começa a tocar sua música.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_JasonFinished",
+      "lang": {
+        "vn": "Và cuộc thi đã đi đến hồi kết!<Page>Người dẫn chương trình thông báo rằng họ đã tìm ra người chiến thắng.<Page>Và người đó không ai khác chính là <Npc:Jason>.",
+        "en": "And the contest has come to an end!<Page>The host announces that they have found the winner.<Page>And that winner is none other than <Npc:Jason>.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Le concours touche à sa fin !<Page>L'animateur annonce qu'ils ont un gagnant.<Page>Et ce gagnant n'est autre que...<Page> <Npc:Jason> !",
+        "pt": "E o concurso chegou ao fim!<Page>O apresentador anuncia que foi decidido o vencedor.<Page>E esse vencedor não é ninguém menos que <Npc:Jason>.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_ContestEnd",
+      "lang": {
+        "vn": "<Npc:Jason> và <P> đến gặp bố mẹ của <Npc:Jason> một lần nữa sau cuộc thi.",
+        "en": "<Npc:Jason> and <P> went to see <Npc:Jason>'s parents once again after the contest.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Jason> et <P> retournent voir les parents de <Npc:Jason> après le concours.",
+        "pt": "<Npc:Jason> e <P> foram ver os pais de <Npc:Jason> mais uma vez depois do concurso.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_TimeToGoHome",
+      "lang": {
+        "vn": "Sau khi nghe xong những lời cảm động từ bố của <Npc:Jason>, họ chia tay nhau và hẹn gặp lại vào một ngày không xa.<Page><Npc:Jason> và <P> lên chuyến xe cuối cùng để trở lại thị trấn Aurora.",
+        "en": "After hearing the touching words from <Npc:Jason>'s father, they said goodbye to each other and promised to meet again someday.<Page><Npc:Jason> and <P> took the last bus back to Aurora.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Le père de <Npc:Jason> est fier de lui. Ils se disent au revoir en promettant de se revoir très vite.<Page><Npc:Jason> et <P> prennent le dernier bus pour rentrer à Aurora.",
+        "pt": "Depois de ouvirem algumas palavras emocionantes do pai de <Npc:Jason>, eles se despediram e prometeram se encontrar novamente algum dia.<Page><Npc:Jason> e <P> pegaram o último ônibus de volta para Aurora.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "JasonHeartEvent5_Choice2",
+      "lang": {
+        "vn": "Không sao đâu! Tớ cũng yêu cậu mà!",
+        "en": "It's okay! I love you too!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "C'était adorable. Moi aussi je t'aime !",
+        "pt": "Tá tudo bem! Eu também te amo!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent_Question",
+      "lang": {
+        "vn": "Cậu có vẻ có đam mê với pho tượng này nhỉ?",
+        "en": "You seem to be passionate about this statue, don't you?",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Cette statue t'intrigue, non ?",
+        "pt": "Você parece apaixonada por esta estátua, não?",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent_Choice1",
+      "lang": {
+        "vn": "Tớ tin!",
+        "en": "I believe in magic!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Oui j'y crois !",
+        "pt": "Eu acredito!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent_Choice2",
+      "lang": {
+        "vn": "Tớ không tin.",
+        "en": "I don't believe in magic!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Non je n'y crois pas,",
+        "pt": "Não acredito!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent2_Choice",
+      "lang": {
+        "vn": "Tớ sẽ đi cùng cậu!",
+        "en": "I'll go with you!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je viens avec toi si tu veux !",
+        "pt": "Eu vou com você!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent2_StoryTeller0",
+      "lang": {
+        "vn": "Rồi cả hai người họ cùng nhau đi xuống hầm mỏ.<Page><P> đi trước, <Npc:Claire> theo sau.",
+        "en": "Then they both went down into the mine together.<Page><P> led the way, with <Npc:Claire> following behind.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Claire> et <P> descendent ensemble dans la mine.",
+        "pt": "Então ambos desceram juntos para a mina.<Page><P> liderou o caminho, com <Npc:Claire> seguindo atrás.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent2_StoryTeller1",
+      "lang": {
+        "vn": "Cả hai đã có một khoảng thời gian rất vui ở hầm mỏ.<Page>Họ cùng nhau trở lại mặt đất.",
+        "en": "They both had a great time in the mine.<Page>They returned to the surface together.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Après avoir passé un bon moment dans la mine, <Npc:Claire> et <P> remontent ensemble à la surface.",
+        "pt": "Os dois se divertiram muito na mina.<Page>Eles voltaram juntos à superfície.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent3_Choice",
+      "lang": {
+        "vn": "Tớ tin là sẽ có một ngày họ sẽ tin cậu thôi!",
+        "en": "I believe that one day they will believe in you!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Un jour ils croiront en toi !",
+        "pt": "Acredito que, um dia, eles vão confiar em você!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Diary_14Days",
+      "lang": {
+        "vn": "Bạn đã trải nghiệm xong 5 ngày của Demo rồi mà!",
+        "en": "You have completed 5 days of the Demo!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu as terminé la démo !",
+        "pt": "Você completou os 14 dias da versão de demonstração!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent4_StoryTeller0",
+      "lang": {
+        "vn": "<P> đã đứng ra để giải thích về đam mê và ước mơ của <Npc:Claire> cho <Npc:Robert> và <Npc:Sophie> nghe.",
+        "en": "<P> stood up to explain <Npc:Claire>'s passion and dreams to <Npc:Robert> and <Npc:Sophie>.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> se lève pour expliquer la passion et les rêves de <Npc:Claire> à <Npc:Robert> et <Npc:Sophie>.",
+        "pt": "<P> interveio para explicar a paixão e os sonhos de <Npc:Claire> para <Npc:Robert> e <Npc:Sophie>.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent4_StoryTeller1",
+      "lang": {
+        "vn": "Hai người họ dần hiểu được nguyện vọng bấy lâu nay của con gái mình.",
+        "en": "They gradually understood their daughter's long-standing aspirations.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Ils comprennent peu à peu les aspirations de leur fille et la tension redescend.",
+        "pt": "Eles aos poucos passaram a entender os sonhos de longa data da filha.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent4_StoryTeller2",
+      "lang": {
+        "vn": "Tất cả đều vui vẻ vì đã giải quyết được vấn đề.<Page>Bố mẹ của <Npc:Claire> rời đi để lại <P> và <Npc:Claire> ở lại trò chuyện cùng nhau.",
+        "en": "Everyone was happy to have resolved the issue.<Page><P> and <Npc:Claire> stayed behind to chat together.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tout le monde est apaisé et le problème est réglé.<Page><P> et <Npc:Claire> restent un moment pour discuter.",
+        "pt": "Todos ficaram felizes por o problema ser resolvido.<Page><P> e <Npc:Claire> ficaram para trás para conversar juntos.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent5_Choice",
+      "lang": {
+        "vn": "Tớ đã hoàn thành căn phòng này cho cậu đấy!",
+        "en": "I've finished this room for you!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je l'ai fait pour toi...",
+        "pt": "Eu completei a sala pra você!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ClaireHeartEvent5_StoryTeller0",
+      "lang": {
+        "vn": "<P> và <Npc:Claire> đã rất vui vẻ bên nhau.<Page>Giờ đây họ sẽ mãi mãi bên nhau!",
+        "en": "<P> and <Npc:Claire> were very happy together.<Page>Now they will be together forever!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Claire> sont vraiment heureux ensemble.<Page>Désormais, ils seront toujours côte à côte !",
+        "pt": "<P> e <Npc:Claire> estavam muito felizes juntos.<Page>Agora, ficarão juntos para sempre!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEventChoice",
+      "lang": {
+        "vn": "Cũng hơi mệt xíu!",
+        "en": "A little tired!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je suis juste un peu <Pro:fatigué,fatiguée> !",
+        "pt": "Só estou um pouco cansad<Pro:o,a>!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEventChoice2",
+      "lang": {
+        "vn": "Cảm ơn cậu Tae!",
+        "en": "Thank you, Tae!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Merci, Tae !",
+        "pt": "Obrigad<Pro:o,a>, Tae!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent2Choice1",
+      "lang": {
+        "vn": "Đó là loại cỏ gì vậy?",
+        "en": "What kind of grass is that?",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Quel genre de plante ?",
+        "pt": "Que tipo de planta?",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent2Choice2",
+      "lang": {
+        "vn": "Tớ sẽ giúp tìm kiếm nó cho cậu!",
+        "en": "I'll help you find it!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je vais t'aider à la trouver !",
+        "pt": "Eu te ajudo a procurar!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent3Choice",
+      "lang": {
+        "vn": "Cậu phải khám cho mọi người mà không có bác sĩ Nora sao?",
+        "en": "You have to examine everyone without Doctor Nora?",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu dois examiner tout le monde sans le dr Nora ?",
+        "pt": "Você precisa examinar todo mundo sem a Dra. Nora?",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent3Choice2",
+      "lang": {
+        "vn": "Tớ thấy cậu đã làm việc rất tốt!",
+        "en": "I see you have done a great job!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je trouve que tu t'en sors très bien !",
+        "pt": "Você fez um ótimo trabalho!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent4Choice1",
+      "lang": {
+        "vn": "Tôi có thứ này cho cậu!",
+        "en": "I have something for you!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "J'ai quelque chose pour toi !",
+        "pt": "Tenho algo pra te dar!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent4Choice2",
+      "lang": {
+        "vn": "Cậu nhớ ghi tên tôi vào luận án nhé!",
+        "en": "Make sure to include my name in the thesis!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "N'oublie pas de mettre mon nom dans la thèse !",
+        "pt": "Só não se esqueça de incluir meu nome na tese!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent4Choice3",
+      "lang": {
+        "vn": "Cậu vừa nói nhỏ gì vậy?",
+        "en": "What did you just whisper?",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Qu'est-ce que tu as chuchoté ?",
+        "pt": "O que você tava sussurrando?",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent4_StoryTeller",
+      "lang": {
+        "vn": "<Npc:Tae> cuối cùng cũng có được nguyên liệu cuối cùng cho công thức của anh ấy.<Page><P> rất vui vẻ vì đã giúp được <Npc:Tae>.<Page>Cùng chờ xem kết quả nhé!",
+        "en": "<Npc:Tae> finally got the last ingredient for his recipe.<Page><P> is very happy to have helped <Npc:Tae>.<Page>Let's wait and see the result!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Tae> a enfin obtenu le dernier ingrédient pour sa formule.<Page><P> est très <Pro:content,contente> de l'avoir aidé.<Page>Attendons de voir le résultat !",
+        "pt": "<Npc:Tae> finalmente conseguiu o último ingrediente para seu remédio.<Page><P> ficou muito feliz por ter ajudado <Npc:Tae>.<Page>Vamos esperar pra ver os resultados!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent5Choice1",
+      "lang": {
+        "vn": "Cảm ơn cậu đã bỏ công sức ra để giúp mọi người!",
+        "en": "Thank you for putting in the effort to help everyone!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Merci pour tout ce que tu fais pour les autres !",
+        "pt": "Obrigad<Pro:o,a> por se esforçar pra ajudar todos!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent5Choice2",
+      "dailyDialogue": false,
+      "emotion": "Normal",
+      "lang": {
+        "vn": "Tôi cũng yêu cậu, Tae!",
+        "en": "I love you too, Tae!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je t'aime aussi, Tae !",
+        "pt": "Eu também te amo, Tae!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "TaeHeartEvent5_StoryTeller",
+      "lang": {
+        "vn": "<Npc:Tae> và <P> đã có một thời gian vui vẻ bên nhau. Giờ đây tình cảm của họ càng thêm gắn bó.",
+        "en": "<Npc:Tae> and <P> had a great time together. Now their feelings for each other have grown even stronger.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Tae> et <P> passent un super moment ensemble. Leurs sentiments se renforcent encore plus.",
+        "pt": "<Npc:Tae> e <P> se divertiram muito juntos. Agora seus sentimentos um pelo outro ficaram ainda mais fortes.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEventChoice1",
+      "lang": {
+        "vn": "Tớ nghĩ rằng bố cậu sẽ bỏ qua thôi.",
+        "en": "I think your dad will forgive you.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Dis lui la vérité, il te pardonnera.",
+        "pt": "Seu pai vai te perdoar.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent2Choice1",
+      "lang": {
+        "vn": "Có tớ muốn biết!",
+        "en": "I want to know!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Oui montre moi !",
+        "pt": "Eu quero!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent2Choice2",
+      "lang": {
+        "vn": "Cậu giỏi quá, Lan!",
+        "en": "You're so good at this, Lan!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu en sais des choses, Lan !",
+        "pt": "Você é tão boa nisso, Lan!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent3Choice1",
+      "lang": {
+        "vn": "Trông cậu có vẻ buồn!",
+        "en": "You look sad!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu as l'air triste !",
+        "pt": "Você parece triste!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent3Choice2",
+      "lang": {
+        "vn": "Tớ thấy món ăn của cậu rất có chất riêng và cũng rất ngon nữa.",
+        "en": "I think your dish has its own unique flavor and is very delicious.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je trouve que tu cuisines très bien !",
+        "pt": "Suas comidas tem seu próprio sabor único e são muito gostosas.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent3Choice3",
+      "lang": {
+        "vn": "Cậu sẽ thành công thôi!",
+        "en": "You'll succeed!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu vas réussir !",
+        "pt": "Você vai conseguir.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent4Choice1",
+      "lang": {
+        "vn": "Tớ rất sẵn lòng!",
+        "en": "I'm very willing!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Avec plaisir !",
+        "pt": "Eu quero muito!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent4Choice2",
+      "lang": {
+        "vn": "Các món cậu nấu đều thuộc hàng tuyệt phẩm!",
+        "en": "The dishes you cook are all masterpieces!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Ce sont de véritables chefs-d'œuvre !",
+        "pt": "As comidas que você faz são todas obras de arte!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent4_StoryTeller",
+      "lang": {
+        "vn": "Cả hai đã rất vui ngày hôm nay.<Page><Npc:Lan> có vẻ đã học hỏi thêm đường nhiều điều. Hi vọng cô ấy có thể áp dụng những gì đã học hôm nay để nấu một món ăn khiến cho bố cô ấy phải tự hào.",
+        "en": "Both of them had a great time today.<Page><Npc:Lan> seems to have learned a lot of new things. Hopefully, she can apply what she learned today to cook a dish that makes her father proud.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Lan> et <P> passent un super moment ensemble.<Page><Npc:Lan> semble avoir appris beaucoup de choses. Peut-être pourra-t-elle réaliser un plat dont son père sera fier.",
+        "pt": "<Pro:Os,As> duas se divertiram muito hoje.<Page><Npc:Lan> parece ter aprendido muitas coisas novas. Com sorte, ela pode aplicar o que aprendeu hoje para cozinhar um prato que vai deixar seu pai orgulhoso.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent5_StoryTeller0",
+      "lang": {
+        "vn": "Tất cả bọn họ cùng vui vẻ thưởng thức món ăn mới do <Npc:Lan> tự nghĩ ra.<Page>Ai nấy đều hào hứng trước hương vị độc đáo của nó.",
+        "en": "They all happily enjoyed the new dish created by <Npc:Lan>.<Page>Everyone was excited about its unique flavor.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tout le monde semble apprécier le nouveau plat de <Npc:Lan>.",
+        "pt": "Todos gostaram do novo prato criado por <Npc:Lan>.<Page>Todos estavam animados com seu sabor único.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent5Choice1",
+      "lang": {
+        "vn": "Không còn mỹ từ nào để miêu tả về sự xuất sắc của món ăn này!",
+        "en": "There are no words left to describe the excellence of this dish!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je me suis vraiment <Pro:régalé,régalée> !",
+        "pt": "Não há palavras para descrever a excelência deste prato!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent5_StoryTeller1",
+      "lang": {
+        "vn": "Mọi người cùng nói chuyện vui vẻ bên nhau một lúc sau đó.<Page><Npc:Lan> có vẻ là người hạnh phúc nhất hôm nay vì đã được bố cô ấy chấp nhận.<Page>Cô ấy rủ <P> ra ngoài để hít thở không khí.",
+        "en": "Everyone chatted happily together for a while afterward.<Page><Npc:Lan> seemed to be the happiest person today for being accepted by her father.<Page>She invited <P> outside for some fresh air.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tout le monde discute joyeusement.<Page><Npc:Lan> est heureuse que son talent soit reconnu par son père.<Page>Puis elle invite <P> à sortir prendre l'air.",
+        "pt": "Todos conversaram felizes juntos por um tempo.<Page><Npc:Lan> parecia ser a pessoa mais feliz do mundo por ser aceita por seu pai.<Page>Ela convidou <P> para sair e tomar um ar fresco.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent5Choice2",
+      "lang": {
+        "vn": "Tớ cũng yêu cậu, Lan!",
+        "en": "I love you too, Lan!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je t'aime aussi, Lan !",
+        "pt": "Eu também te amo, Lan!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "LanHeartEvent5_StoryTeller2",
+      "lang": {
+        "vn": "<Npc:Lan> cuối cùng cũng thấy nhẹ nhỏm vì đã thổ lộ tình cảm của cô ấy với <P>!<Page>Họ đã trải qua những giây phút tuyệt vời bên nhau.<Page><Npc:Lan> cảm thấy hạnh phúc hơn bao giờ hết.<Page>Hi vọng cuộc tình của họ sẽ mãi bền chặt bên nhau.",
+        "en": "<Npc:Lan> finally feels relieved after confessing her feelings to <P>!<Page>They have shared wonderful moments together.<Page><Npc:Lan> feels happier than ever.<Page>Hopefully, their love will last forever.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Lan> est soulagée d'avoir pu avouer ses sentiments à <P> !<Page><Pro:Ils,Elles> ont passé un merveilleux moment.<Page><Npc:Lan> est plus heureuse que jamais.<Page>Espérons que leur amour dure pour toujours.",
+        "pt": "<Npc:Lan> finalmente se sente aliviada depois de confessar seus sentimentos para <P>!<Page>El<Pro:e,a>s compartilharam momentos maravilhosos junt<Pro:o,a>s.<Page><Npc:Lan> se sente mais feliz do que nunca.<Page>Com sorte, seu amor irá durar para sempre.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent1Choice1",
+      "lang": {
+        "vn": "Cậu nên suy nghĩ tích cực hơn!",
+        "en": "You should think more positively!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu devrais regarder les choses sous un autre angle !",
+        "pt": "Você deveria ser mais positivo!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent1Choice2",
+      "lang": {
+        "vn": "Cậu thật vô dụng.",
+        "en": "You're useless.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu te décourages trop facilement.",
+        "pt": "Você é um inútil.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent2Choice",
+      "lang": {
+        "vn": "Có vẻ cậu gánh vác nhiều áp lực trên vai quá nhỉ!",
+        "en": "It seems you have a lot of pressure on your shoulders!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Avoir un père célèbre peut parfois mettre la pression.",
+        "pt": "Você parece estar sob muita pressão!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent3Choice",
+      "lang": {
+        "vn": "Cậu nên nghỉ ngơi để lấy lại tinh thần!",
+        "en": "You should take a break to refresh your mind!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu devrais faire une pause pour te vider la tête !",
+        "pt": "Faça uma pausa pra refrescar a mente!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent3_StoryTeller",
+      "lang": {
+        "vn": "<P> và <Npc:Evan> đã ngồi uống rượu cùng nhau rất vui vẻ. Họ chia sẻ cho nhau những câu chuyện trong cuộc sống.<Page><Npc:Evan> cảm thấy nhẹ nhõm hơn rất nhiều sau khi nói chuyện với <P>.",
+        "en": "<P> and <Npc:Evan> had a great time drinking together. They shared stories about their lives.<Page><Npc:Evan> felt much relieved after talking to <P>.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Evan> passent un bon moment à boire un verre ensemble. Ils partagent les tracas de leur quotidien.<Page><Npc:Evan> se sent un peu mieux après avoir parlé avec <P>.",
+        "pt": "<P> e <Npc:Evan> se divertiram muito bebendo juntos. Eles compartilharam histórias sobre suas vidas.<Page><Npc:Evan> se sentiu muito aliviado depois de conversar com <P>.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent4Choice1",
+      "lang": {
+        "vn": "Hãy để tôi giúp cậu giải thích!",
+        "en": "Let me help you explain!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Laisse-moi lui parler !",
+        "pt": "Deixa que eu te ajudo a explicar!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent4_StoryTeller",
+      "lang": {
+        "vn": "<P> đã đứng ra để giải thích về kế hoạch của <Npc:Evan> cho <Npc:Charles> hiểu.<Page>Cuối cùng thì <Npc:Charles> cũng dần nhận ra được ước mơ của con trai mình.",
+        "en": "<P> stood up to explain <Npc:Evan>'s plan to <Npc:Charles>.<Page>Finally, <Npc:Charles> gradually realized his son's dream.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> se lève pour expliquer le projet d'<Npc:Evan> à <Npc:Charles>.<Page>Au fil de la conversasion, <Npc:Charles> comprend un peu mieux le rêve de son fils.",
+        "pt": "<P> interveio para explicar o plano de <Npc:Evan> para <Npc:Charles>.<Page>Finalmente, <Npc:Charles> gradualmente realizou o sonho de seu filho.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent5_StoryTeller0",
+      "lang": {
+        "vn": "Mọi thứ diễn ra khá suôn sẻ.<Page><Npc:Evan> đã rất vui khi anh ấy đã hoàn thành được dự án mơ ước của mình.<Page>Mọi người rất tự hào về thành quả mà <Npc:Evan> đã đạt được.",
+        "en": "Everything went quite smoothly.<Page><Npc:Evan> was very happy to have completed his dream project.<Page>Everyone was proud of the achievement that <Npc:Evan> had accomplished.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tout se passe bien.<Page><Npc:Evan> est très heureux d'avoir terminé son projet.<Page>Tout le monde est fier de ce qu'il a accompli.",
+        "pt": "Tudo correu muito bem.<Page><Npc:Evan> ficou muito feliz por ter concluído o projeto dos seus sonhos.<Page>Todos estavam orgulhosos da conquista que <Npc:Evan> havia conseguido.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent5Choice1",
+      "lang": {
+        "vn": "Tớ cũng yêu cậu, Evan!",
+        "en": "I love you too, Evan!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Moi aussi je t'aime, Evan !",
+        "pt": "Eu também te amo, Evan!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "EvanHeartEvent5_StoryTeller1",
+      "lang": {
+        "vn": "<P> và <Npc:Evan> đã trao nhau cái ôm thật nồng ấm.<Page>Họ đã có một khoản thời gian tuyệt vời bên nhau.<Page>Hi vọng tình cảm của họ sẽ tiến xa hơn nữa trong tương lai.",
+        "en": "<P> and <Npc:Evan> shared a warm hug.<Page>They had a wonderful time together.<Page>Hopefully, their relationship will progress further in the future.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Evan> se prennent dans les bras.<Page>Ils passent un moment merveilleux ensemble.<Page>Leur relation avance toujours plus !",
+        "pt": "<P> e <Npc:Evan> compartilharam um abraço caloroso.<Page>Eles se divertiram muito juntos.<Page>Com sorte, o relacionamento deles irá progredir ainda mais no futuro.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent1Choice1",
+      "lang": {
+        "vn": "Tôi sẻ giúp cậu sửa nó!",
+        "en": "I'll help you fix it!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je vais t'aider à la réparer !",
+        "pt": "Vou te ajudar a consertar.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent1Choice2",
+      "lang": {
+        "vn": "Chỉ là một chiếc cần câu thôi mà!",
+        "en": "It's just a fishing rod!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "C'est juste une canne à pêche hein !",
+        "pt": "É só uma vara de pesca!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent1_StoryTeller",
+      "lang": {
+        "vn": "<P> đã giúp <Npc:Haruto> sửa lại chiếc cần câu.<Page><Npc:Haruto> rất vui vì đã có thể tiếp tục câu cá.",
+        "en": "<P> helped <Npc:Haruto> fix his fishing rod.<Page><Npc:Haruto> was very happy to be able to continue fishing.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> aide <Npc:Haruto> à réparer sa canne à pêche.<Page><Npc:Haruto> est très content de pouvoir continuer à pêcher.",
+        "pt": "<P> ajudou <Npc:Haruto> a consertar sua vara de pesca.<Page><Npc:Haruto> ficou muito feliz por poder continuar pescando.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent2Choice",
+      "lang": {
+        "vn": "Có vẻ cậu rất thành thạo với việc câu cá nhỉ!",
+        "en": "You seem to be very skilled at fishing!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu es vraiment doué pour la pêche !",
+        "pt": "Você parece pescar muito bem!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent3Choice",
+      "lang": {
+        "vn": "Xin lỗi vì những gì cậu đã trải qua.",
+        "en": "Sorry for what you've been through.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Désolé pour tout ce que tu as traversé.",
+        "pt": "Sinto muito pelo que está passando.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent4Choice",
+      "lang": {
+        "vn": "Tôi có thể giúp cậu!",
+        "en": "I can help you!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je peux t'aider !",
+        "pt": "Eu posso te ajudar!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent4_StoryTeller0",
+      "lang": {
+        "vn": "<P> và <Npc:Haruto> cùng nhau sửa chữa chiếc thuyền cũ.<Page>Họ cười nói vui vẻ trong suốt quá trình sửa chữa.",
+        "en": "<P> and <Npc:Haruto> worked together to repair the old boat.<Page>They laughed and talked happily throughout the repair process.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Haruto> réparent le vieux bateau ensemble.<Page>Ils rient et discutent de tout et de rien pendant la réparation.",
+        "pt": "<P> e <Npc:Haruto> trabalharam juntos para consertar o barco velho.<Page>Eles riram e conversaram alegremente durante todo o processo de conserto.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent4_StoryTeller1",
+      "lang": {
+        "vn": "<P> và <Npc:Haruto> cùng nhau đẩy chiếc thuyền về phía bãi biển.<Page>Tuy hơi nặng nhưng họ vẫn rất vui vẻ.",
+        "en": "<P> and <Npc:Haruto> pushed the boat towards the beach together.<Page>Although it was a bit heavy, they were still very happy.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Haruto> essayent de pousser le bateau vers la plage.<Page>Ils y parviennent bien qu'il soit un peu lourd.",
+        "pt": "<P> e <Npc:Haruto> empurraram o barco em direção à praia juntos.<Page>Embora fosse um pouco pesado, eles ainda estavam muito felizes.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent5Choice1",
+      "lang": {
+        "vn": "Không hề! Khung cảnh ở đây thật tuyệt vời!",
+        "en": "Not at all! The scenery here is wonderful!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Pas du tout ! Le paysage est magnifique ici !",
+        "pt": "De jeito nenhum! A vista aqui é maravilhosa!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent5Choice2",
+      "lang": {
+        "vn": "Tôi cũng yêu cậu lắm, Haruto!",
+        "en": "I love you too, Haruto!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je t'aime aussi, Haruto !",
+        "pt": "Eu também te amo, Haruto!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent5Choice3",
+      "lang": {
+        "vn": "Cậu cũng tuyệt vời mà!",
+        "en": "You're amazing too!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Toi aussi, tu es incroyable !",
+        "pt": "Você que é!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent5_StoryTeller0",
+      "lang": {
+        "vn": "<P> và <Npc:Haruto> cùng nhau ra khơi.<Page>Họ cười nói vui vẻ trên suốt chuyến đi.",
+        "en": "<P> and <Npc:Haruto> went out to sea together.<Page>They laughed and talked happily throughout the trip.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Haruto> partent ensemble en mer.<Page>Ils rient et discutent à cœur ouvert tout le long du voyage.",
+        "pt": "<P> e <Npc:Haruto> foram para o mar juntos.<Page>Eles riram e conversaram alegremente durante toda a viagem.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HarutoHeartEvent5_StoryTeller1",
+      "lang": {
+        "vn": "Họ đã có một ngày tuyệt vời trên biển.<Page><Npc:Haruto> cảm thấy rất hạnh phúc khi có <P> bên cạnh.",
+        "en": "They had a wonderful day at sea.<Page><Npc:Haruto> felt very happy to have <P> by his side.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Ils passent une journée merveilleuse.<Page><Npc:Haruto> est très heureux d'avoir <P> à ses côtés.",
+        "pt": "Eles tiveram um ótimo dia no mar.<Page><Npc:Haruto> estava muito feliz por ter <P> ao seu lado.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent1Choice1",
+      "lang": {
+        "vn": "Tôi thấy cậu làm việc rất chăm chỉ.",
+        "en": "I see you working very hard.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je vois bien que tu travailles dur !",
+        "pt": "Eu te vejo trabalhando muito bem.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent1Choice2",
+      "lang": {
+        "vn": "Cậu nên cẩn thận hơn.",
+        "en": "You should be more careful.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu devrais faire plus attention.",
+        "pt": "Seja mais cuidadosa.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent2Choice1",
+      "lang": {
+        "vn": "Tớ cũng thích truyện tranh!",
+        "en": "I like comics too!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "J'adore les BD !",
+        "pt": "Eu gosto de quadrinhos!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent2Choice2",
+      "lang": {
+        "vn": "Tớ không thích truyện tranh lắm.",
+        "en": "Not a fan of comics.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Bof... C'est pas trop mon truc.",
+        "pt": "Não sou fã de quadrinhos.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent2_StoryTeller1",
+      "lang": {
+        "vn": "<P> và <Npc:Riley> vui vẻ đọc truyện tranh cùng nhau.<Page>Họ đã có một khoảng thời gian rất vui vẻ.",
+        "en": "<P> and <Npc:Riley> happily read comics together.<Page>They had a great time.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Riley> lisent quelques BD ensemble.<Page><Pro:Ils,Elles> passent un super moment.",
+        "pt": " <P> e <Npc:Riley> alegremente leram quadrinhos junt<Pro:o,a>s.<Page>El<Pro:e,a>s se divertiram muito.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent2Choice3",
+      "lang": {
+        "vn": "Tớ sẽ chơi thử!",
+        "en": "I'll give it a try!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je veux bien essayer !",
+        "pt": "Vou tentar!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent2Choice4",
+      "lang": {
+        "vn": "Tớ không có hứng thú với trò chơi điện tử.",
+        "en": "I'm not interested in video games.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Les jeux vidéo ne m'intéressent pas.",
+        "pt": "Não me interesso por jogos.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent2_StoryTeller2",
+      "lang": {
+        "vn": "<Npc:Riley> chỉ cho <P> vài mẹo chơi trò chơi điện từ.<Page>Họ đã cười nói rất vui trong suốt buổi chơi.",
+        "en": "<Npc:Riley> showed <P> some tips for playing video games.<Page>They laughed and talked happily throughout the gaming session.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Riley> montre à <P> quelques astuces pour combattre un gos boss.<Page><Pro:Ils,Elles> rient et discutent pendant toute la session.",
+        "pt": "<Npc:Riley> mostrou a <P> algumas dicas de como jogar.<Page>El<Pro:e,a>s riram e conversaram alegremente durante toda a jogatina.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent3Choice",
+      "lang": {
+        "vn": "Đừng buồn Riley, vẫn còn có tớ và bố cậu mà!",
+        "en": "Don't be sad Riley, you still have me and your dad!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "J'aimerais faire quelque chose pour que tu sois moins triste.",
+        "pt": "Não fique triste Riley, você ainda tem a mim e ao seu pai!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent4_StoryTeller0",
+      "lang": {
+        "vn": "<P> cảm thấy lo lắng và vội vàng đưa <Npc:Riley> đến phòng khám.",
+        "en": "<P> felt worried and hurriedly took <Npc:Riley> to the clinic.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> s'inquiète et emmène <Npc:Riley> en urgence à la clinique.",
+        "pt": "<P> se sentiu preocupada e levou <Npc:Riley> apressadamente para a clínica.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent4_StoryTeller1",
+      "lang": {
+        "vn": "Thật may mắn vì đã có bác sĩ <Npc:Nora> ở đây.<Page>Cô ấy hứa sẽ chăm sóc <Npc:Riley> thật tốt.<Page><P> cảm thấy nhẹ nhõm khi thấy <Npc:Riley> an toàn.<Page><Npc:Riley> đã hoàn toàn bình phục sau 1 giờ.",
+        "en": "Fortunately, Doctor <Npc:Nora> was here.<Page>She promised to take good care of <Npc:Riley>.<Page><P> felt relieved to see <Npc:Riley> safe.<Page><Npc:Riley> fully recovered after 1 hour.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Dr <Npc:Nora> promet de bien s'occuper de <Npc:Riley>.<Page><P> est <Pro:soulagé,soulagée> de la savoir en sécurité.<Page><Npc:Riley> reprend ses esprits au bout d'une heure.",
+        "pt": "Felizmente, a Dra. <Npc:Nora> estava lá.<Page>Ela prometeu cuidar bem da <Npc:Riley>.<Page><P> se sentiu aliviad<Pro:o,a> ao ver <Npc:Riley> bem.<Page><Npc:Riley> se recuperou totalmente depois de 1 hora.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent4Choice",
+      "lang": {
+        "vn": "Thấy cậu an toàn là mình yên tâm rồi.",
+        "en": "Seeing you safe makes me feel relieved.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu as repris des couleurs, je suis <Pro:rassuré,rassurée>.",
+        "pt": "Te ver bem me deixa aliviad<Pro:o,a>.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent4Choice2",
+      "lang": {
+        "vn": "Cậu nên chăm lo cho sức khỏe của mình hơn!",
+        "en": "You should take better care of your health!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu devrais faire un peu plus attention à toi !",
+        "pt": "Você deve cuidar melhor da sua saúde!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent5_StoryTeller0",
+      "lang": {
+        "vn": "<Npc:Riley> đã dẫn <P> đến một nơi rất đặc biệt với cô ấy.<Page>Hai người đã trò chuyện vui vẻ trong suốt chuyến đi.",
+        "en": "<Npc:Riley> took <P> to a very special place for her.<Page>The two of them chatted happily throughout the trip.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Npc:Riley> emmène <P> dans un endroit qui lui est cher.<Page><Pro:Ils,Elles> discutent de tout et de rien durant le trajet.",
+        "pt": "<Npc:Riley> levou <P> a um lugar muito especial para ela.<Page><Pro:O,A>s d<Pro:oi,ua>s conversaram alegremente durante toda a viagem.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent5_StoryTeller1",
+      "lang": {
+        "vn": "Dù nơi đây chứa rất nhiều kỉ niệm đối với <Npc:Riley>, nhưng cô ấy cảm thấy rất vui vì đã có thể chia sẻ nó với <P>.<Page>Họ cùng nhau đọc sách vui vẻ bên nhau.",
+        "en": "Although this place holds many memories for <Npc:Riley>, she feels very happy to be able to share it with <P>.<Page>They happily read books together.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Même si cet endroit rappelle beaucoup de souvenirs à <Npc:Riley>, elle est très heureuse de pouvoir y emmener <P>.<Page><Pro:Ils,Elles> lisent des livres ensemble et profitent de l'instant.",
+        "pt": "Embora este lugar guarde muitas memórias, <Npc:Riley> se sente muito feliz por poder compartilhá-lo com <P>.<Page>El<Pro:e,a>s leram livros junt<Pro:o,a>s com muita alegria.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent5Choice",
+      "lang": {
+        "vn": "Cậu không cần thiết phải làm vậy đâu Riley!",
+        "en": "You don't have to do that, Riley!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu n'as pas besoin de faire ça, Riley !",
+        "pt": "Não precisa fazer isso, Riley!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent5_StoryTeller2",
+      "lang": {
+        "vn": "Cả hai người đã có một buổi hẹn hò thật tuyệt vời!<Page>Họ cùng nhau tận hưởng từng khoảnh khắc bên nhau.",
+        "en": "Both of them had a wonderful date!<Page>They enjoyed every moment together.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<Pro:Ils,Elles> passent un moment unique et savourent chaque instant ensemble.",
+        "pt": "Amb<Pro:o,a>s tiveram um encontro maravilhoso!<Page>El<Pro:e,a>s aproveitaram cada momento junt<Pro:o,a>s.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent5Choice2",
+      "lang": {
+        "vn": "Tớ yêu cậu nhiều lắm, Riley!",
+        "en": "I love you so much, Riley!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Je t'aime tellement, Riley !",
+        "pt": "Eu te amo tanto, Riley!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "RileyHeartEvent5_StoryTeller3",
+      "lang": {
+        "vn": "<P> và <Npc:Riley> đã thổ lộ tình cảm của mình cho nhau.<Page>Hi vọng tình cảm của họ sẽ mãi bền chặt bên nhau.",
+        "en": "<P> and <Npc:Riley> confessed their feelings to each other.<Page>Hopefully, their love will last forever.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> et <Npc:Riley> s'avouent leurs sentiments.<Page>Espérons que leur amour dure pour toujours !",
+        "pt": "<P> e <Npc:Riley> confessaram seus sentimentos um ao outro.<Page>Com sorte, seu amor irá durar para sempre.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "GoddessPerfectionEvent0",
+      "lang": {
+        "vn": "...<Page>Con có nghe thấy ta không, <P>?",
+        "en": "...<Page>Can you hear me, <P>?",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "<P> ...<Page>Tu m'entends <P> ?",
+        "pt": "...<Page><P>, consegue me ouvir?",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "GoddessPerfectionEvent1",
+      "lang": {
+        "vn": "Lại đây này, P>!",
+        "en": "Come here, <P>!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Viens par ici <P> !",
+        "pt": "Venha aqui, <P>!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "GoddessPerfectionEvent5",
+      "lang": {
+        "vn": "Chúc mừng bạn đã hoàn thành 100% tựa game này.<Page>Tôi rất vui vì bạn đã có thể trải nghiệm hết tất cả những gì mà chúng tôi muốn mang đến cho bạn.<Page>Hy vọng bạn sẽ tiếp tục ủng hộ chúng tôi trong những dự án sắp tới.<Page>Đừng quên để lại 1 review trên Steam nhé!<Page>Chúc bạn có một ngày tuyệt vời!",
+        "en": "Congratulations on completing 100% of this game.<Page>I'm very happy that you were able to experience everything I wanted to bring to you.<Page>Hopefully, you will continue to support us in my upcoming projects.<Page>Don't forget to leave a review on Steam!<Page>Have a great day!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Félicitations ! Tu as complété le jeu à 100%.<Page>Je suis très heureux que tu aies pu découvrir tout ce que je voulais t'offrir.<Page>J'espère que tu continueras à nous soutenir sur nos prochains projets.<Page>N'oublie pas de laisser un avis sur Steam !<Page>Passe une excellente journée !",
+        "pt": "Parabéns por concluir 100% deste jogo.<Page>Fico muito feliz que tenha conseguido experimentar tudo o que eu queria trazer para você.<Page>Espero que você continue nos apoiando nos meus próximos projetos.<Page>Não esqueça de deixar uma análise na Steam!<Page>Tenha um ótimo dia!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "GoldenBeanNotGrown",
+      "lang": {
+        "vn": "Cần có thời gian để hạt đậu phát triển hoàn toàn. Hãy quay lại sau nhé!",
+        "en": "It takes time for the bean to fully grow. Please come back later!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "La graine a besoin de temps pour pousser entièrement. Reviens plus tard !",
+        "pt": "Leva tempo para o grão germinar completamente. Volte mais tarde!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "GoldenBeanSpotInfo",
+      "lang": {
+        "vn": "Có vẻ như bạn có thể trồng xuống một hạt giống đặc biệt ở đây.",
+        "en": "It seems like you can plant a special seed here.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "On dirait que tu peux planter une graine spéciale ici.",
+        "pt": "Parece que você pode plantar uma semente especial aqui.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "GoldenBeanPlantAsk",
+      "lang": {
+        "vn": "Bạn có muốn trồng hạt đậu vàng không?",
+        "en": "Do you want to plant the golden bean?",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu veux planter la graine dorée ?",
+        "pt": "Deseja plantar o grão dourado?",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Msg_SecretCave_Locked",
+      "lang": {
+        "vn": "Cánh cổng dẫn vào hang động này đã bị khoá. Có lẽ bạn cần tìm chìa khóa để mở nó.",
+        "en": "The gate leading to this cave is locked. Maybe you need to find a key to open it.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "La grille menant à cette grotte est verrouillée. Il te faut une clé pour l'ouvrir.",
+        "pt": "O portão que leva a esta caverna está trancado. Talvez você precise encontrar uma chave para abri-lo.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Msg_SecretCave_Unlocking",
+      "lang": {
+        "vn": "Thành công sử dụng <Item:RustyKey> để mở khoá cánh cổng dẫn vào hang động.",
+        "en": "Successfully used <Item:RustyKey> to unlock the gate leading to the cave.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu as utilisé <Item:RustyKey> pour déverrouiller la grille menant à la grotte.",
+        "pt": "Usou a <Item:RustyKey> para destrancar o portão que leva à caverna.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

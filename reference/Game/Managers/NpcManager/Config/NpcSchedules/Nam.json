@@ -1,0 +1,234 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "restaurant",
+    "StartPosition": {
+        "X": 34,
+        "Y": 15
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "restaurant",
+            "Comment": "Walk to the counter and work.",
+            "Position": {
+                "X": 16,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "7:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk outside his hosue to take a break.",
+            "Position": {
+                "X": 33,
+                "Y": 42
+            },
+            "Direction": "down",
+            "Time": "20:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather",
+            "MapId": "restaurant",
+            "Comment": "Walk to his kitchen.",
+            "Position": {
+                "X": 17,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "20:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2",
+            "MapId": "restaurant",
+            "Comment": "Walk back to his room.",
+            "Position": {
+                "X": 33,
+                "Y": 14
+            },
+            "Direction": "up",
+            "Time": "22:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "restaurant",
+            "Comment": "He is in his room.",
+            "Position": {
+                "X": 34,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "6:05",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "town_hall",
+            "Comment": "He walk to Town Hall.",
+            "Position": {
+                "X": 14,
+                "Y": 28
+            },
+            "Direction": "up",
+            "Time": "7:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "grocery_store",
+            "Comment": "He walk to grocery store.",
+            "Position": {
+                "X": 27,
+                "Y": 21
+            },
+            "Direction": "up",
+            "Time": "8:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "restaurant",
+            "Comment": "He back home to cook for his family.",
+            "Position": {
+                "X": 10,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "10:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ],
+            "Partners": [
+                "Fah",
+                "Lan"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "restaurant",
+            "Comment": "Have lunch with his family.",
+            "Position": {
+                "X": 21,
+                "Y": 23
+            },
+            "Direction": "right",
+            "Time": "12:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ],
+            "Partners": [
+                "Fah",
+                "Lan"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "fishing_shop",
+            "Comment": "Walk to fishing shop to buy fish.",
+            "Position": {
+                "X": 21,
+                "Y": 26
+            },
+            "Direction": "up",
+            "Time": "13:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_7",
+            "MapId": "livestock_shop",
+            "Comment": "Walk to livestock shop to buy egg.",
+            "Position": {
+                "X": 19,
+                "Y": 24
+            },
+            "Direction": "up",
+            "Time": "15:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_8",
+            "MapId": "bar",
+            "Comment": "Go to the bar to enjoy his day off.",
+            "Position": {
+                "X": 24,
+                "Y": 26
+            },
+            "Direction": "left",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_9",
+            "MapId": "restaurant",
+            "Comment": "Go back to his room.",
+            "Position": {
+                "X": 34,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "21:25",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        }
+    ]
+}

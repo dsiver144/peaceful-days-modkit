@@ -1,0 +1,318 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "bar",
+    "StartPosition": {
+        "X": 16,
+        "Y": 14
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "bar",
+            "Comment": "Walk to wine shelf.",
+            "Position": {
+                "X": 30,
+                "Y": 22
+            },
+            "Direction": "up",
+            "Time": "7:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to the town square.",
+            "Position": {
+                "X": 53,
+                "Y": 65
+            },
+            "Direction": "up",
+            "Time": "9:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_BadWeather",
+            "MapId": "town_hall",
+            "Comment": "Walk to the town hall.",
+            "Position": {
+                "X": 23,
+                "Y": 28
+            },
+            "Direction": "up",
+            "Time": "9:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_NonTuesday",
+            "MapId": "restaurant",
+            "Comment": "Go to the restaurant.",
+            "Position": {
+                "X": 26,
+                "Y": 18
+            },
+            "Direction": "down",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_Tuesday_BadWeather",
+            "MapId": "bar",
+            "Comment": "Go to his room.",
+            "Position": {
+                "X": 17,
+                "Y": 15
+            },
+            "Direction": "right",
+            "Time": "12:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_Tuesday_GoodWeather",
+            "MapId": "goddess_summit",
+            "Comment": "Go to summit.",
+            "Position": {
+                "X": 41,
+                "Y": 28
+            },
+            "Direction": "left",
+            "Time": "12:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "bar",
+            "Comment": "Walk to the bar.",
+            "Position": {
+                "X": 15,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4",
+            "MapId": "bar",
+            "Comment": "Go back to his room.",
+            "Position": {
+                "X": 16,
+                "Y": 14
+            },
+            "Direction": "up",
+            "Time": "22:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "bar",
+            "Comment": "Walk to the wine shelf.",
+            "Position": {
+                "X": 21,
+                "Y": 22
+            },
+            "Direction": "up",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to the beach.",
+            "Position": {
+                "X": 20,
+                "Y": 123
+            },
+            "Direction": "right",
+            "Time": "8:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1_BadWeather_NonLighthouseFixed",
+            "MapId": "town_center",
+            "Comment": "Walk to sit near lighthouse.",
+            "Position": {
+                "X": 64,
+                "Y": 99
+            },
+            "Direction": "right",
+            "Time": "8:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1_BadWeather_LighthouseFixed",
+            "MapId": "lighthouse",
+            "Comment": "Walk to the lighthouse.",
+            "Position": {
+                "X": 21,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "8:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday"
+            ],
+            "FlagsRequired": [
+                "LighthouseFixed"
+            ],
+            "Priority": 1
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "post_office",
+            "Comment": "Walk to the post office.",
+            "Position": {
+                "X": 27,
+                "Y": 18
+            },
+            "Direction": "up",
+            "Time": "11:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "town_center",
+            "Comment": "Walk to sit near the waterfall.",
+            "Position": {
+                "X": 134,
+                "Y": 10
+            },
+            "Direction": "left",
+            "Time": "15:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "town_northeast",
+            "Comment": "Walk to town northeast.",
+            "Position": {
+                "X": 16,
+                "Y": 47
+            },
+            "Direction": "down",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6_NonFountainFixed",
+            "MapId": "town_center",
+            "Comment": "Walk to town square.",
+            "Position": {
+                "X": 66,
+                "Y": 60
+            },
+            "Direction": "down",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6_FountainFixed",
+            "MapId": "town_center",
+            "Comment": "Walk to town square.",
+            "Position": {
+                "X": 60,
+                "Y": 61
+            },
+            "Direction": "right",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ],
+            "FlagsRequired": [
+                "TownFountainFixed"
+            ],
+            "Priority": 1
+        },
+        {
+            "ID": "Routine_DayOff_8",
+            "MapId": "bar",
+            "Comment": "Walk back to his room.",
+            "Position": {
+                "X": 16,
+                "Y": 14
+            },
+            "Direction": "up",
+            "Time": "21:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday"
+            ]
+        }
+    ]
+}

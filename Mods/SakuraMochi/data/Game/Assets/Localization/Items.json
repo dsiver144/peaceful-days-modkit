@@ -1,0 +1,19 @@
+{
+  "data": [
+    {
+      "key": "SakuraMochi",
+      "lang": {
+        "vn": "Mochi Hoa Anh Đào",
+        "en": "Sakura Mochi",
+        "fr": "Mochi à la fleur de sakura",
+        "pt": "Mochi de Flor de Cerejeira"
+      },
+      "description": {
+        "vn": "Bánh mochi hồng thơm mùi hoa anh đào, gói trong một chiếc lá.",
+        "en": "Pink mochi that smells of cherry blossoms, wrapped in a leaf.",
+        "fr": "Un mochi rose au parfum de fleurs de cerisier, enveloppé dans une feuille.",
+        "pt": "Mochi rosa com aroma de flor de cerejeira, envolto em uma folha."
+      }
+    }
+  ]
+}

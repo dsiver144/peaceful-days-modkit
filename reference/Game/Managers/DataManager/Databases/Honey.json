@@ -1,0 +1,87 @@
+[
+  {
+    "ItemId": "OrangeHoney",
+    "SeedId": "OrangeSapling",
+    "Seasons": "Aut"
+  },
+  {
+    "ItemId": "RoseHoney",
+    "SeedId": "RoseSeeds",
+    "Seasons": "Spr"
+  },
+  {
+    "ItemId": "AppleHoney",
+    "SeedId": "AppleSapling",
+    "Seasons": "Spr"
+  },
+  {
+    "ItemId": "SunflowerHoney",
+    "SeedId": "SunflowerSeeds",
+    "Seasons": "Spr, Sum, Aut, Win"
+  },
+  {
+    "ItemId": "BananaHoney",
+    "SeedId": "BananaSapling",
+    "Seasons": "Spr, Sum, Aut"
+  },
+  {
+    "ItemId": "CherryHoney",
+    "SeedId": "CherrySapling",
+    "Seasons": "Sum, Aut"
+  },
+  {
+    "ItemId": "DurianHoney",
+    "SeedId": "DurianSapling",
+    "Seasons": "Spr"
+  },
+  {
+    "ItemId": "GuavaHoney",
+    "SeedId": "GuavaSapling",
+    "Seasons": "Win"
+  },
+  {
+    "ItemId": "KiwanoHoney",
+    "SeedId": "KiwanoSapling",
+    "Seasons": "Spr, Sum, Aut, Win"
+  },
+  {
+    "ItemId": "TulipHoney",
+    "SeedId": "TulipSeeds",
+    "Seasons": "Sum"
+  },
+  {
+    "ItemId": "MangoHoney",
+    "SeedId": "MangoSapling",
+    "Seasons": "Sum, Aut"
+  },
+  {
+    "ItemId": "PlumHoney",
+    "SeedId": "PlumSapling",
+    "Seasons": "Aut"
+  },
+  {
+    "ItemId": "ApricotHoney",
+    "SeedId": "ApricotSapling",
+    "Seasons": "Sum"
+  },
+  {
+    "ItemId": "MiracleHoney",
+    "SeedId": "MiracleSapling",
+    "Seasons": "Spr, Sum, Aut"
+  },
+  {
+    "ItemId": "AvocadoHoney",
+    "SeedId": "AvocadoSapling",
+    "Seasons": "Sum"
+  },
+  {
+    "ItemId": "PeachHoney",
+    "SeedId": "PeachSapling",
+    "Seasons": "Spr"
+  },
+  {
+    "ItemId": "DragonFruitHoney",
+    "SeedId": "DragonFruitSeeds",
+    "Seasons": "Spr, Sum, Aut, Win"
+  }
+]

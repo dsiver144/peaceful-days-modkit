@@ -1,0 +1,189 @@
+{
+    "Items": [
+        "Strawberry",
+        "Garlic",
+        "Potato",
+        "Tomato",
+        "Corn",
+        "Watermelon",
+        "Pumpkin",
+        "Cauliflower",
+        "Parnip",
+        "SweetPea",
+        "Apple",
+        "Banana",
+        "Orange",
+        "Lemon",
+        "Peach",
+        "Apricot",
+        "Cherry",
+        "Plum",
+        "Coconut",
+        "Durian",
+        "DragonFruit",
+        "Artichoke",
+        "Carp",
+        "Octopus",
+        "StrawMushroom",
+        "Porcini",
+        "CurryPowder",
+        "CoffeePack",
+        "Caviar",
+        "Bread",
+        "Soysauce",
+        "Butter",
+        "Daffodil",
+        "Rosemary",
+        "Kiwano",
+        "Durian",
+        "Cabbage",
+        "Tuna",
+        "Salmon",
+        "Spinach",
+        "Mango",
+        "Peppermint",
+        "CurryPowder",
+        "SaltPack",
+        "Vinegar"
+    ],
+    "Recipes": [
+        {
+            "ItemId": "FishSoup",
+            "Ingredients": [
+                "Salmon",
+                "Seaweed",
+                "Pursley"
+            ]
+        },
+        {
+            "ItemId": "Pudding",
+            "Ingredients": [
+                "ChickenEgg",
+                "CowMilk"
+            ]
+        },
+        {
+            "ItemId": "EggTart",
+            "Ingredients": [
+                "ChickenEgg",
+                "SugarPack",
+                "FlourPack"
+            ]
+        },
+        {
+            "ItemId": "MushroomCarbonara",
+            "Ingredients": [
+                "Shiitake",
+                "Cheese",
+                "CookingOil"
+            ]
+        },
+        {
+            "ItemId": "SeaUrchinPasta",
+            "Ingredients": [
+                "SeaUrchin",
+                "Cheese",
+                "FlourPack"
+            ]
+        },
+        {
+            "ItemId": "ClamPorridge",
+            "Ingredients": [
+                "Clam",
+                "RicePack",
+                "SaltPack"
+            ]
+        },
+        {
+            "ItemId": "CrabBisque",
+            "Ingredients": [
+                "StoneCrab",
+                "Onion",
+                "FlourPack",
+                "Rosemary",
+                "CowMilk"
+            ]
+        },
+        {
+            "ItemId": "Kimchi",
+            "Ingredients": [
+                "Cabbage",
+                "FishSauce",
+                "Scallion",
+                "Carrot",
+                "ChiliPepper"
+            ]
+        },
+        {
+            "ItemId": "GrilledLoster",
+            "Ingredients": [
+                "Lobster",
+                "CookingOil",
+                "Lemon"
+            ]
+        },
+        {
+            "ItemId": "Ramen",
+            "Ingredients": [
+                "ChickenEgg",
+                "FlourPack",
+                "Salmon",
+                "Rosemary"
+            ]
+        },
+        {
+            "ItemId": "Tempura",
+            "Ingredients": [
+                "Prawn",
+                "CookingOil",
+                "FlourPack",
+                "Pumpkin",
+                "SweetPotato"
+            ]
+        },
+        {
+            "ItemId": "SquidBurger",
+            "Ingredients": [
+                "Squid",
+                "Bread",
+                "Cabbage",
+                "Cabbage",
+                "Cheese"
+            ]
+        },
+        {
+            "ItemId": "Pizza",
+            "Ingredients": [
+                "FlourPack",
+                "Tomato",
+                "Shiitake",
+                "Cheese",
+                "Potato"
+            ]
+        },
+        {
+            "ItemId": "Unadon",
+            "Ingredients": [
+                "Eel",
+                "CookedRice"
+            ]
+        },
+        {
+            "ItemId": "Mooncake",
+            "Ingredients": [
+                "DuckEgg",
+                "RicePack",
+                "CookingOil",
+                "SugarPack"
+            ]
+        },
+        {
+            "ItemId": "OmeletRice",
+            "Ingredients": [
+                "ChickenEgg",
+                "CowMilk",
+                "CookedRice"
+            ]
+        }
+    ]
+}

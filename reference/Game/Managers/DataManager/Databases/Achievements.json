@@ -1,0 +1,184 @@
+[
+  {
+    "ID": "NACH_GOLD_1K",
+    "TextKey": "ACH_GOLD_1K",
+    "Flag": "ACH_GOLD_1K",
+    "Hidden": false,
+    "Description": "Đạt được 1000G đầu tiên bằng việc bán nông sản"
+  },
+  {
+    "ID": "NACH_GOLD_10K",
+    "TextKey": "ACH_GOLD_10K",
+    "Flag": "ACH_GOLD_10K",
+    "Hidden": false,
+    "Description": "Đạt  được 10K G đầu tiên bằng việc bán nông sản"
+  },
+  {
+    "ID": "NACH_GOLD_100K",
+    "TextKey": "ACH_GOLD_100K",
+    "Flag": "ACH_GOLD_100K",
+    "Hidden": false,
+    "Description": "Đạt được 100K G đầu tiên bằng việc bán nông sản"
+  },
+  {
+    "ID": "NACH_GOLD_1M",
+    "TextKey": "ACH_GOLD_1M",
+    "Flag": "ACH_GOLD_1M",
+    "Hidden": false,
+    "Description": "Đạt được 1M G đầu tiên bằng việc bán nông sản"
+  },
+  {
+    "ID": "NACH_GOLD_1B",
+    "TextKey": "ACH_GOLD_1B",
+    "Flag": "ACH_GOLD_1B",
+    "Hidden": true,
+    "Description": "Đạt được 1B G đầu tiên bằng việc bán nông sản"
+  },
+  {
+    "ID": "NACH_FISH_10",
+    "TextKey": "ACH_FISH_10",
+    "Flag": "ACH_FISH_10",
+    "Hidden": false,
+    "Description": "Bắt được 10 loài cá khác nhau"
+  },
+  {
+    "ID": "NACH_FISH_20",
+    "TextKey": "ACH_FISH_20",
+    "Flag": "ACH_FISH_20",
+    "Hidden": false,
+    "Description": "Bắt được 20 loài cá khác nhau"
+  },
+  {
+    "ID": "NACH_FISH_40",
+    "TextKey": "ACH_FISH_40",
+    "Flag": "ACH_FISH_40",
+    "Hidden": false,
+    "Description": "Bắt được 40 loài cá khác nhau"
+  },
+  {
+    "ID": "NACH_FISH_SPECIAL",
+    "TextKey": "ACH_FISH_SPECIAL",
+    "Flag": "ACH_FISH_SPECIAL",
+    "Hidden": true,
+    "Description": "Bắt được 3 loài cá huyền thoại"
+  },
+  {
+    "ID": "NACH_FISH_ALL",
+    "TextKey": "ACH_FISH_ALL",
+    "Flag": "ACH_FISH_ALL",
+    "Hidden": true,
+    "Description": "Bắt được tất cả các loài cá trong Peaceful Days."
+  },
+  {
+    "ID": "NACH_FRG_10",
+    "TextKey": "ACH_FRG_10",
+    "Flag": "ACH_FRG_10",
+    "Hidden": false,
+    "Description": "Thu nhặt được 10 loại vật phẩm ngoài tự nhiên."
+  },
+  {
+    "ID": "NACH_FRG_20",
+    "TextKey": "ACH_FRG_20",
+    "Flag": "ACH_FRG_20",
+    "Hidden": false,
+    "Description": "Thu nhặt được 20 loại vật phẩm ngoài tự nhiên."
+  },
+  {
+    "ID": "NACH_FRG_30",
+    "TextKey": "ACH_FRG_30",
+    "Flag": "ACH_FRG_30",
+    "Hidden": false,
+    "Description": "Thu nhặt được 30 loại vật phẩm ngoài tự nhiên."
+  },
+  {
+    "ID": "NACH_FRG_ALL",
+    "TextKey": "ACH_FRG_40",
+    "Flag": "ACH_FRG_40",
+    "Hidden": true,
+    "Description": "Thu nhặt được tất cả các loại vật phẩm ngoài tự nhiên"
+  },
+  {
+    "ID": "NACH_CRAFT_10",
+    "TextKey": "ACH_CRAFT_10",
+    "Flag": "ACH_CRAFT_10",
+    "Hidden": false,
+    "Description": "Chế tạo 10 vật phẩm khác nhau."
+  },
+  {
+    "ID": "NACH_CRAFT_20",
+    "TextKey": "ACH_CRAFT_20",
+    "Flag": "ACH_CRAFT_20",
+    "Hidden": false,
+    "Description": "Chế tạo 20 vật phẩm khác nhau."
+  },
+  {
+    "ID": "NACH_CRAFT_50",
+    "TextKey": "ACH_CRAFT_50",
+    "Flag": "ACH_CRAFT_50",
+    "Hidden": false,
+    "Description": "Chế tạo 50 vật phẩm khác nhau."
+  },
+  {
+    "ID": "NACH_CRAFT_ALL",
+    "TextKey": "ACH_CRAFT_ALL",
+    "Flag": "ACH_CRAFT_ALL",
+    "Hidden": true,
+    "Description": "Chế tạo tất cả loại vật phẩm."
+  },
+  {
+    "ID": "NACH_FOUNTAIN_1K",
+    "TextKey": "ACH_FOUNTAIN_1K",
+    "Flag": "ACH_FOUNTAIN_1K",
+    "Hidden": true,
+    "Description": "Thả 1000G vào Đài Phun Nước."
+  },
+  {
+    "ID": "NACH_COOK_10",
+    "TextKey": "ACH_COOK_10",
+    "Flag": "ACH_COOK_10",
+    "Hidden": false,
+    "Description": "Nấu 10 loại món ăn khác nhau."
+  },
+  {
+    "ID": "NACH_COOK_20",
+    "TextKey": "ACH_COOK_20",
+    "Flag": "ACH_COOK_20",
+    "Hidden": false,
+    "Description": "Nấu 20 loại món ăn khác nhau."
+  },
+  {
+    "ID": "NACH_COOK_40",
+    "TextKey": "ACH_COOK_40",
+    "Flag": "ACH_COOK_40",
+    "Hidden": false,
+    "Description": "Nấu 20 loại món ăn khác nhau."
+  },
+  {
+    "ID": "NACH_COOK_ALL",
+    "TextKey": "ACH_COOK_ALL",
+    "Flag": "ACH_COOK_ALL",
+    "Hidden": true,
+    "Description": "Nấu tất cả loại món ăn."
+  },
+  {
+    "ID": "NACH_4SF_RACE",
+    "TextKey": "ACH_4SF_RACE",
+    "Flag": "ACH_4SF_RACE",
+    "Hidden": false,
+    "Description": "Đạt hạng nhất 3 lần liên tiếp trong cuộc thi đua đà điểu ở Hội chợ 4 Mùa"
+  },
+  {
+    "ID": "NACH_4SF_BELL",
+    "TextKey": "ACH_4SF_BELL",
+    "Flag": "ACH_4SF_BELL",
+    "Hidden": false,
+    "Description": "Thành công rung chuông 5 lần liên tiếp ở Hội Chợ 4 Mùa"
+  },
+  {
+    "ID": "NACH_FES_COOK_WINNER",
+    "TextKey": "ACH_FES_COOK_WINNER",
+    "Flag": "ACH_FES_COOK_WINNER",
+    "Hidden": false,
+    "Description": "Chiến thắng trong cuộc thi nấu ăn."
+  }
+]

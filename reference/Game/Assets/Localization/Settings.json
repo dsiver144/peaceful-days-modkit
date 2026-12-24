@@ -1,0 +1,1070 @@
+{
+  "name": "Settings Loc",
+  "data": [
+    {
+      "key": "Lb_Option_Graphics",
+      "lang": {
+        "vn": "Đồ Hoạ",
+        "en": "Graphics",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Graphismes",
+        "pt": "Gráficos",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DisplayMode",
+      "lang": {
+        "vn": "Chế Độ Hiển Thị",
+        "en": "Display Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mode d'affichage",
+        "pt": "Modo de exibição",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DisplayMode0",
+      "lang": {
+        "vn": "Cửa Sổ",
+        "en": "Windowed",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fenêtré",
+        "pt": "Janela",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DisplayMode1",
+      "lang": {
+        "vn": "Không Viền",
+        "en": "Borderless",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Sans bordure",
+        "pt": "Sem bordas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DisplayMode2",
+      "lang": {
+        "vn": "Toàn Màn Hình",
+        "en": "Fullscreen",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Plein écran",
+        "pt": "Tela cheia",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ColorMode",
+      "lang": {
+        "vn": "Chế Độ Màu",
+        "en": "Color Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mode de couleur",
+        "pt": "Modo de cor",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ColorMode0",
+      "lang": {
+        "vn": "Rực Rỡ",
+        "en": "Colorful",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Coloré",
+        "pt": "Colorido",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ColorMode1",
+      "lang": {
+        "vn": "Nhạt Màu",
+        "en": "Desaturated",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Désaturé",
+        "pt": "Dessaturado",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Resolution",
+      "lang": {
+        "vn": "Độ Phân Giải",
+        "en": "Resolution",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Résolution",
+        "pt": "Resolução",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Audio",
+      "lang": {
+        "vn": "Âm Thanh",
+        "en": "Audio",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Audio",
+        "pt": "Áudio",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_MasterVolume",
+      "lang": {
+        "vn": "Âm Lượng Tổng",
+        "en": "Master Volume",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Volume principal",
+        "pt": "Volume principal",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_BGMVolume",
+      "lang": {
+        "vn": "Nhạc Nền",
+        "en": "Music Volume",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Volume de la musique",
+        "pt": "Volume da música",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_BGSVolume",
+      "lang": {
+        "vn": "Âm Thanh Nền",
+        "en": "Ambient Volume",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Volume ambiant",
+        "pt": "Volume do ambiente",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_SEVolume",
+      "lang": {
+        "vn": "Hiệu Ứng Âm Thanh",
+        "en": "SFX Volume",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Volume des effets",
+        "pt": "Volume de efeitos sonoros",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language",
+      "lang": {
+        "vn": "Ngôn Ngữ",
+        "en": "Language",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Langue",
+        "pt": "Idioma",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_en",
+      "lang": {
+        "vn": "Tiếng Anh",
+        "en": "English",
+        "sp": "Inglés",
+        "jp": "英語",
+        "cn": "英语",
+        "fr": "Anglais",
+        "pt": "Inglês",
+        "kr": "영어",
+        "de": "Englisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_vn",
+      "lang": {
+        "vn": "Tiếng Việt",
+        "en": "Vietnamese",
+        "sp": "Vietnamita",
+        "jp": "ベトナム語",
+        "cn": "越南语",
+        "fr": "Vietnamien",
+        "pt": "Vietnamita",
+        "kr": "베트남어",
+        "de": "Vietnamesisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_sp",
+      "lang": {
+        "vn": "Tây Ban Nha",
+        "en": "Spanish",
+        "sp": "Español",
+        "jp": "スペイン語",
+        "cn": "西班牙语",
+        "fr": "Espagnol",
+        "pt": "Espanhol",
+        "kr": "스페인어",
+        "de": "Spanisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_jp",
+      "lang": {
+        "vn": "Nhật",
+        "en": "Japanese",
+        "sp": "Japones",
+        "jp": "日本語",
+        "cn": "日语",
+        "fr": "Japonais",
+        "pt": "Japonês",
+        "kr": "일어",
+        "de": "Japanisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_cn",
+      "lang": {
+        "vn": "Trung Quốc",
+        "en": "Chinese",
+        "sp": "Chino",
+        "jp": "中国語",
+        "cn": "中文",
+        "fr": "Chinois",
+        "pt": "Chinês",
+        "kr": "중국어",
+        "de": "Chinesisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_fr",
+      "lang": {
+        "vn": "Pháp",
+        "en": "French",
+        "sp": "Frances",
+        "jp": "フランス語",
+        "cn": "法语",
+        "fr": "Français",
+        "pt": "Francês",
+        "kr": "포레시아어",
+        "de": "Franzosisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_pt",
+      "lang": {
+        "vn": "Brazil",
+        "en": "Portuguese",
+        "sp": "Português",
+        "jp": "ポルトガル語",
+        "cn": "葡萄牙语",
+        "fr": "Portugais",
+        "pt": "Português",
+        "kr": "포르투갈어",
+        "de": "Portugiesisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_kr",
+      "lang": {
+        "vn": "Hàn Quốc",
+        "en": "Korean",
+        "sp": "Coreano",
+        "jp": "韓国語",
+        "cn": "韩语",
+        "fr": "Coréen",
+        "pt": "Coreano",
+        "kr": "한국어",
+        "de": "Koreanisch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_de",
+      "lang": {
+        "vn": "Đức",
+        "en": "German",
+        "sp": "Alemán",
+        "jp": "ドイツ語",
+        "cn": "德语",
+        "fr": "Allemand",
+        "pt": "Alemão",
+        "kr": "독일어",
+        "de": "Deutsch",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Language_ru",
+      "lang": {
+        "vn": "Nga",
+        "en": "Russian",
+        "sp": "Ruso",
+        "jp": "ロシア語",
+        "cn": "俄语",
+        "fr": "Russe",
+        "pt": "Russo",
+        "kr": "러시아어",
+        "de": "Russisch",
+        "ru": "Русский"
+      }
+    },
+    {
+      "key": "Lb_Option_Gameplay",
+      "lang": {
+        "vn": "Trò Chơi",
+        "en": "Gameplay",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Gameplay",
+        "pt": "Jogabilidade",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DashMode",
+      "lang": {
+        "vn": "Chế Độ Chạy",
+        "en": "Running Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mode de course",
+        "pt": "Modo de corrida",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DashMode_0",
+      "lang": {
+        "vn": "Giữ",
+        "en": "Hold",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Maintenir",
+        "pt": "Segurar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DashMode_1",
+      "lang": {
+        "vn": "Bật/Tắt",
+        "en": "Toggle",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Basculer",
+        "pt": "Alternar",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ClockMode",
+      "lang": {
+        "vn": "Kiểu Hiển Thị Đồng Hồ",
+        "en": "Clock Display Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Format de l'horloge",
+        "pt": "Modo de exibição do relógio",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ClockMode_12",
+      "lang": {
+        "vn": "12 Giờ",
+        "en": "12-Hour",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "12 heures",
+        "pt": "12 horas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ClockMode_24",
+      "lang": {
+        "vn": "24 Giờ",
+        "en": "24-Hour",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "24 heures",
+        "pt": "24 horas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Controls",
+      "lang": {
+        "vn": "Cài Đặt Phím",
+        "en": "Controls",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Commandes",
+        "pt": "Controles",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Autosave",
+      "lang": {
+        "vn": "Tự Động Lưu Khi Ngủ",
+        "en": "Autosave on Sleep",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Sauvegarde auto au coucher",
+        "pt": "Salvar automaticamente ao dormir",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_FlashingEffect",
+      "lang": {
+        "vn": "Ẩn Hiệu Ứng Nhấp Nháy",
+        "en": "Hide Flashing Effect",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Masquer l'effet de clignotement",
+        "pt": "Ocultar efeito de luzes piscantes",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_FishingMinigame",
+      "lang": {
+        "vn": "Bật Mini-game Câu Cá",
+        "en": "Enable Fishing Minigame",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Activer le mini-jeu de pêche",
+        "pt": "Habilitar minijogo de pesca",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_MessageTextSound",
+      "lang": {
+        "vn": "Âm Thanh Hội Thoại",
+        "en": "Message Text Sound",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Son des messages",
+        "pt": "Som do texto da mensagem",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_GamepadButtonLayout",
+      "lang": {
+        "vn": "Bố Cục Nút Tay Cầm",
+        "en": "Gamepad Button Layout",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Type de manette",
+        "pt": "Disposição de botões do controle",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TimeDisplayMode",
+      "lang": {
+        "vn": "Kiểu Hiện Thị Đồng Hồ",
+        "en": "Clock Display Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Format de l'horloge",
+        "pt": "Modo de exibição do relógio",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TimeDisplayMode_12h",
+      "lang": {
+        "vn": "12 Giờ",
+        "en": "12-Hour",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "12 heures",
+        "pt": "12 horas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TimeDisplayMode_24h",
+      "lang": {
+        "vn": "24 Giờ",
+        "en": "24-Hour",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "24 heures",
+        "pt": "24 horas",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_CameraZoom",
+      "lang": {
+        "vn": "Khoảng Cách Camera",
+        "en": "Camera Distance",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Distance de la caméra",
+        "pt": "Distância da câmera",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_CameraZoom_Near",
+      "lang": {
+        "vn": "Gần",
+        "en": "Near",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Proche",
+        "pt": "Perto",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_CameraZoom_Far",
+      "lang": {
+        "vn": "Xa",
+        "en": "Far",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Éloignée",
+        "pt": "Longe",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DistractedSound",
+      "lang": {
+        "vn": "Tắt Âm Thanh Dễ Bị Phân Tâm",
+        "en": "Turn Off Distracted Sound Effects",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Désactiver les effets sonores distrayants",
+        "pt": "Desabilitar efeitos sonoros de distração",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DayLength",
+      "lang": {
+        "vn": "Độ Dài Ngày",
+        "en": "Day Length",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Durée de la journée",
+        "pt": "Duração do dia",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DayLength_Default",
+      "lang": {
+        "vn": "Mặc Định",
+        "en": "Default",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Par défaut",
+        "pt": "Padrão",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_DayLength_Long",
+      "lang": {
+        "vn": "Dài",
+        "en": "Long",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Longue",
+        "pt": "Longo",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ItemBarDisplayPosition",
+      "lang": {
+        "vn": "Vị Trí Hiển Thị Thanh Vật Phẩm",
+        "en": "Item Bar Display Position",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Position de la barre d'objets",
+        "pt": "Posição da barra de objetos",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_Center",
+      "lang": {
+        "vn": "Giữa",
+        "en": "Center",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Centrée",
+        "pt": "Centro",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_PassingOutPenaltyDisabled",
+      "lang": {
+        "vn": "Tắt Hình Phạt Khi Ngất Xỉu",
+        "en": "Passing Out Penalty Disabled",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pénalité d'évanouissement désactivée",
+        "pt": "Penalidade ao desmaiar desativada",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_AnimalNeverDie",
+      "lang": {
+        "vn": "Động Vật Không Bao Giờ Chết",
+        "en": "No Animal Death Penalty",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Animaux immortels",
+        "pt": "Nenhum animal morre",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_ConsumeItemPrompt",
+      "lang": {
+        "vn": "Hiển Thị Lời Nhắc Khi Sử Dụng Vật Phẩm",
+        "en": "Show Prompt When Consuming Item",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Afficher l'invite lors de la consommation d'un objet",
+        "pt": "Mostrar aviso ao consumir item",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_UiScaling",
+      "lang": {
+        "vn": "Tỷ Lệ HUD",
+        "en": "HUD Scaling",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Échelle du HUD",
+        "pt": "Escala do HUD",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_UiScaling_Auto",
+      "lang": {
+        "vn": "Tự Động",
+        "en": "Auto",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Auto",
+        "pt": "Automático",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_FpsLimit",
+      "lang": {
+        "vn": "Giới Hạn FPS",
+        "en": "FPS Limit",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Limite de FPS",
+        "pt": "Limite de FPS",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_FpsLimit_Unlimited",
+      "lang": {
+        "vn": "Không Giới Hạn",
+        "en": "Unlimited",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Illimité",
+        "pt": "Ilimitado",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_UiScaling_S",
+      "lang": {
+        "vn": "1x",
+        "en": "1x",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "1x",
+        "pt": "1x",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_UiScaling_M",
+      "lang": {
+        "vn": "1.5x",
+        "en": "1.5x",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "1.5x",
+        "pt": "1.5x",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_UiScaling_L",
+      "lang": {
+        "vn": "2x",
+        "en": "2x",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "2x",
+        "pt": "2x",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_UiScaling_XL",
+      "lang": {
+        "vn": "2.5x",
+        "en": "2.5x",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "2.5x",
+        "pt": "2.5x",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_UiScaling_XXL",
+      "lang": {
+        "vn": "3x",
+        "en": "3x",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "3x",
+        "pt": "3x",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_MenuScaling",
+      "lang": {
+        "vn": "Tỷ Lệ Menu",
+        "en": "Menu Scaling",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Échelle des menus",
+        "pt": "Escala dos menus",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TouchControls",
+      "lang": {
+        "vn": "Điều Khiển Cảm Ứng",
+        "en": "Touch Controls",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Commandes tactiles",
+        "pt": "Controles de toque",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TouchStickMode",
+      "lang": {
+        "vn": "Kiểu Cần Điều Khiển",
+        "en": "Joystick Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mode du joystick",
+        "pt": "Modo do joystick",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TouchStickMode_Fixed",
+      "lang": {
+        "vn": "Cố Định",
+        "en": "Fixed",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fixe",
+        "pt": "Fixo",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TouchStickMode_Floating",
+      "lang": {
+        "vn": "Theo Vị Trí Chạm",
+        "en": "Floating",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Flottant",
+        "pt": "Flutuante",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TouchStickSize",
+      "lang": {
+        "vn": "Kích Thước Cần Điều Khiển",
+        "en": "Joystick Size",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Taille du joystick",
+        "pt": "Tamanho do joystick",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_TouchControlsOpacity",
+      "lang": {
+        "vn": "Độ Rõ Nút Cảm Ứng",
+        "en": "Touch Controls Opacity",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Opacité des commandes tactiles",
+        "pt": "Opacidade dos controles de toque",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_CameraExtraZoom",
+      "lang": {
+        "vn": "Mức Phóng To Camera Thêm",
+        "en": "Camera Extra Zoom Level",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Zoom supplémentaire de la caméra",
+        "pt": "Zoom extra da câmera",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_RenderScale",
+      "lang": {
+        "vn": "Tỷ Lệ Dựng Hình",
+        "en": "Render Scale",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Échelle de rendu",
+        "pt": "Escala de renderização",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

@@ -1,0 +1,922 @@
+{
+  "name": "Tutorials Loc",
+  "data": [
+    {
+      "key": "HowToPlay_Encyclopedia",
+      "lang": {
+        "vn": "Bách Khoa Toàn Thư",
+        "en": "Encyclopedia",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Encyclopédie",
+        "pt": "Enciclopédia",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Crafting",
+      "lang": {
+        "vn": "Công Thức Chế Tạo",
+        "en": "Crafting Recipes",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Plan de fabrication",
+        "pt": "Receitas de artesanato",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Title",
+      "lang": {
+        "vn": "Trồng Trọt Cơ Bản",
+        "en": "Basic Farming",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bases de l'agriculture",
+        "pt": "Fundamentos da fazenda",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Page0_Content",
+      "lang": {
+        "vn": "Trồng trọt là một phần quan trọng và cũng là cách kiếm thu nhập chính trong game. Để có thể trồng trọt, trước hết bạn cần trang bị một chiếc <Item:Hoe>. Thông thường, các ô đất có thể trồng trọt được có màu vàng. Hãy di chuyển đến đó, nhắm vào ô đất và sử dụng <Item:Hoe> để tạo một ô đất thích hợp cho việc gieo hạt.",
+        "en": "Farming is an important part and also the main way to earn income in the game. To be able to farm, first of all, you need to equip a <Item:Hoe>. Normally, the land squares that can be farmed are yellow. Move there, aim at the land square and use <Item:Hoe> to create a suitable land square for planting seeds.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "L'agriculture est une part importante du jeu et la principale manière de gagner de l'argent. Pour cultiver, tu dois d'abord t'équiper d'une <Item:Hoe>. En général, les cases de terrain cultivables sont jaunes. Déplace-toi dessus, cible la case et utilise la <Item:Hoe> pour préparer une parcelle où planter des graines.",
+        "pt": "Cuidar de sua fazenda é uma parte importante e também a principal maneira de ganhar dinheiro no jogo. Para poder plantar, primeiro você precisa equipar uma <Item:Hoe>. Geralmente, os espaços de terra que podem ser plantados são alaranjados. Vá até lá, mire sua <Item:Hoe> para um espaço de terra e are para criar um lugar adequado para plantar sementes.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Page1_Content",
+      "lang": {
+        "vn": "Bây giờ bạn có thể gieo hạt. Hãy trang bị một bịch hạt giống bất kì và nhắm vào ô đất đã được chuẩn bị.",
+        "en": "Now you can plant seeds. Equip a bag of seeds and aim at the prepared land square.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu peux maintenant planter des graines. Équipe un sac de graines et cible la parcelle labourée.",
+        "pt": "Agora você pode plantar sementes. Equipe um saco de sementes e mire em um espaço de terra arada.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Page2_0_Content",
+      "lang": {
+        "vn": "Cây trồng của bạn cần được tưới nước mỗi ngày để sống và phát triển. Bạn có thể lấy nước bằng cách trang bị <Item:WateringCan> và đến bên cạnh các ao, hồ để nạp lại nước cho <Item:WateringCan>.",
+        "en": "Your crops need to be watered every day to live and grow. You can get water by equipping <Item:WateringCan> and going to the side of the ponds, lakes to refill water for <Item:WateringCan>.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tes cultures doivent être arrosées chaque jour pour pousser et ne pas faner. Tu peux récupérer de l'eau en équipant ton <Item:WateringCan> et en te plaçant au bord des points d'eau pour le remplir.",
+        "pt": "Suas plantações precisam ser regadas todos os dias para conseguirem viver e crescer. Você pode conseguir água equipando seu <Item:WateringCan> e indo a beira de lagos e lagoas para reabastecer seu <Item:WateringCan>.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Page2_1_Content",
+      "lang": {
+        "vn": "Sau khi đã có nước, hãy nhắm vào cây trồng và sử dụng <Item:WateringCan> để tưới nước cho cây.",
+        "en": "After having water, aim at the crops and use <Item:WateringCan> to water the crops.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Une fois rempli, cible tes cultures et utilise l'<Item:WateringCan> pour les arroser.",
+        "pt": "Depois que tiver água, mire em suas plantações e use seu <Item:WateringCan> para regar tudo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Page3_Content",
+      "lang": {
+        "vn": "Để cây trồng của bạn cho ra thành phẩm có chất lượng cao hơn, bạn có thể sử dụng [b]Phân bón[/b]. Có nhiều loại phân bón khác nhau, mỗi loại có công dụng các nhau, hãy sử dụng một cách hợp lý để cây trồng phát triển tốt nhất.",
+        "en": "To make your crops produce higher quality products, you can use [b]Fertilizer[/b]. There are many different types of fertilizers, each with different uses, use them properly to make the crops grow best.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pour obtenir des récoltes de meilleure qualité, tu peux utiliser de l'[b]engrais[/b]. Il en existe de nombreux types, chacun avec un effet différent : utilise-les judicieusement pour une croissance optimale.",
+        "pt": "Para fazer com que suas plantações produzam frutos de melhor qualidade, você pode usar [b]fertilizantes[/b]. Existem muitos tipos de fertilizantes, cada um serve para um propósito diferente, use-os adequadamente para suas plantas crescerem melhor.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Page4_0_Content",
+      "lang": {
+        "vn": "Nếu bạn làm đúng các bước trên, cây trồng của bạn sẽ phát triển và cho ra sản phẩm sau một vài ngày. Bạn có thể bán chúng để kiếm tiền hoặc sử dụng chúng để nấu ăn. Chúc bạn có kết quả tốt!",
+        "en": "If you do the above steps correctly, your crops will grow and produce products after a few days. You can sell them to make money or use them for cooking. Wishing you the best results!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Si tu suis ces étapes, tes cultures pousseront et donneront des produits en quelques jours. Tu peux les vendre pour gagner de l'argent ou les utiliser pour cuisiner. Bonne récolte !",
+        "pt": "Se você seguir as etapas citadas corretamente, suas plantações crescerão e produzirão frutos após alguns dias. Você pode vendê-los para ganhar dinheiro ou usá-los para cozinhar. Espero que tenha ótimos resultados!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Farming_Page4_1_Content",
+      "lang": {
+        "vn": "À, một số loại cây trồng sẽ yêu cầu bạn trang bị <Item:Sickle> để thu hoạch. Hãy nhớ rằng, mỗi loại cây trồng sẽ có thời gian sinh trưởng khác nhau, hãy chú ý để thu hoạch đúng lúc.",
+        "en": "Oh, some types of crops will require you to equip <Item:Sickle> to harvest. Remember, each type of crop will have different growth times, pay attention to harvest at the right time.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Note : tu devras t'équiper d'une <Item:Sickle> pour récolter certaines cultures. Souviens-toi que chaque type de culture a un temps de croissance différent : surveille la maturité pour récolter au bon moment.",
+        "pt": "Ah, alguns tipos de plantas exigirão que você use sua <Item:Sickle> para colher. Lembre-se, cada tipo de planta cresce em um tempo diferente, então preste bastante atenção para colher no momento certo.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fishing_Title",
+      "lang": {
+        "vn": "Câu Cá 101",
+        "en": "Fishing 101",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pêche 101",
+        "pt": "Pescaria para iniciantes",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fishing_Page0_0_Content",
+      "lang": {
+        "vn": "Câu cá là một cách tuyệt vời để kiếm tiền và thư giãn. Để câu được cá, trước tiên bạn phải trang bị một chiếc cần câu. Sau đó, hãy đến bên cạnh các nguồn nước như ao, hồ, sông hoặc biển. Nhắm vào nước và sử dụng cần cầu để có thể bắt đầu câu cá.",
+        "en": "Fishing is a great way to make money and relax. To catch fish, first you must equip a [b]fishing rod[/b]. Then, go to the side of water sources such as ponds, lakes, rivers or the sea. Aim at the water and use the fishing rod to start fishing.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "La pêche est un excellent moyen de gagner de l'argent et de se détendre. Pour pêcher, équipe d'abord une [b]canne à pêche[/b]. Ensuite, rends-toi près d'une zone d'eau (mare, lac, rivière ou mer). cible l'eau et utilise ta canne pour commencer.",
+        "pt": "A pescaria é uma ótima maneira de ganhar dinheiro e relaxar. Para pescar, primeiro você precisa equipar uma [b]vara de pescar[/b]. Em seguida, vá para a beira de fontes de água, como lagoas, lagos, rios ou mar. Mire na água com sua vara de pesca e use-a para começar a pescaria.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fishing_Page0_1_Content",
+      "lang": {
+        "vn": "Giờ hãy kiên nhẫn đợi cá cắn câu! Khi có cá cắn câu, sẽ có một minigame nhỏ xuất hiện. Nếu bạn không thích minigame này, bạn cũng có thể tắt nó đi trong [b]Menu Cài Đặt[/b].",
+        "en": "Now be patient and wait for the fish to bite! When a fish bites, a small minigame will appear. If you don't like this minigame, you can also turn it off in [b]Settings Menu[/b].",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Maintenant, fais preuve de patience et attends la touche ! Quand un poisson mord, un petit mini-jeu apparaît. Si tu n'aimes pas ce mini-jeu, tu peux le désactiver dans le [b]Menu Paramètres[/b].",
+        "pt": "Agora tenha paciência e espere o peixe morder! Quando fisgar um peixe, irá começar um minijogo. Caso não gostar deste minijogo, você pode desativá-lo no [b]menu de configurações[/b].",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fishing_Page1_Content",
+      "lang": {
+        "vn": "Nhiệm vụ của bạn trong minigame là [b]điều khiển thanh trượt đến vị trí của con cá và nhấn nút[/b]. Tốc độ của cá sẽ thay đổi tuỳ theo độ khó của từng loại cá. Hãy cố gắng bình tĩnh khi câu cá nhé!",
+        "en": "Your task in the minigame is to [b]control the slider to the position of the fish and press the button[/b]. The speed of the fish will change according to the difficulty of each type of fish. Try to stay calm when fishing!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Dans le mini-jeu, tu dois [b]déplacer le curseur jusqu'au poisson et appuyer au bon moment[/b]. La vitesse du poisson varie selon la difficulté de chaque espèce. Reste calme et concentré quand tu pêches !",
+        "pt": "Seu objetivo no minijogo é [b]controlar a barra para a posição do peixe e pressionar o botão[/b]. A velocidade vai mudar de acordo com a dificuldade de cada tipo de peixe. Tente manter a calma quando estiver pescando!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fishing_Page2_Content",
+      "lang": {
+        "vn": "Nếu bạn cảm thấy quá khó, đừng từ bỏ sớm, hãy thử lại nhiều lần, điểm kinh nghiệm sẽ giúp bạn cảm thấy dễ thở hơn rất nhiều. Bạn cũng có thể đến cửa hàng để mua các loại [b]Móc câu[/b] khác nhau. Hãy sử dụng chúng một cách thông minh để đạt được kết quả tốt nhất!",
+        "en": "If you feel too difficult, don't give up early, try again many times, the experience points will help you feel much easier. You can also go to the store to buy different types of [b]fishing hooks[/b]. Use them wisely to achieve the best results!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Si c'est trop difficile, n'abandonne pas : réessaie, l'expérience te facilitera la tâche. Tu peux aussi acheter différents [b]hameçons[/b] en boutique. Utilise-les à bon escient pour de meilleurs résultats !",
+        "pt": "Se você sentir dificuldade, não desista, tente quantas vezes precisar. Você ganhará pontos de experiência que tornarão a tarefa muito mais fácil. Você também pode ir à loja para comprar diferentes tipos de [b]anzóis[/b]. Use-os com sabedoria para obter os melhores resultados!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fishing_Page3_Content",
+      "lang": {
+        "vn": "Ngoài ra bạn cũng có thể sử dụng [b]Mồi câu[/b] để tăng cơ hội bắt cá. Hãy thử khi có thể nhé, đảm bảo sẽ thích đấy!",
+        "en": "You can also use [b]bait[/b] to increase your chances of catching fish. Try when you can, you will definitely like it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu peux aussi utiliser des [b]appâts[/b] pour augmenter tes chances de prise. Essaie quand tu peux, tu vas adorer !",
+        "pt": "Você também pode usar uma [b]isca[/b] para aumentar suas chances de fisgar peixes. Tente quando puder, você definitivamente vai gostar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Title",
+      "lang": {
+        "vn": "Hướng Dẫn Chăn Nuôi",
+        "en": "Raising Livestock Guide",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Guide de l'élevage",
+        "pt": "Guia para criação de animais",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page0_Content",
+      "lang": {
+        "vn": "Chăn nuôi là một phần quan trọng trong cuộc sống nông thôn. Bạn có thể chăn nuôi gia súc như bò, cừu, dê, gà, vịt,... Chúng có thể cung cấp sữa, trứng hoặc thậm chí là lông. Bạn có thể dùng chúng để bán hoặc chế biến thành nhiều sản phẩm khác để bán với giá trị cao hơn!",
+        "en": "Raising livestock is an important part of rural life. You can raise livestock such as cows, sheep, goats, chickens, ducks,... They can provide milk, eggs or even fur. You can use them to sell or process into many other products to sell at higher value!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "L'élevage fait partie intégrante de la vie rurale. Tu peux élever des vaches, moutons, chèvres, poules, canards, etc. Ils fournissent du lait, des œufs ou de la laine. Tu peux les vendre ou les transformer en produits de plus grande valeur !",
+        "pt": "Criar animais é uma parte essencial da vida no campo. Você pode criar todo tipo de animais como vacas, ovelhas, cabras, galinhas, patos... Eles podem te fornecer leite, ovos ou até mesmo lã. Você pode vender o que produzirem ou criar muitos outros produtos para vender por um valor mais alto!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page1_0_Content",
+      "lang": {
+        "vn": "Để thú nuôi của bạn được khỏe mạnh, bạn cần cho chúng ăn mỗi ngày. Hãy trang bị một bịch thức ăn cho thú nuôi bất kì, bạn có thể khởi đầu với <Item:BasicFeeds>, đây là loại thức ăn cơ bản và rẻ nhất. Sau khi trang bị thức ăn trên tay, hãy đến tương tác với khay thức ăn. Thú nuôi của bạn sẽ tự ăn nên bạn không cần phải quá bận tâm về điều đó!",
+        "en": "To keep your animals healthy, you need to feed them every day. Equip a bag of food for any pet, you can start with <Item:BasicFeeds>, this is the basic and cheapest food. After equipping the food on hand, go to interact with the food tray. Your pet will eat by itself so you don't need to worry too much about that!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pour garder tes animaux en bonne santé, nourris-les chaque jour. Équipe un sac de nourriture pour animaux, par exemple <Item:BasicFeeds>, la base la moins chère. Une fois équipée, interagis avec le bac à nourriture. Tes animaux mangeront tout seuls.",
+        "pt": "Para manter seus animais saudáveis, você precisa alimentá-los diariamente. Equipe qualquer saco de ração animal, você pode começar por <Item:BasicFeeds>, essa é a comida mais básica e barata. Depois que estiver com a ração em mãos, interaja com o pote de ração. Seu animal de estimação vai comer sozinho, então você não precisa se preocupar muito com isso!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page1_1_Content",
+      "lang": {
+        "vn": "Nước cũng là một yếu tố thiết yếu để thú nuôi của bạn phát triển. Bạn có thể sử dụng <Item:WateringCan> để cung cấp nước cho toàn bộ thú nuôi trong công trình bất kì. Hãy trang bị <Item:WateringCan> và nhắm vào khay đựng nước bên phải của công trình để cung cấp nước.",
+        "en": "Water is also an essential factor for your animals to grow. You can use <Item:WateringCan> to provide water to all pets in any building. Equip <Item:WateringCan> and interact with the water tray on the right side of the building to provide water.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "L'eau est aussi essentielle. Tu peux utiliser la <Item:WateringCan> pour fournir de l'eau à tous les animaux d'un bâtiment. Équipe la <Item:WateringCan> et interagis avec l'abreuvoir à droite du bâtiment.",
+        "pt": "Água também é um fator essencial para o crescimento de seus animais. Você pode usar seu <Item:WateringCan> para fornecer água a todos os animais em qualquer construção. Para fazer isso, equipe seu <Item:WateringCan> e interaja com o pote de água no lado direito da construção.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page2_Content",
+      "lang": {
+        "vn": "Nếu như bạn chăm sóc tốt cho thú nuôi, sau một khoản thời gian chúng sẽ lớn lên và bạn có thể thu hoạch sản phẩm từ chúng. Gà, vịt sẽ đẻ trứng. Bò, dê sẽ cho sữa. Cừu thì cho lông nhưng bạn cũng có thể vắt sữa từ chúng mỗi ngày! Để thu hoạch trứng gà, chỉ cần nhặt chúng lên. Để lấy sữa, bạn cần phải có ít nhất 1 <Item:EmptyJar> trong túi đồ và rồi trang bị <Item:Milker> và sử dụng nó lên thú nuôi. Để có thể thu hoạch lông, bạn cần trang bị <Item:Shears> và sử dụng nó lên thú nuôi của bạn.",
+        "en": "If you take good care of your animals, after a period of time they will grow up and you can harvest products from them. Chickens, ducks will lay eggs. Cows, goats will give milk. Sheep give wool but you can also milk them every day! To harvest chicken eggs, just pick them up. To get milk, you need to have at least 1 <Item:EmptyJar> in your bag and then you need to equip <Item:Milker> and use it on the animal. To harvest wool, you need to equip <Item:Shears> and use it on your animal.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Avec de bons soins, tes animaux grandiront et tu pourras récolter leurs produits. Les poules et les canards pondent des œufs. Les vaches et chèvres donnent du lait. Les moutons donnent de la laine, mais tu peux aussi les traire chaque jour ! Pour ramasser des œufs, prends-les simplement. Pour obtenir du lait, il te faut au moins un <Item:EmptyJar> dans ton sac, puis équipe le <Item:Milker> et utilise-le sur l'animal. Pour récolter la laine, équipe les <Item:Shears> et utilise-les.",
+        "pt": "Se você cuidar bem de seus animais, depois de um período de tempo eles crescerão e você poderá receber produtos deles. Aves em geral põem ovos. Vacas e cabras darão leite. Ovelhas dão lã, mas você também pode ordenhá-las diariamente! Para conseguir ovos de galinha, basta pegá-los. Para conseguir leite, você precisa ter pelo menos 1 <Item:EmptyJar> em sua bolsa, em seguida, você precisa equipar a <Item:Milker> e usá-la no animal. Para conseguir lã, você precisa equipar a <Item:Shears> e usá-la em seu animal.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page3_Content",
+      "lang": {
+        "vn": "Nếu như thú nuôi của bạn không may bị bệnh do bạn quên cho chúng ăn, uống. Đừng hoảng hốt mà hãy chạy đến cửa hàng thú nuôi gần nhất để mua <Item:AnimalMed>. Sau khi trang bị thuốc trên tay, hãy tương tác với thú nuôi đang bị bệnh, chúng sẽ được chữa ngay tức thì!",
+        "en": "If your animals are unfortunately sick because you forget to feed, water them. Don't panic but run to the nearest pet store to buy <Item:AnimalMed>. After equipping the medicine on hand, interact with the sick pet, they will be cured immediately!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Si tu oublies de les nourrir et de leur donner de l'eau, tes animaux peuvent tomber malades. Pas de panique : file au Ranch acheter un <Item:AnimalMed>. Tiens le médicament et interagis avec l'animal malade : il sera soigné immédiatement !",
+        "pt": "Seus animais podem adoecer caso você não alimente ou coloque água para eles. Mas sem pânico, corra para a loja de animais mais próxima para comprar um <Item:AnimalMed>. Depois que equipar o remédio em mãos, interaja com o animal doente, ele será curado imediatamente!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page4_Content",
+      "lang": {
+        "vn": "Ngoài ra, bạn nên cho thú nuôi của bạn ra ngoài mỗi ngày. Nếu bạn nhốt chúng quá lâu, chúng sẽ không cảm thấy thoải mái dẫn đến việc chán ăn rồi bị bệnh. Ở mỗi công trình có một chiếc chuông gọi thú ở ngoài, hãy sử dụng nó thường xuyên nhé! Bạn không cần phải gọi chúng vào trong mỗi tối, chúng sẽ tự vào trong.",
+        "en": "In addition, you should let your animals out every day. If you lock them up for too long, they will not feel comfortable leading to loss of appetite and illness. In each building there is a bell to call pets outside, use it often! You don't need to call them in every night, they will come in by themselves.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fais aussi sortir tes animaux chaque jour. S'ils restent enfermés trop longtemps, ils seront déprimés, mangeront moins et tomberont malades. Chaque bâtiment possède une cloche pour les faire sortir : utilise-la souvent ! Pas besoin de les rentrer le soir, ils rentreront tout seuls.",
+        "pt": "Além disso, você deve deixar seus animais saírem todos os dias. Se você os deixar trancados por muito tempo, eles não irão se sentir confortáveis, levando à perda de apetite e doenças. Em cada construção há um sino para chamar seus animais para o lado de fora, faça bom uso! Você não precisa chamá-los de volta durante a noite, eles virão sozinhos.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page5_0_Content",
+      "lang": {
+        "vn": "Thú nuôi của bạn cũng có thể sinh sản. Tuy nhiên mỗi loài có một cách sinh sản khác nhau.",
+        "en": "Your pets can also reproduce. However, each species has a different way of reproduction.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tes animaux peuvent aussi se reproduire. Chaque espèce a toutefois sa propre méthode.",
+        "pt": "Seus animais também podem se reproduzir. No entanto, cada espécie tem uma maneira diferente de reprodução.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page5_1_Content",
+      "lang": {
+        "vn": "Những thú nuôi có thể đẻ trứng thì bạn có thể sử dụng [b]Chiếc lồng ấp trứng[/b] ngay bên trong Chuồng Gà, chỉ cần đặt quả trứng lên đó và đợi vài ngày, một thú nuôi mới sẽ ra đời!",
+        "en": "Pets that can lay eggs, you can use the [b]Incubator[/b] right inside the Chicken Coop, just put the egg on it and wait a few days, a new animal will be born!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pour les espèces qui pondent des œufs, utilise l'[b]Incubateur[/b] dans le Poulailler : pose simplement l'œuf dessus et, après quelques jours, un nouveau petit naîtra !",
+        "pt": "Para animais que põe ovos, você pode usar a [b]incubadora[/b] que está dentro do galinheiro, basta colocar o ovo dentro e esperar alguns dias para um animal novo nascer!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page5_2_Content",
+      "lang": {
+        "vn": "Những loại thú nuôi khác, bạn cần phải sử dụng <Item:ShopItem_BreedAnimal> ở cửa hàng thú nuôi. Họ sẽ giữ thú nuôi của bạn một khoản thời gian, và sau khi thú nuôi mới ra đời, họ sẽ mang đến nông trại của bạn!",
+        "en": "Other types of pets, you need to use <Item:ShopItem_BreedAnimal> at the pet store. They will keep your animals for a while, and after the new pet is born, they will bring it to your farm!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pour les autres espèces, utilise le <Item:ShopItem_BreedAnimal> au ranch. Ils garderont tes animaux un moment et, une fois le petit né, ils te l'apporteront à la ferme !",
+        "pt": "Já para outros tipos de animais, você precisa usar o <Item:ShopItem_BreedAnimal> na loja de animais. Eles irão ficar com seus animais por um tempo e, depois que o novo animal nascer, irão levar para sua fazenda!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page6_0_Content",
+      "lang": {
+        "vn": "Để thú nuôi yêu quý bạn hơn, hãy thường xuyên vỗ ve chúng hằng ngày nhé!",
+        "en": "To make your animals love you more, be sure to pet them every day!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pour qu'ils t'aiment davantage, caresse-les chaque jour !",
+        "pt": "Para que seus animais gostem mais de você, certifique-se de acariciá-los diariamente!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page6_1_Content",
+      "lang": {
+        "vn": "Bạn cũng có thể cho chúng ăn <Item:HappyCookie>, hãy tin tôi đi, chúng sẽ rất thích đấy!",
+        "en": "You can also feed them <Item:HappyCookie>, believe me, they will love it!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu peux aussi leur donner des <Item:HappyCookie>, ils vont adorer !",
+        "pt": "Você também pode alimentá-los com um <Item:HappyCookie>, acredite, eles vão amar!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RaisingLivestock_Page6_2_Content",
+      "lang": {
+        "vn": "Hơn nữa, bạn cũng có thể chải lông cho chúng mỗi ngày bằng cách sử dụng <Item:Brush>. Nếu bạn thường xuyên chăm sóc cho chúng tốt, thành quả chúng mang lại cũng sẽ tốt hơn rất nhiều!",
+        "en": "Moreover, you can also brush them every day by using the <Item:Brush>. If you take good care of them regularly, the results they bring will be much better!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "De plus, tu peux les brosser quotidiennement avec la <Item:Brush>. Des soins réguliers améliorent nettement les résultats !",
+        "pt": "Além disso, você também pode escová-los diariamente com uma <Item:Brush>. Se você cuidar bem de seus animais, eles irão trazer resultados cada vez melhores!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Sprinkler_Title",
+      "lang": {
+        "vn": "Hướng Dẫn Sử Dụng Vòi Phun Nước",
+        "en": "How To Use The Sprinkler",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Utiliser l'arroseur",
+        "pt": "Como usar o aspersor",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Sprinkler_Page0_Content",
+      "lang": {
+        "vn": "Vòi phun nước là một công cụ hữu ích để tưới cây tự động mỗi buổi sáng. Để có thể sử dụng nó, bạn cần năng lượng từ [b]Máy Phát Điện[/b].",
+        "en": "The sprinkler is a useful tool for automatically watering plants every morning. To use it, you need power from the [b]Generator[/b].",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "L'arroseur est un outil pratique qui arrose automatiquement les plantes chaque matin. Pour l'utiliser, il a besoin d'énergie fournie par le [b]Générateur[/b].",
+        "pt": "O aspersor é uma ferramenta muito útil para regar automaticamente suas plantas todas as manhãs. Para usá-lo, você precisa de energia do [b]gerador[/b].",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Sprinkler_Page0_Content2",
+      "lang": {
+        "vn": "Bạn cũng cần phải đặt các <Item:WaterContainer> trên nông trại để các vòi tưới nước có thể sử dụng. Hơn nữa, hãy dùng <Item:WateringCan> để có thể nạp thêm nước cho bình chứa nước nếu không thì vòi phun sẽ không hoạt động.",
+        "en": "You also need to place <Item:WaterContainer> on the farm for the sprinklers to use. Furthermore, use the <Item:WateringCan> to refill the water container, otherwise the sprinkler will not work.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu dois aussi placer un <Item:WaterContainer> sur la ferme pour que les arroseurs s'alimentent en eau. Pense à remplir le réservoir avec l'<Item:WateringCan>, sinon l'arroseur ne fonctionnera pas.",
+        "pt": "Você também precisa colocar uma <Item:WaterContainer> na fazenda para os aspersores. Além disso, use seu <Item:WateringCan> para reabastecer a caixa d'água, caso contrário, o aspersor não irá funcionará.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Sprinkler_Page0_Content3",
+      "lang": {
+        "vn": "Khi đã hoàn thành hai bước ở trên thì bạn đã hoàn thành việc lắp đặt vòi phun. Mỗi vòi phun nước sẽ tưới cho 8 ô xung quanh nó. Lưu ý là việc tưới tự động chỉ xảy ra vào buổi sáng, vì vậy hãy chắc chắn rằng bạn đã đặt vòi phun nước trước khi đi ngủ.",
+        "en": "Once you have completed the above two steps, you have finished installing the sprinkler. Each sprinkler will water 8 tiles around it. Note that automatic watering only occurs in the morning, so be sure to place the sprinkler before going to bed.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Une fois ces deux étapes faites, l'installation est terminée. Chaque arroseur arrose 8 cases autour de lui. Attention : l'arrosage automatique a lieu le matin, place donc l'arroseur avant d'aller te coucher.",
+        "pt": "Depois de concluir as duas etapas citadas, você terá finalizado a instalação de seu aspersor. Cada aspersor regará 8 espaços ao seu redor. Note que ele apenas rega automaticamente pela manhã, por isso, certifique-se de instalar o aspersor antes de ir para a cama.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_HelpingDrone_Title",
+      "lang": {
+        "vn": "Hướng Dẫn Sử Dụng Drone Hỗ Trợ",
+        "en": "The Helping Drone Manual",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Manuel du drone d'aide",
+        "pt": "Manual do drone ajudante",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_HelpingDrone_Page0_Content",
+      "lang": {
+        "vn": "Drone hỗ trợ là một công cụ hữu ích để giúp bạn trong việc làm nông. Để có thể sử dụng nó, hãy đặt nó xuống một vị trí bất kì trong nông trại của bạn. ",
+        "en": "The helping drone is a useful tool to help you with farming. To be able to use it, place it in any position on your farm.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le drone d'aide est un outil utile pour t'épauler à la ferme. Pour l'utiliser, place-le où tu veux sur ta ferme.",
+        "pt": "O drone ajudante é uma ferramenta muito útil para te ajudar em sua fazenda. Para usá-lo, basta colocá-lo em qualquer lugar de sua fazenda.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_HelpingDrone_Page0_Content2",
+      "lang": {
+        "vn": "Nó có 3 chức năng chính: [b]Gieo hạt, Bón Phân, Sử dụng Thuốc Tăng Trưởng[/b].",
+        "en": "It has 3 main functions: [b]Planting seeds, Fertilizing, Apply Speed Grower[/b].",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Il possède 3 fonctions principales : [b]planter des graines, fertiliser, appliquer un accélérateur de croissance[/b].",
+        "pt": "Ele tem 3 funções principais: [b]plantar sementes, fertilizar e aplicar crescimento rápido[/b].",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_HelpingDrone_Page0_Content3",
+      "dailyDialogue": false,
+      "emotion": "Normal",
+      "lang": {
+        "vn": "Bạn có thể thêm các loại hạt giống và phân bón vào khoang chứa của nó trước khi khởi động. Drone này cũng cần năng lượng từ [b]Máy Phát Điện[/b] để hoạt động.",
+        "en": "You can add seeds and fertilizers to its storage compartment before starting. This drone also needs power from the [b]Generator[/b] to operate.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu peux déposer graines et engrais dans son compartiment avant de le lancer. Ce drone a lui aussi besoin d'énergie du [b]Générateur[/b] pour fonctionner.",
+        "pt": "Você pode adicionar sementes e fertilizantes ao seu compartimento de armazenamento antes de começar. O drone também precisa de energia do [b]gerador[/b] para operar.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_MiningRobot_Title",
+      "lang": {
+        "vn": "Hướng Dẫn Sử Dụng Robot Khai Thác Mỏ",
+        "en": "The Mining Robot Manual",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Manuel du robot mineur",
+        "pt": "Manual do robô minerador",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_MiningRobot_Page0_Content",
+      "lang": {
+        "vn": "Robot khai thác mỏ là một công cụ hữu ích để giúp bạn trong việc khai thác mỏ. Để có thể sử dụng nó, hãy đặt nó xuống một vị trí trống trên nông trại. Tương tác với nó để mở giao diện điều khiển.",
+        "en": "The mining robot is a useful tool to help you with mining. To be able to use it, place it in an empty position on the farm. Interact with it to open the control interface.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Le robot mineur t'aide pour l'extraction. Pour l'utiliser, place-le sur une zone libre de la ferme. Interagis avec lui pour ouvrir l'interface de contrôle.",
+        "pt": "O robô minerador é uma ferramenta muito útil para te ajudar em sua mineração. Para usá-lo, basta colocá-lo em um espaço vazio de sua fazenda. Interaja com ele para abrir a interface de controle.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_MiningRobot_Page0_Content2",
+      "lang": {
+        "vn": "Bạn có thể chọn một tầng bất kì của mỏ để robot tự động khai thác. Robot này cũng cần năng lượng từ [b]Máy Phát Điện[/b] để hoạt động.",
+        "en": "You can choose any floor of the mine for the robot to automatically mine. This robot also needs power from the [b]Generator[/b] to operate.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu peux choisir n'importe quel étage de la mine à exploiter automatiquement. Ce robot a lui aussi besoin d'énergie du [b]Générateur[/b] pour fonctionner.",
+        "pt": "Você pode escolher qualquer andar da mina para o robô minerar automaticamente. Este robô também precisa de energia do [b]gerador[/b] para operar.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Tracking_Title",
+      "lang": {
+        "vn": "Hướng Dẫn Theo Dõi Người Dân",
+        "en": "How To Track People",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Suivre les habitants",
+        "pt": "Como encontrar pessoas",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_TrackingSystem_Page0_Content0",
+      "lang": {
+        "vn": "Nếu bạn cảm thấy khó khăn trong việc tìm kiếm một người bất kì. Bạn có thể theo dõi một người bất kỳ bằng cách sử dụng tính năng \"Theo Dõi\". Để sử dụng chức năng này, bản cần bật [b]Menu Bản Đồ[/b] và [b]di chuyển con trỏ lên người bạn muốn theo dõi[/b].",
+        "en": "If you find it difficult to locate someone, you can track them using the \"Tracking\" feature. To use this function, open the [b]Map Menu[/b], [b]move the cursor to the person you want to follow[/b].",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Si tu as du mal à trouver quelqu'un, tu peux le suivre grâce à la fonction « Suivi ». Pour l'utiliser, ouvre le [b]Menu Carte[/b] et [b]déplace le curseur sur la personne à suivre[/b].",
+        "pt": "Se você achar difícil encontrar uma pessoa, poderá rastreá-la usando a função \"Rastreamento\". Basta abrir o [b]menu do mapa[/b] e [b]mover o cursor para a pessoa que deseja rastrear[/b].",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_TrackingSystem_Page0_Content1",
+      "lang": {
+        "vn": "Để [b]theo dõi hoặc huỷ theo dõi[/b] ấn phím theo chỉ dẫn ở [b]thanh bên dưới của màn hình[/b].",
+        "en": "To [b]track or untrack[/b], press the key as indicated on the [b]sidebar at the bottom of screen[/b].",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Pour [b]activer/désactiver le suivi[/b], appuie sur la touche indiquée [b]dans la barre en bas de l'écran[/b].",
+        "pt": "Para [b]rastrear ou parar de rastrear[/b], pressione a tecla indicada na [b]barra lateral na parte inferior da tela[/b].",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_TrackingSystem_Page0_Content2",
+      "lang": {
+        "vn": "Khi bạn đã hoàn thành các công đoạn trên thì sẽ có một mũi tên hướng dẫn bạn đi đến vị trị của người bạn theo dõi trong thời gian thực.",
+        "en": "Once you have completed the above steps, a pointer will guide you to the location of the person you are tracking in real-time.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Une fois activé, un pointeur t'indiquera en temps réel l'emplacement de la personne suivie.",
+        "pt": "Depois de concluir as etapas acima, uma seta o guiará para o local da pessoa que você está rastreando em tempo real.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_ToolBar_Title",
+      "lang": {
+        "vn": "Về Thanh Công Cụ",
+        "en": "About Tool Bar",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Barre d'outils",
+        "pt": "Sobre a barra de ferramentas",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_ToolBar_Page0_Content",
+      "lang": {
+        "vn": "Trong túi đồ của bạn có một ngăn chỉ để đựng [b]Công cụ[/b], hoặc [b]hạt giống[/b]. Bạn có thể sử dụng chúng như một chiếc rương nhỏ để cất những thứ bạn không cần dùng đến trong trường hợp bạn cần tiết kiệm không gian lưu trữ.",
+        "en": "Your inventory has a compartment specifically for holding [b]Tools[/b] or [b]Seeds[/b]. You can use it as a small chest to store items you don't need right away in case you need to save inventory space.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Ton inventaire dispose d'un compartiment dédié aux [b]Outils[/b] et aux [b]Graines[/b]. Tu peux t'en servir comme d'un petit coffre pour stocker provisoirement des objets et libérer de la place.",
+        "pt": "Seu inventário tem um compartimento específico para armazenar [b]ferramentas[/b] ou [b]sementes[/b]. Você pode usá-lo como um pequeno baú para guardar objetos que não precisa imediatamente, caso precise economizar espaço no inventário.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Foraging_Title",
+      "lang": {
+        "vn": "Hướng Dẫn Thu Thập",
+        "en": "How To Forage",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Cueillette",
+        "pt": "Como coletar",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Foraging_Page0_Content0",
+      "lang": {
+        "vn": "Bạn có thể thu thập các loại vật phẩm ở ngoài tự nhiên. Chúng sẽ rất hữu ích cho cuộc sống hằng ngày của bạn.",
+        "en": "You can gather various items from the wild. They will be very useful for your daily life.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu peux ramasser toutes sortes d'objets dans la nature. Ils seront très utiles au quotidien.",
+        "pt": "Você pode coletar vários recursos da natureza. Eles serão muito úteis no seu dia a dia.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Foraging_Page0_Content1",
+      "lang": {
+        "vn": "Có một số loại vật phẩm bạn cần phải sử dụng công cụ để có thể thu thập được. Ví dụ như là các [b]ô đất sẫm màu[/b] bạn thấy trên đường đi. Bạn phải sử dụng [b]Cuốc[/b] để đào chúng.",
+        "en": "There are some items that require tools to collect. For example, the [b]dark soil patches[/b] you see along the way. You must use your [b]Hoe[/b] to dig them.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Certains objets nécessitent des outils pour être collectés. Par exemple, utilise ta [b]Houe[/b] pour creuser les [b]taches de terre sombre[/b] le long des chemins.",
+        "pt": "Existem algumas coisas que exigem ferramentas para coletar. Por exemplo, as [b]manchas escuras no solo[/b] que você vê ao longo do caminho. Você deve usar sua [b]enxada[/b] para cavá-las.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_QualityShrine_Title",
+      "lang": {
+        "vn": "Về Đền Chất Lượng",
+        "en": "About Quality Shrine",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Sanctuaire de qualité",
+        "pt": "Sobre os santuários de qualidade",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_QualityShrine_Page0_Content0",
+      "lang": {
+        "vn": "Bạn có thể tìm thấy các [b]Đền Chất Lượng[/b] rải rác khắp nơi trên toàn thị trấn Aurora. ",
+        "en": "You can find [b]Quality Shrines[/b] scattered throughout the town of Aurora.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tu peux trouver des [b]Sanctuaires de qualité[/b] un peu partout dans la ville d'Aurora.",
+        "pt": "Você pode encontrar [b]santuários de qualidade[/b] espalhados pela cidade de Aurora.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_QualityShrine_Page0_Content1",
+      "lang": {
+        "vn": "Có 3 loại đền khác nhau. Mỗi loại khi nâng cấp sẽ giúp tăng chất lượng các vật phẩm tương ứng. Để có thể nâng cấp đền. Bạn cần phải thu thập và cống nạp [b]vật phẩm tương ứng[/b] cho đền.",
+        "en": "There are 3 different types of shrines. Each type, when upgraded, will help improve the quality of the corresponding items. To upgrade a shrine, you need to collect and offer the [b]corresponding items[/b] to the shrine.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Il en existe 3 types. Chaque sanctuaire, une fois amélioré, augmente la qualité des objets correspondants. Pour améliorer un sanctuaire, offre-lui les [b]objets correspondants[/b].",
+        "pt": "Existem 3 tipos diferentes de santuários. Cada tipo, quando aprimorado, ajudará a aumentar a qualidade dos objetos correspondentes. Para aprimorar um santuário, você precisa coletar e oferecer os [b]objetos correspondentes[/b] ao santuário.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_QualityShrine_Page0_Content2",
+      "lang": {
+        "vn": "Các vật phẩm bạn cống nạp sẽ được chấp nhận khi bạn đi ngủ. Hãy nhớ kiểm tra đền của bạn thường xuyên để xem tiến độ nâng cấp nhé!",
+        "en": "The items you offer will be accepted when you go to sleep. Be sure to check your shrine regularly to see the upgrade progress!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Tes offrandes seront prises en compte quand tu dors. Pense à vérifier régulièrement l'avancement de tes sanctuaires !",
+        "pt": "Os objetos que você oferecer serão aceitos quando você for dormir. Certifique-se de verificar seu santuário regularmente para ver o progresso do seu aprimoramento!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fireplace_Title",
+      "lang": {
+        "vn": "Về Lò Sưởi",
+        "en": "About Fireplace",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Cheminée",
+        "pt": "Sobre a lareira",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fireplace_Page0_Content",
+      "lang": {
+        "vn": "Lò sưởi không phải chỉ là một vật trang trí trong nhà của bạn. Nó còn giúp bạn sưởi ấm vào những ngày đông và đầu xuân lạnh giá.",
+        "en": "The fireplace is not just a decoration in your home. It also helps you stay warm on cold winter and early spring days.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "La cheminée n'est pas qu'une décoration : elle te garde au chaud pendant l'hiver et au début du printemps.",
+        "pt": "A lareira não é apenas uma decoração em sua casa. Ela também ajuda você a se aquecer no inverno frio e no início da primavera.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fireplace_Page0_Content2",
+      "lang": {
+        "vn": "Để lò sưởi hoạt động, bạn cần phải cung cấp nhiên liệu cho nó. Bạn có thể sử dụng [b]Gỗ[/b] hoặc [b]Than[/b] làm nhiên liệu. Hãy trang bị một trong hai loại nhiên liệu trên tay và tương tác với lò sưởi để cung cấp nhiên liệu.",
+        "en": "To operate the fireplace, you need to provide fuel for it. You can use [b]Lumber[/b] or [b]Charcoal[/b] as fuel. Equip one of the two types of fuel on hand and interact with the fireplace to provide fuel.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Pour la faire fonctionner, il faut du combustible. Tu peux utiliser du [b]Bois[/b] ou du [b]Charbon[/b]. Équipe l'un de ces combustibles et interagis avec la cheminée pour l'alimenter.",
+        "pt": "Para fazer a lareira funcionar, você precisa de combustível. Você pode usar [b]madeira[/b] ou [b]carvão[/b] como combustível. Equipe um dos dois e interaja com a lareira para colocar o combustível.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_Fireplace_Page0_Content3",
+      "lang": {
+        "vn": "Điều gì sẽ xảy ra nếu như bạn không bật lò sưởi vào ban đêm khi ngủ? Bạn sẽ có tỉ lệ bị cảm lạnh vào sáng hôm sau, và tất nhiên bạn sẽ không thể làm việc hiệu quả được. Vì vậy hãy nhớ [b]bật lò sưởi trước khi đi ngủ nhé![/b]. Tuy nhiên bạn chỉ cần bật lò sưởi vào những ngày mùa đông và đầu xuân (Trước ngày 10) thôi!",
+        "en": "What happens if you don't turn on the fireplace at night when you sleep? You will have a chance of catching a cold the next morning, and of course you won't be able to work effectively. So remember [b]to turn on the fireplace before going to bed![/b] However, you only need to turn on the fireplace during winter and early spring! (Before the 10th day)",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Que se passe-t-il si tu ne l'allumes pas la nuit avant de dormir ? Tu risques d'attraper un rhume le lendemain, et tu seras moins efficace. Pense donc [b]à allumer la cheminée avant de te coucher ![/b] Toutefois, tu n'en as besoin qu'en hiver et au début du printemps (avant le 10e jour).",
+        "pt": "O que acontece se você não acender a lareira à noite enquanto dorme? Você terá a chance de pegar um resfriado na manhã seguinte e, claro, não será capaz de trabalhar de forma eficaz. Portanto, lembre-se de [b]acender a lareira antes de ir para a cama![/b] Contudo, você só precisa acender a lareira durante o inverno e o início da primavera! (Até o 10º dia)",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_LatexHarvestKit_Title",
+      "lang": {
+        "vn": "Kit Thu Hoạch Nhựa Cây",
+        "en": "About Latex Harvest Kit",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Kit de récolte de latex",
+        "pt": "Como usar o conjunto de coleta de látex",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_LatexHarvestKit_Content0",
+      "lang": {
+        "vn": "Để có thể thu hoạch mủ cao su, bạn cần phải có [b]Kit Thu Hoạch Nhựa Cây[/b]. Để đặt kit, hãy tương tác với một cây cao su bất kì trong khi vẫn trang bị kit trên tay.",
+        "en": "To be able to harvest latex, you need to have a [b]Latex Harvest Kit[/b]. To place the kit, interact with any rubber tree while still equipping the kit on hand.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Pour récolter du latex, tu dois posséder un [b]Kit de récolte de latex[/b]. Pour le poser, interagis avec un hévéa en ayant le kit équipé.",
+        "pt": "Para conseguir colher látex, é necessário ter um [b]conjunto de coleta de látex[/b]. Para instalar, interaja com qualquer seringueira enquanto mantém o equipamento em mãos.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_LatexHarvestKit_Content1",
+      "lang": {
+        "vn": "Sau mỗi ngày mới, bạn có thể thu hoạch mủ cao su từ kit. Mỗi kit có thể chứa tối đa 5 vật phẩm. Khi bạn thu hoạch thì kit cũng sẽ biến mất.",
+        "en": "After each new day, you can harvest latex from the kit. Each kit can hold up to 5 items. When you harvest, the kit will also disappear.",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Chaque nouveau jour, tu peux récupérer le latex du kit. Chaque kit peut contenir jusqu'à 5 unités. Lorsque tu récoltes, le kit disparaît.",
+        "pt": "A cada novo dia, você pode colher látex do equipamento. Cada conjunto suporta até 5 unidades. Quando você colher, o conjunto irá desaparecer.",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "ENDOFFILE",
+      "lang": {
+        "vn": "",
+        "en": "",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "",
+        "pt": "",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

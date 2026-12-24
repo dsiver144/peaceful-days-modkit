@@ -1,0 +1,289 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Thần Biển Cả",
+      "en": "Sea Guardian",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Gardien de la Mer",
+      "pt": "Guardião do Mar",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianCutscene_Step0",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chúc mừng ngươi đã vượt qua toàn bộ các thử thách của ta!",
+      "en": "Congratulations, mortal! You've overcome all of my trials!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Félicitations, jeune <Pro:humain,humaine> ! Tu as surmonté toutes mes épreuves !",
+      "pt": "Parabéns, mortal! Você venceu cada um dos meus desafios!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ta biết chắc chắn ngươi sẽ hỏi ta tại sao ta lại trong hình dạng này.<Page>Để duy trì hình dạng của thần bảo vệ, ta phải tốn rất nhiều năng lượng và ta không thích điều đó chút nào nên ta đã chọn hình dạng này.",
+      "en": "I suppose you're wondering why I appear in this form.<Page>To maintain the true form of a guardian deity requires immense energy... and frankly, I dislike that. So, I chose this simpler appearance.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je suppose que tu te demandes pourquoi j'apparais sous cette forme.<Page>Préserver la véritable forme d'une divinité gardienne demande une énergie considérable... <Page>... Et, pour être honnête, je n'aime pas ça. Alors j'ai choisi cette apparence toute simple.",
+      "pt": "Provavelmente você quer saber o motivo desta minha aparência.<Page>Manter a forma real de um guardião exige muita energia... e eu não gosto disso. Por isso, optei por algo mais simples.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianCutscene_Step2",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Được rồi, chuyện đó không quan trọng.<Page>Hãy đến với vấn đề chính nào.<Page>Anh trai cả của ta đang bị giam giữ và ta không còn cảm nhận được sức mạnh của anh ấy nữa.<Page>Điều đó thật sự là một vấn đề quan trọng đến sự tồn vong của thế giới này.",
+      "en": "Anyway, that's not important.<Page>Let's get to the real matter.<Page>My eldest brother has been imprisoned, and I can no longer sense his power.<Page>This is a grave issue, one that threatens the very existence of this world.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Enfin, ce n'est pas le plus important.<Page>Venons-en au vrai sujet.<Page>Mon frère aîné a été emprisonné, et je ne perçois plus son énergie.<Page>C'est un problème grave, qui menace l'existence même de ce monde.",
+      "pt": "De toda forma, isso não é relevante.<Page>Vamos ao que realmente importa.<Page>Meu irmão mais velho está aprisionado e não consigo detectar seu poder.<Page>Isso é grave, é algo que ameaça a própria existência deste mundo.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianCutscene_Step3",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Hiện tại năng lượng của ta đã quá cạn kiệt vì ta đã đánh mất một vật quan trọng vào tay con người.<Page>Ta hi vọng ngươi có thể giúp ta lấy lại nó.<Page><Emo:Normal>Nó là một viên ngọc trai ma thuật. Nó có khả năng lưu trữ năng lượng ma thuật mà chỉ có ta mới có thể sử dụng.<Page>Trông nó cũng giống như một viên ngọc trai bình thường nhưng nó là một báu vật của ta!",
+      "en": "My own energy has been nearly depleted since I lost something precious to humankind.<Page>I hope you can help me retrieve it.<Page><Emo:Normal>It's a magical pearl that can store divine energy only I can wield.<Page>It may look like an ordinary pearl, but it's one of my greatest treasures!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ma propre énergie s'est épuisée depuis que j'ai perdu mon bien le plus précieux.<Page>J'espère que tu pourras m'aider à le retrouver.<Page><Emo:Normal>C'est une perle magique capable de stocker une énergie divine que moi seul peux manier.<Page>Elle ressemble à une perle ordinaire, mais c'est l'un de mes plus grands trésors !",
+      "pt": "Minha energia quase se esgotou desde que perdi algo que é muito valioso para os humanos.<Page>Espero que possa me ajudar a recuperá-la.<Page><Emo:Normal>É uma pérola mágica que armazena energia divina apenas para mim.<Page>Pode parecer uma pérola comum, mas é um dos meus maiores tesouros!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianCutscene_Step4",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Ngươi có thể giúp ta lấy lại nó không?",
+      "en": "Will you help me get it back?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu veux bien m'aider à la récupérer ?",
+      "pt": "Você vai me ajudar a recuperá-la?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianCutscene_Step5",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Đúng là người được Nữ Thần đích thân lựa chọn!<Page>Ta sẽ ở đây đợi ngươi quay lại!",
+      "en": "You truly are the one chosen by the Goddess herself!<Page>I'll be here, waiting for your return!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu es vraiment <Pro:l'élu,l'élue> de la Déesse !<Page>Je t'attendrai ici !",
+      "pt": "Você é mesmo aquele escolhido pela Deusa!<Page>Estarei aqui, aguardando você voltar!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardian_NeedPearl",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Công việc tìm kiếm sao rồi, có gì mới không?<Page>Ta thật sự rất nóng lòng muốn lấy lại viên ngọc trai ma thuật của ta!",
+      "en": "How's the search going, any news?<Page>I'm eager to reclaim my magic pearl!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Alors ? Des nouvelles de ma perle ?<Page>Je suis vraiment impatient de la retrouver !",
+      "pt": "Como está a busca? Alguma novidade?<Page>Mal posso esperar para recuperar minha pérola mágica!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardian_Daily",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chúng ta đang tích cực tìm kiếm tung tích anh trai của ta.<Page>Có vẻ như sẽ cần thêm một ít thời gian nữa.",
+      "en": "We're also actively tracking my elder brother's whereabouts.<Page>It seems we'll need a little more time.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Nous suivons aussi activement la piste de mon frère aîné.<Page>On dirait qu'il nous faudra encore un peu de temps.",
+      "pt": "Também estamos procurando onde meu irmão mais velho está.<Page>Pelo visto, precisaremos de um pouco mais de tempo.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianPearlReturnCutscene_Step0",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào mừng đã quay trở lại, <P>!<Page>Ta cảm nhận được sức mạnh của viên ngọc trai ma thuật của ta!<Page>Ta đã chờ đợi khoảnh khắc này từ rất lâu rồi!",
+      "en": "Welcome back, <P>!<Page>I can feel the power of my magical pearl!<Page>I've waited so long for this moment!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Te revoilà <P> !<Page>Je sens la puissance de ma perle magique !<Page>J'ai attendu ce moment si longtemps !",
+      "pt": "Bem-vind<Pro:o,a> de volta, <P>!<Page>Consigo sentir o poder da minha pérola mágica!<Page>Eu esperei tanto por este momento.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianPearlReturnCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Hãy đưa nó cho ta nào!<Page>Ta sẽ lấy lại sức mạnh của mình và giúp giải thoát cho anh trai của ta!",
+      "en": "Hand it to me!<Page>I'll restore my strength and free my brother!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Donne-la-moi !<Page>Je restaurerai ma force et je pourrai libérer mon frère !",
+      "pt": "Entregue-a para mim!<Page>Poderei recuperar minha força e libertar meu irmão!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianPearlReturnCutscene_Step2",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ta thật sự rất cảm kích vì ngươi đã giúp ta một việc lớn lao như vậy!<Page>Không uổng công khi Nữ Thần đã chọn ngươi!<Page>Được rồi, ta sẽ cùng những vị thần còn lại tập hợp lại để bàn bạc về cách giải thoát cho anh trai của ta.<Page>Hãy trở về với thị trấn, ta sẽ thông báo cho ngươi sau khi thời cơ đến!",
+      "en": "I'm truly grateful! You've done me a great service!<Page>No wonder the Goddess chose you!<Page>Now, I'll gather the remaining gods so we can plan how to rescue my brother.<Page>Return to town for now. I'll send word when the time is right!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je t'en suis profondément reconnaissant ! Tu m'as rendu un immense service !<Page>Je comprends mieux pourquoi la Déesse t'a <Pro:choisi,choisie> !<Page>À présent, je vais rassembler les autres guardiens pour organiser le sauvetage de mon frère.<Page>Retourne en ville pour l'instant. Je te contacterai quand le moment sera venu !",
+      "pt": "Eu te agradeço! Você me ajudou enormemente!<Page>Agora entendo o motivo pela Deusa ter te escolhido!<Page>Agora, vou reunir os outros deuses para planejarmos como salvar meu irmão.<Page>Por enquanto, volte para a cidade. Eu avisarei quando chegar a hora!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SeaGuardianPearlReturnCutscene_Step3",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Để cảm ơn ngươi, ta sẽ cho ngươi một món quà nhỏ.<Page>Ngươi có thể dùng viên đá ma thuật này để chế tạo ra một viên đá ma thuật khác có khả năng dịch  chuyển đến những địa điểm đã được đánh dấu.<Page>Chắc hẳn ngươi đã thấy nhiều viên đá ma thuật rải rác trên hành trình của mình.<Page>Sử dụng viên đá vừa chế tạo được để đánh dấu những vị trí đó.",
+      "en": "As thanks, I have a small gift for you.<Page>Use this magic stone to craft another one that can teleport you to marked locations.<Page>You've likely seen many such stones scattered along your journey.<Page>Use the one you craft to mark those spots.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'ai un petit cadeau pour te remercier.<Page>Utilise cette pierre mystique pour forger une rune capable de te téléporter vers les pierres runiques.<Page>Tu as sans doute vu beaucoup de ces pierres disséminées sur ta route.<Page>Elles portent ce même petit symbole bleu.<Page>Utilise celle que tu fabriqueras pour marquer ces emplacements.",
+      "pt": "Como agradecimento, tenho um pequeno presente para você.<Page>Use esta pedra mágica para criar outra que te teleporte para locais marcados.<Page>Você provavelmente viu várias dessas pedras na sua jornada.<Page>A que tiver criado deve ser usada para marcar esses pontos.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step12",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Người này có nghị lực rất phi thường và có một tấm lòng nhân hậu!<Page>Em nghĩ rằng anh hãy nên xem xét lại suy nghĩ của mình về con người.",
+      "en": "This person has extraordinary resolve and a kind heart!<Page>I think you should reconsider what you think of humans.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Pro:Il,Elle> a vraiment le cœur pur !<Page>Je pense que tu devrais redonner une chance aux humains.",
+      "pt": "Essa pessoa tem uma determinação extraordinária e um coração bondoso!<Page>Acho melhor que a opinião sobre os humanos seja reconsiderada.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step20",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Cảm giác này thật tuyệt biết bao!<Page>Thật sự cảm ơn, <P>!<Page>Nhờ ngươi mà chúng ta có thể được sống một cuộc sống bình yên thế này một lần nữa!",
+      "en": "This feeling is so wonderful!<Page>Thank you so much, <P>!<Page>Thanks to you, we can live a peaceful life once again!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est merveilleux !<Page>Merci de tout cœur, <P> !<Page>Grâce à toi, nous pouvons à nouveau vivre en paix !",
+      "pt": "Essa sensação é tão incrível!<Page>Muito obrigado, <P>!<Page>Graças a você, podemos viver uma vida tranquila mais uma vez!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpMainDoorCutscene_Step2",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Được rồi!<Page>Giờ chúng ta sẽ giúp ngươi phá vỡ phong ấn này!<Page>Ta mong ngươi có thể giúp chúng ta giải cứu anh trai của mình!",
+      "en": "Alright!<Page>Now we'll help you break this seal!<Page>We hope you'll aid us in rescuing our brother!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Très bien !<Page>Nous allons t'aider à briser ce sceau !<Page>Nous espérons que tu réussiras à sauver notre frère !",
+      "pt": "Muito bem!<Page>Agora vamos te ajudar a desfazer esse selo!<Page>Esperamos que você nos ajude a salvar nosso irmão!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpMainDoorCutscene_Step5",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Xin lỗi vì chỉ có thể giúp ngươi đến đây thôi!<Page>Hãy cẩn thận nhé, <P>!<Page>Chúng ta sẽ luôn ủng hộ ngươi từ xa!",
+      "en": "Forgive us! We can only help you this much.<Page>Be careful out there, <P>!<Page>We'll be cheering you on from afar!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Pardonne-nous ! Nous ne pouvons pas t'aider davantage.<Page>Sois <Pro:prudent,prudente> là-bas, <P> !<Page>Nous te soutiendrons de loin !",
+      "pt": "Nos perdoe! Só é possível te ajudar até este ponto.<Page>Tome cuidado lá fora, <P>!<Page>Estaremos torcendo por você de longe!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

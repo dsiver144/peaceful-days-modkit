@@ -1,0 +1,116 @@
+[
+    {
+        "Id": "FlowerFestival",
+        "NameKey": "Lb_FlowerFestival_Name",
+        "Day": 14,
+        "DemoDay": 10,
+        "Seasons": [
+            "Spr"
+        ],
+        "Weather": "sunny",
+        "NpcScheduleFollowing": true,
+        "Type": "TownFestival"
+    },
+    {
+        "Id": "LanternFestival",
+        "NameKey": "Lb_LanternFestival_Name",
+        "Day": 20,
+        "DemoDay": 14,
+        "Seasons": [
+            "Spr"
+        ],
+        "Weather": "sunny",
+        "NpcScheduleFollowing": false,
+        "Type": "SummitFestival",
+        "MinTime": "18:00",
+        "MaxTime": "22:00",
+        "MorningCutscene": true
+    },
+    {
+        "Id": "FourSeasonsFair",
+        "NameKey": "Lb_FourSeasonsFair_Name",
+        "Day": 28,
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "EnabledFlag": "FourSeasonsFairEnabled",
+        "NpcScheduleFollowing": false,
+        "Type": "SpecialFestival",
+        "Weather": "sunny"
+    },
+    {
+        "Id": "FishingContest",
+        "NameKey": "Lb_FishingContest_Name",
+        "Day": 12,
+        "Seasons": [
+            "Sum"
+        ],
+        "Weather": "sunny",
+        "NpcScheduleFollowing": true,
+        "Type": "TownFestival"
+    },
+    {
+        "Id": "FireworksFestival",
+        "NameKey": "Lb_FireworksFestival_Name",
+        "Day": 23,
+        "Seasons": [
+            "Sum"
+        ],
+        "Weather": "sunny",
+        "NpcScheduleFollowing": false,
+        "Type": "SummitFestival",
+        "MinTime": "18:00",
+        "MaxTime": "22:00",
+        "MorningCutscene": true
+    },
+    {
+        "Id": "AnimalFestival",
+        "NameKey": "Lb_AnimalFestival_Name",
+        "Day": 9,
+        "Seasons": [
+            "Aut"
+        ],
+        "Weather": "sunny",
+        "NpcScheduleFollowing": false,
+        "Type": "SummitFestival"
+    },
+    {
+        "Id": "HarvestDay",
+        "NameKey": "Lb_HarvestDay_Name",
+        "Day": 25,
+        "Seasons": [
+            "Aut"
+        ],
+        "Weather": "sunny",
+        "NpcScheduleFollowing": false,
+        "Type": "SummitFestival",
+        "MorningCutscene": true
+    },
+    {
+        "Id": "SnowDay",
+        "NameKey": "Lb_SnowDay_Name",
+        "Day": 10,
+        "Seasons": [
+            "Win"
+        ],
+        "Weather": "snowy",
+        "NpcScheduleFollowing": false,
+        "Type": "SummitFestival",
+        "MorningCutscene": true
+    },
+    {
+        "Id": "ChristmasDay",
+        "NameKey": "Lb_ChristmasDay_Name",
+        "Day": 25,
+        "Seasons": [
+            "Win"
+        ],
+        "Weather": "snowy",
+        "NpcScheduleFollowing": false,
+        "Type": "SummitFestival",
+        "MorningCutscene": true
+    }
+]

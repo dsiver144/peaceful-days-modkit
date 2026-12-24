@@ -1,0 +1,337 @@
+[
+    {
+        "QuestId": "rb_frank_parttimeJob",
+        "SubQuestType": "PartTimeJob",
+        "Requester": "Frank",
+        "QuestLogVisible": true,
+        "Repeatable": true,
+        "AcceptType": "Manual",
+        "RequiredFlags": [],
+        "ExpireDays": 1,
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_rb_frank_parttimeJob_0",
+                "ContentKey": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+                "Type": "Manual"
+            }
+        ],
+        "Rewards": [
+            {
+                "RandomItemIds": [
+                    "Gold:200",
+                    "Gold:250",
+                    "Gold:300"
+                ]
+            }
+        ],
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "Weekdays": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+        ],
+        "RewardHidden": true,
+        "GoldMultiplierByYear": 1.8
+    },
+    {
+        "QuestId": "rb_vicente_parttimeJob",
+        "SubQuestType": "PartTimeJob",
+        "Requester": "Vicente",
+        "QuestLogVisible": true,
+        "Repeatable": true,
+        "AcceptType": "Manual",
+        "RequiredFlags": [],
+        "ExpireDays": 1,
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_rb_vicente_parttimeJob_0",
+                "ContentKey": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+                "Type": "Manual",
+                "OnCompleteNotification": "Lb_SubQuest_Vicente_PartTimeJob_Obj0_Completed"
+            },
+            {
+                "ObjectiveId": "obj_rb_vicente_parttimeJob_1",
+                "ContentKey": "Lb_Obj_RequestBoard_PackageDelivery_PartTimeJobFormater",
+                "Type": "PackageDelivery",
+                "RequiredAmount": 5,
+                "DefaultAmount": 0,
+                "Hidden": true,
+                "OnCompleteNotification": "Lb_SubQuest_Vicente_PartTimeJob_Obj1_Completed"
+            },
+            {
+                "ObjectiveId": "obj_rb_vicente_parttimeJob_2",
+                "ContentKey": "Lb_Obj_RequestBoard_PackageDeliveryDone_PartTimeJobFormater",
+                "Type": "Talk",
+                "TargetNpcId": "Vicente",
+                "TalkDialogueKey": "PartTimeJobThankYou",
+                "PostCompleteFlag": "obj_rb_vicente_parttimeJob_2_completed",
+                "Hidden": true
+            }
+        ],
+        "Rewards": [
+            {
+                "RandomItemIds": [
+                    "Gold:500",
+                    "Gold:600",
+                    "Gold:650"
+                ]
+            }
+        ],
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "Weekdays": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ],
+        "RewardHidden": true,
+        "GoldMultiplierByYear": 1.8
+    },
+    {
+        "QuestId": "rb_cheng_parttimeJob",
+        "SubQuestType": "PartTimeJob",
+        "Requester": "Cheng",
+        "QuestLogVisible": true,
+        "Repeatable": true,
+        "AcceptType": "Manual",
+        "RequiredFlags": [],
+        "ExpireDays": 1,
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_rb_cheng_parttimeJob_0",
+                "ContentKey": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+                "Type": "Manual"
+            }
+        ],
+        "Rewards": [
+            {
+                "RandomItemIds": [
+                    "Gold:150",
+                    "Gold:200",
+                    "Gold:250"
+                ]
+            },
+            {
+                "RandomItemIds": [
+                    "Lumber:20",
+                    "Lumber:25",
+                    "Lumber:30"
+                ]
+            }
+        ],
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "Weekdays": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+        ],
+        "RewardHidden": true,
+        "GoldMultiplierByYear": 1.8
+    },
+    {
+        "QuestId": "rb_hector_parttimeJob",
+        "SubQuestType": "PartTimeJob",
+        "Requester": "Hector",
+        "QuestLogVisible": true,
+        "Repeatable": true,
+        "AcceptType": "Manual",
+        "RequiredFlags": [],
+        "ExpireDays": 1,
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_rb_hector_parttimeJob_0",
+                "ContentKey": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+                "Type": "Manual"
+            }
+        ],
+        "Rewards": [
+            {
+                "RandomItemIds": [
+                    "Gold:100",
+                    "Gold:150",
+                    "Gold:200"
+                ]
+            },
+            {
+                "RandomItemIds": [
+                    "Charcoal:30",
+                    "Amethyst:5",
+                    "SmallEnergyBooster:1"
+                ]
+            }
+        ],
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "Weekdays": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+        ],
+        "RewardHidden": true,
+        "GoldMultiplierByYear": 1.8
+    },
+    {
+        "QuestId": "rb_nam_parttimeJob",
+        "SubQuestType": "PartTimeJob",
+        "Requester": "Nam",
+        "QuestLogVisible": true,
+        "Repeatable": true,
+        "AcceptType": "Manual",
+        "RequiredFlags": [],
+        "ExpireDays": 1,
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_rb_nam_parttimeJob_0",
+                "ContentKey": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+                "Type": "Manual"
+            }
+        ],
+        "Rewards": [
+            {
+                "RandomItemIds": [
+                    "Gold:300",
+                    "Gold:350",
+                    "Gold:400"
+                ]
+            }
+        ],
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "Weekdays": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "RewardHidden": true,
+        "GoldMultiplierByYear": 1.8
+    },
+    {
+        "QuestId": "rb_veronica_parttimeJob",
+        "SubQuestType": "PartTimeJob",
+        "Requester": "Veronica",
+        "QuestLogVisible": true,
+        "Repeatable": true,
+        "AcceptType": "Manual",
+        "RequiredFlags": [],
+        "ExpireDays": 1,
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_rb_veronica_parttimeJob_0",
+                "ContentKey": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+                "Type": "Manual"
+            }
+        ],
+        "Rewards": [
+            {
+                "RandomItemIds": [
+                    "Gold:100",
+                    "Gold:150",
+                    "Gold:200"
+                ]
+            },
+            {
+                "RandomItemIds": [
+                    "CowMilk:1",
+                    "SheepWool:1",
+                    "ChickenEgg:2"
+                ]
+            }
+        ],
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "Weekdays": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+        ],
+        "RewardHidden": true,
+        "GoldMultiplierByYear": 1.8
+    },
+    {
+        "QuestId": "rb_scott_parttimeJob",
+        "SubQuestType": "PartTimeJob",
+        "Requester": "Scott",
+        "QuestLogVisible": true,
+        "Repeatable": true,
+        "AcceptType": "Manual",
+        "RequiredFlags": [],
+        "ExpireDays": 1,
+        "Objectives": [
+            {
+                "ObjectiveId": "obj_rb_scott_parttimeJob_0",
+                "ContentKey": "Lb_Obj_RequestBoard_PartTimeJobFormater",
+                "Type": "Manual"
+            }
+        ],
+        "Rewards": [
+            {
+                "RandomItemIds": [
+                    "Gold:200",
+                    "BlackCoffee:1",
+                    "IcedCoffee:1",
+                    "EggCoffee:1"
+                ]
+            }
+        ],
+        "Seasons": [
+            "Spr",
+            "Sum",
+            "Aut",
+            "Win"
+        ],
+        "Weekdays": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "RewardHidden": true,
+        "GoldMultiplierByYear": 1.8
+    }
+]

@@ -1,0 +1,905 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Sophie",
+      "en": "Sophie",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Sophie",
+      "pt": "Sophie",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Description",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Sophie là vợ của Robert, cô luôn là người đứng sau động viên và hỗ trợ tinh thần cho chồng mình. Là một người vợ đảm đang, người mẹ hết mực yêu thương con cái. Tuy rằng sức khoẻ của cô ấy không được tốt lắm, khiến cho gia đình rất lo lắng.",
+      "en": "Sophie is Robert's wife, she is always the one who stands behind to encourage and support her husband. As a diligent wife and a loving mother, her health is not very good, which makes the family very worried.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Sophie est la femme de <Npc:Robert> et la mère de <Npc:Claire>.\nToujours présente pour le soutenir, elle déborde de gentillesse et de douceur.\nC'est une mère attentionnée, qui cache pourtant une santé fragile, ce qui inquiète beaucoup sa famille.",
+      "pt": "Sophie é a esposa de Robert, sempre pronta para apoiar e encorajar o marido. Ela é uma esposa dedicada e uma mãe amorosa, embora sua saúde frágil preocupe a todos em casa.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Intro",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào cháu, ta đã nghe nhiều về cháu từ <Npc:Robert> rồi. Cháu chắc hẳn là <P> nhỉ?<Page><Emo:Happy>Chào mừng đến với thị trấn Aurora.<Page><Emo:Normal>Ta là <Npc:Sophie>, vợ của <Npc:Robert>, rất vui được gặp cháu!<Page><Emo:Happy>Gia đình ta còn một thành viên nữa, không biết cháu có gặp nó chưa nhỉ?",
+      "en": "Hello, I have heard a lot about you from <Npc:Robert>. You must be <P> right?<Page><Emo:Happy>Welcome to Aurora town.<Page><Emo:Normal>I'm <Npc:Sophie>, <Npc:Robert>'s wife, nice to meet you!<Page><Emo:Happy>Our family has one more member, I wonder if you have met her yet?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonjour ! <Npc:Robert> m'a beaucoup parlé de toi. Tu es <P>, n'est-ce pas ?<Page><Emo:Happy>Bienvenue à Aurora.<Page><Emo:Normal>Je suis <Npc:Sophie>, la femme de <Npc:Robert>, ravie de te rencontrer !<Page><Emo:Happy>Nous avons une fille, <Npc:Claire>. Peut-être que tu l'as déjà rencontrée ?",
+      "pt": "Olá! O <Npc:Robert> me falou bastante de você. Você é <Pro:o,a> <P>, não é?<Page><Emo:Happy>Seja bem-vind<Pro:o,a> aqui em Aurora.<Page><Emo:Normal>Eu me chamo <Npc:Sophie>, sou a esposa de <Npc:Robert>. É um prazer te conhecer!<Page><Emo:Happy>Temos mais uma pessoa na família, será que você já a viu?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FourSeasonsFair_Greeting",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "<Npc:Robert> không chợp mắt chút nào vào tối qua, ông ấy có vẻ rất mong chờ vào hội chợ này!",
+      "en": "<Npc:Robert> didn't sleep a wink last night, he seems very excited about this fair!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Npc:Robert> n'a pas fermé l'œil de la nuit, il est tellement excité à l'approche de la foire !",
+      "pt": "<Npc:Robert> quase não dormiu essa noite, ele está muito empolgado com essa feira!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_AlreadyGifted",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta không thể nhận thêm gì nữa đâu. Hãy để dành cho dịp khác nhé!",
+      "en": "I can't accept anything more. Save it for another occasion!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu m'as déjà offert quelque chose. Tu me le donneras une autre fois !",
+      "pt": "Agradeço por sua gentileza, mas eu prefiro receber seu presente em outra ocasião.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Love",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Sao cháu biết ta cực thích thứ này chứ?<Page>Ta rất cảm kích vì điều này!<Page><Emo:Happy>Ta sẽ giữ gìn nó cẩn thận.",
+      "en": "How did you know I love this so much?<Page>I'm very grateful for this!<Page><Emo:Happy>I will take good care of it.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Comment as-tu su que c'était ce que je préfère ?<Page>Je suis vraiment touchée !<Page><Emo:Happy>J'en prendrai grand soin !",
+      "pt": "Como descobriu que isso era o que eu mais queria?<Page>Amei o presente! Muito obrigada!<Page><Emo:Happy>Cuidarei bem dele.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_ApplePie",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Sao cháu biết ta cực thích món <Item:ApplePie> này chứ?<Page><Emo:Smile>Hương vị ngọt ngào của chiếc bánh này không bao giờ làm ta thất vọng!<Page><Emo:Happy>Cảm ơn cháu nhiều lắm, <P>!",
+      "en": "How did you know I love <Item:ApplePie> so much?<Page><Emo:Smile>The sweet flavor of this cake never disappoints me!<Page><Emo:Happy>Thank you so much, <P>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ho, tu savais que j'adore la <Item:ApplePie> ?<Page><Emo:Smile>Je ne suis jamais déçue quand j'en mange !<Page><Emo:Happy>Merci infiniment, <P> !",
+      "pt": "Como você sabia que eu amo <Item:ApplePie>?<Page><Emo:Smile>O sabor doce dessa torta nunca me decepciona!<Page><Emo:Happy>Muito obrigada, <P>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Like",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Một món quà ư?<Page><Emo:Smile>Ta rất thích nó!<Page><Emo:Happy>Ta sẽ giữ gìn nó cẩn thận.",
+      "en": "A gift?<Page><Emo:Smile>I really like it!<Page><Emo:Happy>I will take good care of it.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Un cadeau ?<Page><Emo:Smile>J'aime beaucoup !<Page><Emo:Happy>Merci ! J'en prendrai soin.",
+      "pt": "Um presente?<Page><Emo:Smile>Gostei muito dele! Obrigada!<Page><Emo:Happy>Cuidarei bem dele.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Neutral",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Món quà có vẻ ổn đấy!<Page><Emo:Smile>Ta sẽ giữ gìn nó cẩn thận.",
+      "en": "The gift seems fine!<Page><Emo:Smile>I will take good care of it.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci pour ce cadeau.<Page><Emo:Smile>J'en prendrai soin.",
+      "pt": "Obrigado pelo presente!<Page><Emo:Smile>Cuidarei bem dele.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Dislike",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Cháu đã tặng ta món quà này sao?<Page><Emo:Sad>Ta không thích nó lắm đâu.",
+      "en": "Did you give me this gift?<Page><Emo:Sad>I don't like it very much.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Pourquoi tu m'offres ça ?<Page><Emo:Sad>Je n'aime pas beaucoup.",
+      "pt": "Esse presente é para mim?<Page><Emo:Sad>Desculpa, mas eu não gostei muito.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Tag:shrimp",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "...Ta cảm ơn lòng tốt của cháu nhưng ta thật sự bị dị ứng với món này...",
+      "en": "...I appreciate your kindness but I'm really allergic to this...",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...Je te remercie, mais j'y suis vraiment allergique...",
+      "pt": "...Agradeço sua gentileza, mas eu sou alérgica...",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Hate",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Có vẻ như cháu không hiểu ta lắm thì phải.<Page><Emo:Sad>Ta không thích món quà này đâu.",
+      "en": "It seems that you don't understand me very well.<Page><Emo:Sad>I don't like this gift very much.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "On dirait que tu ne me connais pas très bien...<Page><Emo:Sad>Je déteste vraiment ce que tu viens de me donner.",
+      "pt": "Parece que você não conhece bem meus gostos.<Page><Emo:Sad>Desculpa, mas eu não gostei desse presente.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_FlowerFestival",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Bông hoa này dành tặng cho ta à?<Page><Emo:Happy>Ta rất vui vì cháu đã nhớ đến ta trong ngày hội này!<Page><Emo:Happy>Ta sẽ giữ gìn nó cẩn thận.",
+      "en": "Is this flower for me?<Page><Emo:Happy>I'm so glad you remembered me on this festival day!<Page><Emo:Happy>I will take good care of it.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Cette fleur est pour moi ?<Page><Emo:Happy>Je suis touchée que tu aies pensé à moi aujourd'hui !<Page><Emo:Happy>Je vais la mettre dans un vase.",
+      "pt": "Essa flor é pra mim?<Page><Emo:Happy>Muito obrigado por ter se lembrado de mim durante o festival!<Page><Emo:Happy>Cuidarei bem dele.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Flower_Festival_Mes",
+    "dailyDialogue": true,
+    "conditions": [
+      "Festival:FlowerFestival",
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello"
+    ],
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 10,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Hôm nay là một dịp lễ đặc biệt của thị trấn chúng ta!<Page>Cháu có biết hôm nay là ngày gì không?",
+      "en": "Today is a special occasion for our town!<Page>Do you know what day it is?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Aujourd'hui c'est une journée spéciale pour Aurora !<Page>Tu sais quelle fête on célèbre ?",
+      "pt": "Hoje é uma ocasião especial pra nossa cidade!<Page>Sabe que dia é hoje?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Animal_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta hi vọng người dân của thị trấn có thể dành chiến thắng trong cuộc thi lần này để danh tiếng của thị trấn được lan rộng hơn nữa!",
+      "en": "I hope the townspeople can win this competition so that the town's reputation can spread even further!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'espère que nos habitants vont gagner la compétition. Ça augmenterait la réputation d'Aurora !",
+      "pt": "Tomara que o pessoal daqui ganhe o concurso e Aurora fique mais famosa!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "HarvestDay_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "<Npc:Robert> đã dành rất nhiều thời gian để chuẩn bị cho lễ hội lần này.<Page>Ta hi vọng mọi người đều cảm thấy thoả mãn với những gì mà lễ hội mang lại!",
+      "en": "Robert has spent a lot of time preparing for this festival.<Page>I hope everyone feels satisfied with what the festival brings!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "<Npc:Robert> a passé tant de temps à préparer ce festival...<Page>J'espère de tout cœur que tout le monde appréciera ses efforts.",
+      "pt": "Robert passou muito tempo se preparando para este festival.<Page>Espero que todos se sintam felizes com o festival!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SnowDay_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta nghĩ cháu nên thử tham gia cuộc thi ném tuyết lần này đi, sẽ rất vui đó!",
+      "en": "I think you should try participating in this snowball fight competition, it will be fun!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Tu devrais essayer la bataille de boules de neige, c'est vraiment amusant !",
+      "pt": "Acho que você deveria tentar participar da batalha de bolas de neve. Vai ser divertido!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "ChristmasDay_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Lại một mùa Giáng Sinh nữa lại đến rồi!<Page>Ta rất vui khi thấy mọi người tham gia đông đủ như vậy!",
+      "en": "Another Christmas season has come again!<Page>I'm so happy to see everyone participating so fully!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Noël est déjà là !<Page>Je suis heureuse de voir tout le monde participer avec autant d'entrain !",
+      "pt": "Chegou de novo a época do Natal!<Page>Fico tão feliz por ver todos participando!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_GiveItem",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Cháu mang đến thứ mà ta đang cần sao?<Page><Emo:Happy>Cảm ơn cháu nhiều nhé!",
+      "en": "Did you bring what I need?<Page><Emo:Happy>Thank you so much!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu m'as apporté ce que j'ai demandé ?<Page><Emo:Happy>Merci infiniment !",
+      "pt": "Você trouxe o que pedi?<Page><Emo:Happy>Muito obrigada!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverGift_Requester",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Cháu là người giao hàng cho ta à?<Page><Emo:Happy>Ta đang cần chuyển món quà này đến cho <Npc:{0}>. Ta cảm ơn cháu nhiều lắm!",
+      "en": "Are you the delivery person for me?<Page><Emo:Happy>I'm sending this gift to <Npc:{0}>. Thank you so much!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est toi qui t'occupe de la livraison ?<Page><Emo:Happy>Ce cadeau est pour <Npc:{0}>. Merci beaucoup !",
+      "pt": "Você faria uma entrega para mim?<Page><Emo:Happy><Npc:{0}> é quem deve receber esse presente. Muito obrigada!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverGift_Receiver",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Ồ, có người gửi quà cho ta sao?<Page><Emo:Happy>Cảm ơn cháu nhé!<Page><Emo:Happy>Còn nữa, hãy nhớ gửi lời cảm ơn đến <Npc:{0}> giúp ta nếu có thể nhé!",
+      "en": "Oh, someone sent me a gift?<Page><Emo:Happy>Thank you!<Page><Emo:Happy>And please remember to thank <Npc:{0}> for me if possible!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Oh, tu as un cadeau pour moi ?<Page><Emo:Happy>Merci !<Page><Emo:Happy>Et remercie <Npc:{0}> de ma part !",
+      "pt": "Alguém me mandou um presente?<Page><Emo:Happy>Muito obrigada!<Page><Emo:Happy> Por favor, assim que possível, agradeça a <Npc:{0}> por mim!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverItem_Receiver",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Có người gửi đồ cho ta sao?<Page><Emo:Happy>Cảm ơn cháu nhé!<Page><Emo:Happy>Còn nữa, hãy nhớ gửi lời cảm ơn đến <Npc:{0}> giúp ta nếu có thể nhé!",
+      "en": "Oh, someone sent me something?<Page><Emo:Happy>Thank you!<Page><Emo:Happy>And please remember to thank <Npc:{0}> for me if possible!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Oh, c'est pour moi ?<Page><Emo:Happy>Merci !<Page><Emo:Happy>Et remercie <Npc:{0}> pour moi !",
+      "pt": "Alguém me enviou algo?<Page><Emo:Happy>Muito obrigada!<Page><Emo:Happy> Por favor, assim que possível, agradeça a <Npc:{0}> por mim!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverItem_Requester",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Cháu là người đã giao hàng cho ta à?<Page><Emo:Happy>Ta cảm ơn cháu nhiều lắm!",
+      "en": "You delivered the item for me, right?<Page><Emo:Happy>Thank you so much!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ça y est ? tu as livré les objets à <Npc:{0}> ?<Page><Emo:Happy>Merci infiniment <P> !",
+      "pt": "Você entregou aquilo que pedi, certo?<Page><Emo:Happy>Muito obrigado!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Lantern_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "<Npc:Robert> đã luôn cố gắng để chuẩn bị thật tốt cho lễ hội này.<Page>Ông ấy đã làm việc rất chăm chỉ để có thể mang lại niềm vui cho mọi người trong thị trấn.<Page><Emo:Happy>Ta rất tự hào về ông ấy!",
+      "en": "<Npc:Robert> has always tried his best to prepare for this festival.<Page>He has worked very hard to bring joy to everyone in the town.<Page><Emo:Happy>I'm very proud of him!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Npc:Robert> met tout son cœur dans la préparation du festival.<Page>Il fait tout pour apporter un peu de joie à la ville.<Page><Emo:Happy>Je ne pourrais pas être plus fière de lui !",
+      "pt": "<Npc:Robert> sempre faz todos os preparativos possíveis para este festival.<Page>Ele trabalhou muito pra que todos da cidade se sintam alegres.<Page><Emo:Happy>Tenho muito orgulho do meu marido!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Fishing_Festival_Mes",
+    "dailyDialogue": true,
+    "conditions": [
+      "Festival:FishingContest",
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello"
+    ],
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 10,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta chúc cháu sẽ câu được nhiều cá hôm nay!<Page><Emo:Happy>Hãy nhớ rằng, điều quan trọng nhất là tận hưởng khoảnh khắc này bên những người bạn của mình.",
+      "en": "I wish you catch a lot of fish today!<Page><Emo:Happy>Remember, the most important thing is to enjoy this moment with your friends.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je te souhaite d'attraper de beaux poissons !<Page><Emo:Happy>Et surtout, savoure chaque instant passé avec tes amis.",
+      "pt": "Espero que consiga pescar muitos peixes hoje!<Page><Emo:Happy>Mas lembre que o mais importante é aproveitar esse momento com os amigos.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Fireworks_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Hôm nay là một ngày đặc biệt, phải không?<Page><Emo:Happy>Ta rất vui khi thấy mọi người cùng nhau thưởng thức pháo hoa và tạo nên những kỷ niệm đẹp.",
+      "en": "Today is a special day, isn't it?<Page><Emo:Happy>I'm so happy to see everyone enjoying the fireworks together and creating beautiful memories.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est un jour spécial aujourd'hui !<Page><Emo:Happy>Ça me rend vraiment heureuse de voir tout le monde se réunir devant les feux d'artifice.",
+      "pt": "Hoje é um dia especial, não é?<Page><Emo:Happy>Fico tão feliz quando vejo todo mundo assistindo os fogos de artifício juntos e criando belas memórias.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "ClaireHeartEvent4_2",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Con gái à...<Page>Ta nghĩ rằng nếu cố gắng con có thể tiếp quản vị trí của bố con sau này đấy.",
+      "en": "My daughter...<Page>I believe that if you try hard enough, you can take over your father's position in the future.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Ma fille...<Page>Je crois que si tu t'en donnais les moyens, tu pourrais marcher dans les traces de ton père.",
+      "pt": "Minha filha...<Page>Tenho certeza de que com esforço, você poderá assumir o cargo do seu pai no futuro.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "ClaireHeartEvent4_8_3",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta cũng chân thành cảm ơn cháu nhé, <P>!<Page>Nếu không có cháu thì chúng ta đã không thể hiểu hết được con gái mình.<Page><Npc:Robert> thật sự rất đúng khi giao cho cháu những công việc quan trọng.<Page>Ta cảm thấy thật may mắn khi có cháu bên cạnh con gái bác!",
+      "en": "I also sincerely thank you, <P>!<Page>If it weren't for you, we wouldn't have been able to understand our daughter so well.<Page><Npc:Robert> was absolutely right to entrust you with important tasks.<Page>I'm truly lucky to have you by my daughter's side!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je te remercie du fond du cœur, <P> !<Page>Sans toi, nous serions restés braqués.<Page>Je comprends mieux pourquoi <Npc:Robert> a autant confiance en toi.<Page>Je suis vraiment contente que tu sois aussi proche de notre fille !",
+      "pt": "Te agradeço muito, <P>!<Page>Se não fosse por você, não teríamos sido capazes de entender nossa filha tão bem.<Page><Npc:Robert> estava realmente certo por te encarregar tarefas importantes.<Page>Eu tenho muita sorte por ter você ao lado da minha filha!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Claire_Proposal_1",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Mẹ rất vui khi thấy con gái của mẹ tìm thấy hạnh phúc của đời mình.<Page>Ta không có gì hơn ngoài chúc phúc cho hai đứa.",
+      "en": "I'm so happy to see my daughter has found the love of her life.<Page>There's nothing I could wish for more than happiness for you both.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je suis si heureuse que Claire ait trouvé l'amour de sa vie.<Page>Je ne souhaite rien d'autre que votre bonheur à <Pro:tous,toutes> les deux.",
+      "pt": "Fico tão feliz quando vejo que minha filha encontrou o amor da vida dela.<Page>Desejo que vocês dois sejam muito felizes juntos.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv0_Hello_GoodHealth",
+    "additionalKey": "Morning_Lv0_Hello",
+    "conditions": [
+      "Session:Morning",
+      "Health:Good"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi sáng, <P>! Trông cháu vẻ tràn đầy sức sống nhỉ?",
+      "en": "Good morning, <P>! You look so energetic today!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonjour, <P> ! Tu es <Pro:rayonnant,radieuse> aujourd'hui !",
+      "pt": "Bom dia, <P>! Você parece estar chei<Pro:o,a> de energia hoje!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv5_Hello_GoodHealth",
+    "additionalKey": "Morning_Lv5_Hello",
+    "conditions": [
+      "Session:Morning",
+      "Health:Good"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi sáng, <P>! Trông cháu vẻ tràn đầy sức sống nhỉ?<Page>Tuy nhiên đừng làm việc quá sức nhé!",
+      "en": "Good morning, <P>! You look so energetic today!<Page>But don't overwork yourself!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonjour, <P> ! Tu es <Pro:rayonnant,radieuse> aujourd'hui !<Page>Mais ce n'est pas une raison pour aller t'épuiser au travail !",
+      "pt": "Bom dia, <P>! Você parece estar chei<Pro:o,a> de energia hoje!<Page>Mas não se sobrecarregue!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv0_Hello_BadHealth",
+    "additionalKey": "Morning_Lv0_Hello",
+    "conditions": [
+      "Session:Morning",
+      "Health:Bad"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào buổi sáng, <P>!<Page><Emo:Sad>Trông cháu vẻ mệt mỏi nhỉ?<Page><Emo:Smile>Cháu nên đến phòng khám kiểm tra sức khoẻ.",
+      "en": "Good morning, <P>!<Page><Emo:Sad>You look so tired today!<Page><Emo:Smile>You should go to clinic for a checkup.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonjour, <P> !<Page><Emo:Sad>Tu n'as pas bonne mine aujourd'hui !<Page><Emo:Smile>Tu devrais passer à la clinique pour vérifier que tout va bien.",
+      "pt": "Bom dia, <P>!<Page><Emo:Sad>Você parece estar um pouco cansad<Pro:o,a> hoje!<Page><Emo:Smile>Acho que você deve ir à clínica para fazer uns exames.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv5_Hello_BadHealth",
+    "additionalKey": "Morning_Lv5_Hello",
+    "conditions": [
+      "Session:Morning",
+      "Health:Bad"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào buổi sáng, <P>!<Page><Emo:Sad>Trông cháu vẻ mệt mỏi nhỉ?<Page><Emo:Smile>Cháu nên đến phòng khám kiểm tra sức khoẻ. Hứa với ta là cháu sẽ không làm việc quá sức nữa nhé!",
+      "en": "Good morning, <P>!<Page><Emo:Sad>You look so tired today!<Page><Emo:Smile>You should go to clinic for a checkup. Promise me that you won't overwork yourself anymore!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonjour, <P> !<Page><Emo:Sad>Tu n'as pas bonne mine aujourd'hui !<Page><Emo:Smile>Tu devrais passer à la clinique pour vérifier que tout va bien. Promets-moi de ne plus te surmener comme ça !",
+      "pt": "Bom dia, <P>!<Page><Emo:Sad>Você parece estar um pouco cansad<Pro:o,a> hoje!<Page><Emo:Smile>Acho que você deve ir à clínica para fazer algum exame. Me prometa que você não vai mais se sobrecarregar!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv0_Followup",
+    "conditions": [
+      "Done:Morning_Lv0_Hello",
+      "Session:Morning"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "<Npc:Robert> thường hay trằn trọc vào buổi tối.<Page>Có vẻ như ông ấy lo lắng quá nhiều về việc phải làm sao để cân bằng giữa công việc và gia đình...",
+      "en": "<Npc:Robert> often tosses and turns at night.<Page>It seems that he worries too much about how to balance work and family...",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Npc:Robert> se réveille souvent la nuit.<Page>Il a du mal à trouver un juste milieu entre le travail et la famille...",
+      "pt": "<Npc:Robert> geralmente tem dificuldades para dormir à noite.<Page>Parece que ele pensa demais em como manter o equilíbrio entre o trabalho e a vida familiar...",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv5_Followup",
+    "conditions": [
+      "Done:Morning_Lv5_Hello",
+      "Session:Morning"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "<Npc:Robert> thường hay trằn trọc vào buổi tối.<Page>Có vẻ như ông ấy lo lắng quá nhiều về việc phải làm sao để cân bằng giữa công việc và gia đình...<Page>Ta khuyên ông ấy nên thư giãn một chút, nhưng ông ấy không nghe ta.<Page>Cháu có thể giúp ta khuyên ông ấy không?",
+      "en": "<Npc:Robert> often tosses and turns at night.<Page>It seems that he worries too much about how to balance work and family...<Page>I advised him to relax a bit, but he didn't listen to me.<Page>Can you help me advise him?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Npc:Robert> se réveille souvent la nuit.<Page>Il a du mal à trouver un juste milieu entre le travail et la famille...<Page>Je lui ai conseillé de se détendre un peu, mais il ne m'écoute pas.<Page>Tu pourrais m'aider à le convaincre ?",
+      "pt": "<Npc:Robert> geralmente tem dificuldades para dormir à noite.<Page>Parece que ele pensa demais em como manter o equilíbrio entre o trabalho e a vida familiar...<Page>Eu sugeri que ele relaxasse mais, mas ele não me ouviu.<Page>Você pode me ajudar a dar um conselho pra ele?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv0_Hello",
+    "conditions": [
+      "Session:Noon"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Trời đã trưa rồi sao?<Page><Emo:Normal>Cháu có ăn gì chưa đấy?",
+      "en": "Is it noon already?<Page><Emo:Normal>Have you eaten anything yet?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Il est déjà midi !<Page><Emo:Normal>Tu as mangé ?",
+      "pt": "Já é meio-dia?<Page><Emo:Normal>Você já comeu alguma coisa?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv5_Hello",
+    "conditions": [
+      "Session:Noon"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Trời đã trưa rồi sao?<Page><Emo:Happy>Nhớ hãy ăn uống nghỉ ngơi đầy đủ nhé!",
+      "en": "Is it noon already?<Page><Emo:Happy>Remember to eat and rest well!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Il est déjà midi !<Page><Emo:Happy>Pense à bien manger et à te reposer !",
+      "pt": "Já é meio-dia?<Page><Emo:Happy>Lembre-se de comer e descansar bem!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv0_Followup",
+    "conditions": [
+      "Session:Noon",
+      "Done:Noon_Lv0_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Ta đang cảm thấy không ổn, hãy nói chuyện sau nhé!",
+      "en": "I'm not feeling well, let's talk later!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je ne me sens pas très bien, on se parlera plus tard si tu veux bien...",
+      "pt": "Não estou me sentindo muito bem, podemos conversar outra hora?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv5_Followup",
+    "conditions": [
+      "Session:Noon",
+      "Done:Noon_Lv5_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Sức khoẻ của ta vốn không được tốt lắm.<Page>Ta luôn cảm thấy rằng nếu như mình khoẻ hơn một tí nữa, thì mọi thứ sẽ tốt hơn nhiều cho <Npc:Robert>.",
+      "en": "My health is not very good.<Page>I always feel that if I were a little healthier, everything would be much better for <Npc:Robert>.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je n'ai pas une très bonne santé.<Page>Je ne peux pas m'epêcher de penser que si j'étais un peu moins fragile, ce serait plus simple pour <Npc:Robert>.",
+      "pt": "Minha saúde não está tão boa.<Page>Eu sempre sinto que se eu fosse um pouco mais saudável, tudo seria mais fácil para <Npc:Robert>.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv0_Hello",
+    "conditions": [
+      "Session:Night"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Chào buổi tối, <P>!<Page>Ta hi vọng rằng <Npc:Robert> đã không làm phiền cháu nhiều quá.",
+      "en": "Good evening, <P>!<Page>I hope that <Npc:Robert> didn't bother you too much.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonsoir, <P> !<Page>J'espère que <Npc:Robert> ne t'a pas trop <Pro:sollicité,sollicitée> aujourd'hui.",
+      "pt": "Boa noite, <P>!<Page>Espero que <Npc:Robert> não tenha te incomodado muito.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv5_Hello",
+    "conditions": [
+      "Session:Night"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi tối, <P>! Hôm nay cháu có mệt lắm không?",
+      "en": "Good evening, <P>! Are you tired today?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonsoir, <P> ! Tu n'es pas trop <Pro:fatigué,fatiguée> ce soir ?",
+      "pt": "Boa noite, <P>! Você está cansad<Pro:o,a> hoje?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv0_Followup",
+    "conditions": [
+      "Session:Night",
+      "Done:Evening_Lv0_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "<Npc:Robert> luôn có một niềm tin mãnh liệt vào cháu, và ta cũng vậy.<Page><Emo:Happy>Cố gắng lên nhé!",
+      "en": "<Npc:Robert> always has a strong belief in you, and so do I.<Page><Emo:Happy>Keep it up!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Npc:Robert> a vraiment confiance en toi, et moi aussi d'ailleurs.<Page><Emo:Happy>Continue comme ça !",
+      "pt": "<Npc:Robert> confia muito em você e eu também.<Page><Emo:Happy>Continue assim!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv5_Followup",
+    "conditions": [
+      "Session:Night",
+      "Done:Evening_Lv5_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "<Npc:Robert> luôn có một niềm tin mãnh liệt vào cháu, và ta cũng vậy.<Page><Emo:Happy>Cố gắng lên nhé!<Page><Emo:Happy>Chúng ta sẽ luôn ở đây để hỗ trợ cháu.",
+      "en": "<Npc:Robert> always has a strong belief in you, and so do I.<Page><Emo:Happy>Keep it up!<Page><Emo:Happy>We will always be here to support you.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Npc:Robert> a vraiment confiance en toi, et moi aussi d'ailleurs.<Page><Emo:Happy>Continue comme ça !<Page><Emo:Happy>Nous serons toujours là pour te soutenir.",
+      "pt": "<Npc:Robert> confia muito em você e eu também.<Page><Emo:Happy>Continue assim!<Page><Emo:Happy>Estaremos sempre aqui para te apoiar.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FixingFenceRequestDoneMessage",
+    "conditions": [
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello",
+      "Flag:mainquest_fixingFences_timedFlag"
+    ],
+    "triggerLimitType": "lifetime",
+    "dailyDialogue": true,
+    "emotion": "Smile",
+    "priority": 8,
+    "lang": {
+      "vn": "<Npc:Robert> đã rất vui khi cháu giúp đỡ ông ấy sửa chữa hàng rào quanh thị trấn.<Page>Mọi người đều chắc hẳn sẽ biết ơn tấm lòng của cháu.<Page>Cảm ơn cháu đã giúp đỡ chúng ta!",
+      "en": "<Npc:Robert> was so pleased that you helped him repair the fences around town.<Page>Everyone is truly grateful for your kindness.<Page>Thank you so much for all your help!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "<Npc:Robert> était content que tu aies réparé les clôtures de la ville.<Page>Les habitants apprécient vraiment tout ce que tu fais pour la ville.<Page>Encore merci pour tout <P> !",
+      "pt": "<Npc:Robert> ficou muito feliz por você ter ajudado a consertar as cercas ao redor da cidade.<Page>Todos são muito gratos por sua gentileza.<Page>Muito obrigado por toda a sua ajuda!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FixingTheLamppostRequestDoneMessage",
+    "conditions": [
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello",
+      "Flag:mainquest_fixingLampposts_timedFlag"
+    ],
+    "triggerLimitType": "lifetime",
+    "dailyDialogue": true,
+    "emotion": "Smile",
+    "priority": 8,
+    "lang": {
+      "vn": "Thị trấn của chúng ta càng trở nên tuyệt vời hơn nhờ có sự giúp đỡ của cháu!<Page>Hãy cố gắng hơn nữa nhé!",
+      "en": "Our town has become an even more wonderful place thanks to your efforts.<Page>Keep up the great work!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Depuis que tu as réparé les lampadaires, notre ville est devenue encore plus agréable.<Page>Continue sur cette lancée !",
+      "pt": "Seus esforços fizeram a cidade se tornar um lugar ainda mais maravilhoso.<Page>Continue com o ótimo trabalho!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FixingExhibitionRoomRequestDoneMessage",
+    "conditions": [
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello",
+      "Flag:mainquest_fixExhibitionRoom_timedFlag"
+    ],
+    "triggerLimitType": "lifetime",
+    "dailyDialogue": true,
+    "emotion": "Smile",
+    "priority": 8,
+    "lang": {
+      "vn": "Cảm ơn cháu đã giúp đỡ chúng ta sửa chữa phòng trưng bày!<Page>Cháu thật sự rất tuyệt vời!<Page>Ta rất tự hào về cháu!",
+      "en": "Thank you for helping us restore the exhibition hall!<Page>You really are amazing.<Page>I'm so proud of you!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Merci d'avoir restauré la Galerie !<Page>Tu es vraiment incroyable <P>.<Page>Je suis si fière de toi !",
+      "pt": "Obrigado por nos ajudar a consertar a sala de exposição!<Page>Você é realmente incrível.<Page>Tenho muito orgulho de você!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

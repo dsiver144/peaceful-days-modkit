@@ -1,0 +1,9 @@
+[
+  {
+    "ItemId": "SakuraMochi",
+    "ShopId": "Grocery",
+    "Category": "cooking",
+    "SortPriority": 3,
+    "ShopPrice": 480
+  }
+]

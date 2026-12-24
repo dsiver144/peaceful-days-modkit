@@ -1,0 +1,8 @@
+{
+  "Id": "example.japanese",
+  "Name": "Japanese (日本語)",
+  "Version": "1.0.0",
+  "Author": "Peaceful Days Mod Kit",
+  "Description": "Example of a translation: adds Japanese to the language setting. Only the title screen is translated; everything else shows in English.",
+  "RequiredGameVersion": "1.0.40"
+}

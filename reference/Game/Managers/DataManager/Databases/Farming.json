@@ -1,0 +1,1706 @@
+[
+  {
+    "seedId": "SunflowerSeeds",
+    "cropType": "flower",
+    "productId": "Sunflower",
+    "growthStages": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "totalDays": 4,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 350,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "CarrotSeeds",
+    "cropType": "crop",
+    "productId": "Carrot",
+    "growthStages": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "totalDays": 5,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 425,
+    "seasons": "Spr,Sum,Aut,Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "StrawberrySeeds",
+    "cropType": "crop",
+    "productId": "Strawberry",
+    "growthStages": [
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 100,
+    "worth": 470,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "PotatoSeeds",
+    "cropType": "crop",
+    "productId": "Potato",
+    "growthStages": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "totalDays": 6,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 500,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "ChiliPepperSeeds",
+    "cropType": "crop",
+    "productId": "ChiliPepper",
+    "growthStages": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "totalDays": 6,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 0,
+    "worth": 335,
+    "seasons": "Spr, Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "OatSeeds",
+    "cropType": "crop",
+    "productId": "OatGrain",
+    "growthStages": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 600,
+    "seasons": "Sum, Win",
+    "sickleRequired": true,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "RiceSeeds",
+    "cropType": "crop",
+    "productId": "Rice",
+    "growthStages": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 3,
+    "bonus": 100,
+    "worth": 700,
+    "seasons": "Spr, Aut",
+    "sickleRequired": true,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "WheatSeeds",
+    "cropType": "crop",
+    "productId": "Wheat",
+    "growthStages": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 600,
+    "seasons": "Spr, Aut",
+    "sickleRequired": true,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "TurnipSeeds",
+    "cropType": "crop",
+    "productId": "Turnip",
+    "growthStages": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "totalDays": 6,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 450,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "SugarcaneSeeds",
+    "cropType": "crop",
+    "productId": "Sugarcane",
+    "growthStages": [
+      1,
+      1,
+      2,
+      3
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 440,
+    "seasons": "Sum",
+    "sickleRequired": true,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "CabbageSeeds",
+    "cropType": "crop",
+    "productId": "Cabbage",
+    "growthStages": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 500,
+    "seasons": "Spr, Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "TomatoSeeds",
+    "cropType": "crop",
+    "productId": "Tomato",
+    "growthStages": [
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 150,
+    "worth": 465,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "SoybeanSeeds",
+    "cropType": "crop",
+    "productId": "Soybean",
+    "growthStages": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 3,
+    "bonus": 0,
+    "worth": 385,
+    "seasons": "Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "CornSeeds",
+    "cropType": "crop",
+    "productId": "Corn",
+    "growthStages": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 10,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 3,
+    "bonus": 0,
+    "worth": 455,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "WatermelonSeeds",
+    "cropType": "crop",
+    "productId": "Watermelon",
+    "growthStages": [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 9,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 3,
+    "bonus": 0,
+    "worth": 385,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "GarlicSeeds",
+    "cropType": "crop",
+    "productId": "Garlic",
+    "growthStages": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "totalDays": 5,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 425,
+    "seasons": "Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "SweetPotatoSeeds",
+    "cropType": "crop",
+    "productId": "SweetPotato",
+    "growthStages": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 525,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "PumpkinSeeds",
+    "cropType": "crop",
+    "productId": "Pumpkin",
+    "growthStages": [
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "totalDays": 10,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 200,
+    "worth": 575,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "CucumberSeeds",
+    "cropType": "crop",
+    "productId": "Cucumber",
+    "growthStages": [
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 0,
+    "worth": 335,
+    "seasons": "Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "CauliflowerSeeds",
+    "cropType": "crop",
+    "productId": "Cauliflower",
+    "growthStages": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 550,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "SpinachSeeds",
+    "cropType": "crop",
+    "productId": "Spinach",
+    "growthStages": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 550,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "ParnipSeeds",
+    "cropType": "crop",
+    "productId": "Parnip",
+    "growthStages": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "totalDays": 10,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 600,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "OnionSeeds",
+    "cropType": "crop",
+    "productId": "Onion",
+    "growthStages": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "totalDays": 8,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 500,
+    "seasons": "Spr, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "RoseSeeds",
+    "cropType": "flower",
+    "productId": "Rose",
+    "growthStages": [
+      3,
+      4
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": -500,
+    "worth": 175,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "CrossandraSeeds",
+    "cropType": "flower",
+    "productId": "Crossandra",
+    "growthStages": [
+      2,
+      2
+    ],
+    "totalDays": 4,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 300,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "BluebellSeeds",
+    "cropType": "flower",
+    "productId": "Bluebell",
+    "growthStages": [
+      2,
+      2
+    ],
+    "totalDays": 4,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 250,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "SweetPeaSeeds",
+    "cropType": "flower",
+    "productId": "SweetPea",
+    "growthStages": [
+      2,
+      3
+    ],
+    "totalDays": 5,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 375,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "DaisySeeds",
+    "cropType": "flower",
+    "productId": "Daisy",
+    "growthStages": [
+      2,
+      2
+    ],
+    "totalDays": 4,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 350,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "LavenderSeeds",
+    "cropType": "flower",
+    "productId": "Lavender",
+    "growthStages": [
+      2,
+      2
+    ],
+    "totalDays": 4,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 350,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "JasmineSeeds",
+    "cropType": "flower",
+    "productId": "Jasmine",
+    "growthStages": [
+      2,
+      2
+    ],
+    "totalDays": 4,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 350,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "ScabiosaSeeds",
+    "cropType": "flower",
+    "productId": "Scabiosa",
+    "growthStages": [
+      1,
+      2
+    ],
+    "totalDays": 3,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 325,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "GoldenrodSeeds",
+    "cropType": "flower",
+    "productId": "Goldenrod",
+    "growthStages": [
+      2,
+      3
+    ],
+    "totalDays": 5,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 375,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "CrocusSeeds",
+    "cropType": "flower",
+    "productId": "Crocus",
+    "growthStages": [
+      1,
+      2
+    ],
+    "totalDays": 3,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 325,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "DaffodilSeeds",
+    "cropType": "flower",
+    "productId": "Daffodil",
+    "growthStages": [
+      2,
+      3
+    ],
+    "totalDays": 5,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 375,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "PansySeeds",
+    "cropType": "flower",
+    "productId": "Pansy",
+    "growthStages": [
+      2,
+      3
+    ],
+    "totalDays": 5,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 375,
+    "seasons": "Spr, Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "GreenHerbSeeds",
+    "cropType": "flower",
+    "productId": "GreenHerb",
+    "growthStages": [
+      1,
+      2
+    ],
+    "totalDays": 3,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 325,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "AppleSapling",
+    "cropType": "tree",
+    "productId": "Apple",
+    "growthStages": [
+      7,
+      8,
+      3
+    ],
+    "totalDays": 18,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 690,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 0
+  },
+  {
+    "seedId": "PeachSapling",
+    "cropType": "tree",
+    "productId": "Peach",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1915,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "LemonSapling",
+    "cropType": "tree",
+    "productId": "Lemon",
+    "growthStages": [
+      5,
+      5,
+      3
+    ],
+    "totalDays": 13,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 665,
+    "seasons": "Spr, Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "ApricotSapling",
+    "cropType": "tree",
+    "productId": "Apricot",
+    "growthStages": [
+      7,
+      8,
+      3
+    ],
+    "totalDays": 18,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1090,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "AvocadoSapling",
+    "cropType": "tree",
+    "productId": "Avocado",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1915,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "MangoSapling",
+    "cropType": "tree",
+    "productId": "Mango",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1915,
+    "seasons": "Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "OrangeSapling",
+    "cropType": "tree",
+    "productId": "Orange",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1915,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "CocoaSapling",
+    "cropType": "tree",
+    "productId": "CocoaPod",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1915,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "BananaSapling",
+    "cropType": "tree",
+    "productId": "Banana",
+    "growthStages": [
+      12,
+      12,
+      2
+    ],
+    "totalDays": 26,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1130,
+    "seasons": "Spr, Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 1
+  },
+  {
+    "seedId": "PlumSapling",
+    "cropType": "tree",
+    "productId": "Plum",
+    "growthStages": [
+      7,
+      8,
+      3
+    ],
+    "totalDays": 18,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 690,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 0
+  },
+  {
+    "seedId": "CherrySapling",
+    "cropType": "tree",
+    "productId": "Cherry",
+    "growthStages": [
+      12,
+      12,
+      3
+    ],
+    "totalDays": 27,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1335,
+    "seasons": "Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 0
+  },
+  {
+    "seedId": "MapleSapling",
+    "cropType": "tree",
+    "growthStages": [
+      8,
+      8
+    ],
+    "totalDays": 16,
+    "waterRequired": false,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 0,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 2,
+    "hp": [
+      10,
+      30,
+      50
+    ]
+  },
+  {
+    "seedId": "SakuraSapling",
+    "cropType": "tree",
+    "growthStages": [
+      6,
+      8
+    ],
+    "totalDays": 14,
+    "waterRequired": false,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 0,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50
+    ]
+  },
+  {
+    "seedId": "Acorn",
+    "cropType": "tree",
+    "growthStages": [
+      2,
+      3,
+      8
+    ],
+    "totalDays": 13,
+    "waterRequired": false,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 0,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      5,
+      10,
+      30,
+      50
+    ]
+  },
+  {
+    "seedId": "CoconutSapling",
+    "cropType": "tree",
+    "productId": "Coconut",
+    "growthStages": [
+      7,
+      8,
+      3
+    ],
+    "totalDays": 18,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 1090,
+    "seasons": "Spr, Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      5,
+      10,
+      30,
+      50
+    ],
+    "contestYear": 0
+  },
+  {
+    "seedId": "PineCone",
+    "cropType": "tree",
+    "growthStages": [
+      7,
+      7,
+      14
+    ],
+    "totalDays": 28,
+    "waterRequired": false,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 0,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      5,
+      10,
+      30,
+      50
+    ]
+  },
+  {
+    "seedId": "CoffeeSeeds",
+    "cropType": "crop",
+    "productId": "CoffeeBean",
+    "growthStages": [
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "totalDays": 9,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 500,
+    "worth": 835,
+    "seasons": "Spr, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "PeppermintSeeds",
+    "cropType": "crop",
+    "productId": "Peppermint",
+    "growthStages": [
+      2,
+      2
+    ],
+    "totalDays": 4,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 350,
+    "seasons": "Spr, Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "TuliptreeSapling",
+    "cropType": "tree",
+    "growthStages": [
+      9,
+      9
+    ],
+    "totalDays": 18,
+    "waterRequired": false,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 0,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50
+    ]
+  },
+  {
+    "seedId": "TulipSeeds",
+    "cropType": "flower",
+    "productId": "Tulip",
+    "growthStages": [
+      3,
+      4
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": -250,
+    "worth": 225,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "totalVariants": 1
+  },
+  {
+    "seedId": "AsterSeeds",
+    "cropType": "flower",
+    "productId": "Aster",
+    "growthStages": [
+      3,
+      4
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": -250,
+    "worth": 225,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "totalVariants": 1
+  },
+  {
+    "seedId": "ViolaSeeds",
+    "cropType": "flower",
+    "productId": "Viola",
+    "growthStages": [
+      3,
+      4
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": -250,
+    "worth": 225,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "totalVariants": 1
+  },
+  {
+    "seedId": "HopSeeds",
+    "cropType": "crop",
+    "productId": "Hop",
+    "growthStages": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "totalDays": 5,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 5,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 335,
+    "seasons": "Spr, Sum, Aut",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "contestYear": 0
+  },
+  {
+    "seedId": "MiracleSapling",
+    "cropType": "tree",
+    "productId": "MiracleFruit",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 715,
+    "seasons": "Spr, Sum, Aut",
+    "sickleRequired": false,
+    "comment": "Được Jack tặng trong nhiệm vụ chính",
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 2
+  },
+  {
+    "seedId": "DurianSapling",
+    "cropType": "tree",
+    "productId": "Durian",
+    "growthStages": [
+      10,
+      10,
+      10
+    ],
+    "totalDays": 30,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 2150,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 2
+  },
+  {
+    "seedId": "RambutanSapling",
+    "cropType": "tree",
+    "productId": "Rambutan",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 2115,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 2
+  },
+  {
+    "seedId": "SoursopSapling",
+    "cropType": "tree",
+    "productId": "Soursop",
+    "growthStages": [
+      10,
+      10,
+      5
+    ],
+    "totalDays": 25,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 2125,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 2
+  },
+  {
+    "seedId": "GuavaSapling",
+    "cropType": "tree",
+    "productId": "Guava",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 2115,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 2
+  },
+  {
+    "seedId": "KiwanoSapling",
+    "cropType": "tree",
+    "productId": "Kiwano",
+    "growthStages": [
+      10,
+      10,
+      3
+    ],
+    "totalDays": 23,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 6115,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "comment": "Được bán sau khi mua tất cả cây con hiếm của thương nhân bí ẩn",
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 3
+  },
+  {
+    "seedId": "PineappleSeeds",
+    "cropType": "crop",
+    "productId": "Pineapple",
+    "growthStages": [
+      1,
+      2,
+      2,
+      2,
+      4
+    ],
+    "totalDays": 11,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 1475,
+    "seasons": "Sum",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "contestYear": 2
+  },
+  {
+    "seedId": "PapayaSeeds",
+    "cropType": "crop",
+    "productId": "Papaya",
+    "growthStages": [
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "totalDays": 10,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 0,
+    "worth": 1015,
+    "seasons": "Spr",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "contestYear": 2
+  },
+  {
+    "seedId": "YellowRoseSeeds",
+    "cropType": "flower",
+    "productId": "YellowRose",
+    "growthStages": [
+      3,
+      4
+    ],
+    "totalDays": 7,
+    "waterRequired": true,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 1675,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "contestYear": 2
+  },
+  {
+    "seedId": "WhiteGrapeSeeds",
+    "cropType": "crop",
+    "productId": "WhiteGrape",
+    "growthStages": [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "totalDays": 12,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 0,
+    "worth": 1120,
+    "seasons": "Win",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "contestYear": 2
+  },
+  {
+    "seedId": "DragonFruitSeeds",
+    "cropType": "crop",
+    "productId": "DragonFruit",
+    "growthStages": [
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "totalDays": 13,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 0,
+    "worth": 2995,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn sau khi mua tất cả 4 hạt giống hiếm",
+    "totalVariants": 1,
+    "contestYear": 3
+  },
+  {
+    "seedId": "ArtichokeSeeds",
+    "cropType": "crop",
+    "productId": "Artichoke",
+    "growthStages": [
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "totalDays": 10,
+    "waterRequired": true,
+    "regrowth": true,
+    "regrowthTime": 3,
+    "regrowthStageIndex": 4,
+    "bonus": 0,
+    "worth": 595,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "comment": "Được bán ở 4SF",
+    "totalVariants": 1,
+    "contestYear": 2
+  },
+  {
+    "seedId": "RubberTreeSapling",
+    "cropType": "tree",
+    "growthStages": [
+      5,
+      5
+    ],
+    "totalDays": 10,
+    "waterRequired": false,
+    "regrowth": false,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 0,
+    "bonus": 0,
+    "worth": 0,
+    "seasons": "Spr, Sum, Aut, Win",
+    "sickleRequired": false,
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50
+    ],
+    "contestYear": 2
+  },
+  {
+    "seedId": "GuaranaSapling",
+    "cropType": "tree",
+    "productId": "Guarana",
+    "growthStages": [
+      10,
+      10,
+      10
+    ],
+    "totalDays": 30,
+    "waterRequired": false,
+    "regrowth": true,
+    "regrowthTime": 0,
+    "regrowthStageIndex": 2,
+    "bonus": 0,
+    "worth": 940,
+    "seasons": "Aut",
+    "sickleRequired": false,
+    "comment": "Được bán random bởi thương bí ẩn",
+    "totalVariants": 1,
+    "hp": [
+      10,
+      30,
+      50,
+      50
+    ],
+    "contestYear": 3
+  }
+]

@@ -1,0 +1,1082 @@
+{
+    "startMap": "goddess_mind",
+    "startPosition": {
+        "x": 17,
+        "y": 15
+    },
+    "maps": [
+        {
+            "mapId": "the_void",
+            "nameKey": "Map_TheVoid",
+            "farmable": false,
+            "tags": [
+                "void"
+            ],
+            "size": {
+                "x": 30,
+                "y": 30
+            },
+            "modulate": "#444444",
+            "scenePath": "res://Game/Maps/TheVoid.tscn",
+            "outdoor": true,
+            "tintAffectedByTime": false
+        },
+        {
+            "mapId": "goddess_mind",
+            "nameKey": "Map_TheVoid",
+            "farmable": false,
+            "tags": [
+                "void"
+            ],
+            "size": {
+                "x": 29,
+                "y": 21
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/GoddessMind.tscn",
+            "outdoor": true,
+            "tintAffectedByTime": false
+        },
+        {
+            "mapId": "island",
+            "nameKey": "Map_GuardianIsland",
+            "farmable": false,
+            "tags": [
+                "island"
+            ],
+            "size": {
+                "x": 55,
+                "y": 66
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/SeaGuardianIsland.tscn",
+            "outdoor": true,
+            "tintAffectedByTime": false
+        },
+        {
+            "mapId": "islandCaveF1",
+            "nameKey": "Map_GuardianIslandCaveF1",
+            "farmable": false,
+            "tags": [
+                "islandCave"
+            ],
+            "size": {
+                "x": 51,
+                "y": 56
+            },
+            "modulate": "#444444",
+            "scenePath": "res://Game/Maps/IslandCave/IslandCaveF1.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": true
+        },
+        {
+            "mapId": "islandCaveF2",
+            "nameKey": "Map_GuardianIslandCaveF2",
+            "farmable": false,
+            "tags": [
+                "islandCave"
+            ],
+            "size": {
+                "x": 73,
+                "y": 62
+            },
+            "modulate": "#444444",
+            "scenePath": "res://Game/Maps/IslandCave/IslandCaveF2.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": true
+        },
+        {
+            "mapId": "islandCaveF3",
+            "nameKey": "Map_GuardianIslandCaveF3",
+            "farmable": false,
+            "tags": [
+                "islandCave"
+            ],
+            "size": {
+                "x": 97,
+                "y": 69
+            },
+            "modulate": "#444444",
+            "scenePath": "res://Game/Maps/IslandCave/IslandCaveF3.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": true
+        },
+        {
+            "mapId": "islandCaveGuardianChamber",
+            "nameKey": "Map_GuardianIslandCaveGuardianChamber",
+            "farmable": false,
+            "tags": [
+                "islandCave"
+            ],
+            "size": {
+                "x": 97,
+                "y": 69
+            },
+            "modulate": "#999999",
+            "scenePath": "res://Game/Maps/IslandCave/IslandCaveGuardianChamber.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": true
+        },
+        {
+            "mapId": "radiantCorpBF40",
+            "nameKey": "Map_RadiantCorpBF40",
+            "farmable": false,
+            "tags": [
+                "radiantCorp"
+            ],
+            "size": {
+                "x": 73,
+                "y": 50
+            },
+            "modulate": "#666666",
+            "scenePath": "res://Game/Maps/RadiantCorp/RadiantCorpBF40.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "canHearEnvironmentSound": false,
+            "canStopTime": true,
+            "saveEnabled": false
+        },
+        {
+            "mapId": "radiantCorpBF50",
+            "nameKey": "Map_RadiantCorpBF50",
+            "farmable": false,
+            "tags": [
+                "radiantCorp"
+            ],
+            "size": {
+                "x": 45,
+                "y": 36
+            },
+            "modulate": "#666666",
+            "scenePath": "res://Game/Maps/RadiantCorp/RadiantCorpBF50.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "canHearEnvironmentSound": false,
+            "canStopTime": true,
+            "saveEnabled": false
+        },
+        {
+            "mapId": "radiantCorpBF60",
+            "nameKey": "Map_RadiantCorpBF60",
+            "farmable": false,
+            "tags": [
+                "radiantCorp"
+            ],
+            "size": {
+                "x": 105,
+                "y": 105
+            },
+            "modulate": "#666666",
+            "scenePath": "res://Game/Maps/RadiantCorp/RadiantCorpBF60.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "canHearEnvironmentSound": false,
+            "canStopTime": true,
+            "saveEnabled": false
+        },
+        {
+            "mapId": "radiantCorpBF80",
+            "nameKey": "Map_RadiantCorpBF80",
+            "farmable": false,
+            "tags": [
+                "radiantCorp"
+            ],
+            "size": {
+                "x": 45,
+                "y": 36
+            },
+            "modulate": "#666666",
+            "scenePath": "res://Game/Maps/RadiantCorp/RadiantCorpBF80.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "canHearEnvironmentSound": false,
+            "canStopTime": true,
+            "saveEnabled": false
+        },
+        {
+            "mapId": "radiantCorpBF100",
+            "nameKey": "Map_RadiantCorpBF100",
+            "farmable": false,
+            "tags": [
+                "radiantCorp"
+            ],
+            "size": {
+                "x": 63,
+                "y": 66
+            },
+            "modulate": "#999999",
+            "scenePath": "res://Game/Maps/RadiantCorp/RadiantCorpBF100.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "canHearEnvironmentSound": false,
+            "canStopTime": true,
+            "saveEnabled": false
+        },
+        {
+            "mapId": "radiantCorpCharlesRoom",
+            "nameKey": "Map_RadiantCorpCharlesRoom",
+            "farmable": false,
+            "tags": [
+                "radiantCorp"
+            ],
+            "size": {
+                "x": 45,
+                "y": 36
+            },
+            "modulate": "#666666",
+            "scenePath": "res://Game/Maps/RadiantCorp/RadiantCorpCharlesRoom.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "canHearEnvironmentSound": false,
+            "canStopTime": true,
+            "saveEnabled": false
+        },
+        {
+            "mapId": "player_farm",
+            "nameKey": "Map_PlayerFarm",
+            "farmable": true,
+            "tags": [
+                "farmland",
+                "field"
+            ],
+            "size": {
+                "x": 74,
+                "y": 60
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/PlayerFarm.tscn",
+            "enviromentSoundVolumeMultiplier": 1.0,
+            "playSeasonalBgm": true,
+            "playNightBgm": true,
+            "outdoor": true,
+            "buildable": true
+        },
+        {
+            "mapId": "player_home",
+            "nameKey": "Map_PlayerHome",
+            "farmable": false,
+            "tags": [
+                "home"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f3c792",
+            "scenePath": "res://Game/Maps/PlayerHome.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": true,
+            "buildable": true,
+            "magicStoneEnabled": false
+        },
+        {
+            "mapId": "coop",
+            "nameKey": "Map_Coop",
+            "farmable": false,
+            "tags": [
+                "coop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f3c792",
+            "scenePath": "res://Game/Maps/FarmBuildings/CoopInside.tscn",
+            "outdoor": false,
+            "playSeasonalBgm": true,
+            "playNightBgm": true,
+            "farmBuilding": true,
+            "tintAffectedByTime": true,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "buildable": false,
+            "canStopTime": true
+        },
+        {
+            "mapId": "coop_upgraded",
+            "nameKey": "Map_Coop",
+            "farmable": false,
+            "tags": [
+                "coop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f3c792",
+            "scenePath": "res://Game/Maps/FarmBuildings/CoopInside_Upgraded.tscn",
+            "outdoor": false,
+            "playSeasonalBgm": true,
+            "playNightBgm": true,
+            "farmBuilding": true,
+            "tintAffectedByTime": true,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "buildable": false,
+            "canStopTime": true
+        },
+        {
+            "mapId": "barn",
+            "nameKey": "Map_Barn",
+            "farmable": false,
+            "tags": [
+                "barn"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f3c792",
+            "scenePath": "res://Game/Maps/FarmBuildings/BarnInside.tscn",
+            "outdoor": false,
+            "playSeasonalBgm": true,
+            "playNightBgm": true,
+            "farmBuilding": true,
+            "tintAffectedByTime": true,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "buildable": false,
+            "canStopTime": true
+        },
+        {
+            "mapId": "barn_upgraded",
+            "nameKey": "Map_Barn",
+            "farmable": false,
+            "tags": [
+                "barn"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f3c792",
+            "scenePath": "res://Game/Maps/FarmBuildings/BarnInside_Upgraded.tscn",
+            "outdoor": false,
+            "playSeasonalBgm": true,
+            "playNightBgm": true,
+            "farmBuilding": true,
+            "tintAffectedByTime": true,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "buildable": false,
+            "canStopTime": true
+        },
+        {
+            "mapId": "greenhouse",
+            "nameKey": "Map_Greenhouse",
+            "farmable": true,
+            "tags": [
+                "greenhouse"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f3c792",
+            "scenePath": "res://Game/Maps/FarmBuildings/GreenhouseInside.tscn",
+            "outdoor": false,
+            "playSeasonalBgm": true,
+            "playNightBgm": true,
+            "farmBuilding": true,
+            "tintAffectedByTime": true,
+            "darkenPercentage": 0.1,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "buildable": true,
+            "canStopTime": true
+        },
+        {
+            "mapId": "town_center",
+            "nameKey": "Map_TownCenter",
+            "farmable": false,
+            "tags": [
+                "town",
+                "river"
+            ],
+            "size": {
+                "x": 151,
+                "y": 137
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/TownCenter.tscn",
+            "enviromentSoundVolumeMultiplier": 1.0,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "outdoor": true,
+            "playNightBgm": true
+        },
+        {
+            "mapId": "town_northeast",
+            "nameKey": "Map_TownNorthEast",
+            "farmable": false,
+            "tags": [
+                "town",
+                "river"
+            ],
+            "size": {
+                "x": 88,
+                "y": 69
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/TownNorthEast.tscn",
+            "enviromentSoundVolumeMultiplier": 1.0,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "outdoor": true,
+            "playNightBgm": true
+        },
+        {
+            "mapId": "goddess_summit",
+            "nameKey": "Map_GoddessSummit",
+            "farmable": false,
+            "tags": [
+                "town",
+                "mountain"
+            ],
+            "size": {
+                "x": 48,
+                "y": 43
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/GoddessSummit.tscn",
+            "enviromentSoundVolumeMultiplier": 1.0,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "outdoor": true,
+            "playNightBgm": true,
+            "tintAffectedByTime": true
+        },
+        {
+            "mapId": "forest",
+            "nameKey": "Map_Forest",
+            "farmable": false,
+            "tags": [
+                "forest"
+            ],
+            "size": {
+                "x": 160,
+                "y": 91
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/ForestMap.tscn",
+            "enviromentSoundVolumeMultiplier": 1.0,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "outdoor": true,
+            "playNightBgm": true,
+            "tintAffectedByTime": true
+        },
+        {
+            "mapId": "forest_guardian_place",
+            "nameKey": "Map_ForestGuardianPlace",
+            "farmable": false,
+            "tags": [
+                "forest"
+            ],
+            "size": {
+                "x": 40,
+                "y": 29
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/ForestGuardianPlace.tscn",
+            "enviromentSoundVolumeMultiplier": 1.0,
+            "playSceneBgmOnGoodWeatherOnly": true,
+            "outdoor": true,
+            "playNightBgm": true
+        },
+        {
+            "mapId": "mine_top_floor",
+            "nameKey": "Map_MineTopFloor",
+            "farmable": false,
+            "tags": [
+                "mine"
+            ],
+            "size": {
+                "x": 60,
+                "y": 60
+            },
+            "modulate": "#444444",
+            "scenePath": "res://Game/Maps/Mines/Mine_TopFloor.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "bgmPath": "res://Game/Assets/Audio/BGM/PD_BGM_Mine20th.ogg"
+        },
+        {
+            "mapId": "exhibition_room",
+            "nameKey": "Map_ExhibitionRoom",
+            "farmable": false,
+            "tags": [
+                "exhibition"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "cameraLimitExpand": {
+                "x": 10,
+                "y": 10
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/ExhibitionRoom.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false
+        },
+        {
+            "mapId": "caveOfSkills",
+            "nameKey": "Map_CaveOfProficiency",
+            "farmable": false,
+            "tags": [
+                "cave"
+            ],
+            "size": {
+                "x": 51,
+                "y": 56
+            },
+            "modulate": "#444444",
+            "scenePath": "res://Game/Maps/Indoors/CaveOfProficiency.tscn",
+            "canHearEnvironmentSound": false,
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false
+        },
+        {
+            "mapId": "grocery_store",
+            "nameKey": "Map_GroceryStore",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/GroceryStore.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Wed"
+            ],
+            "serviceTime": {
+                "start": "7:30",
+                "end": "17:30"
+            }
+        },
+        {
+            "mapId": "town_hall",
+            "nameKey": "Map_TownHall_F1",
+            "farmable": false,
+            "tags": [
+                "townHall"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/TownHall.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Sun"
+            ],
+            "serviceTime": {
+                "start": "7:00",
+                "end": "17:00"
+            }
+        },
+        {
+            "mapId": "restaurant",
+            "nameKey": "Map_Restaurant",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/Restaurant.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Tue"
+            ],
+            "serviceTime": {
+                "start": "7:30",
+                "end": "20:00"
+            }
+        },
+        {
+            "mapId": "restaurant_f2",
+            "nameKey": "Map_RestaurantF2",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/RestaurantF2.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Tue"
+            ],
+            "serviceTime": {
+                "start": "7:30",
+                "end": "20:00"
+            }
+        },
+        {
+            "mapId": "bar",
+            "nameKey": "Map_MoonlightBar",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/MoonlightBar.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Mon"
+            ],
+            "serviceTime": {
+                "start": "17:30",
+                "end": "23:00"
+            }
+        },
+        {
+            "mapId": "clinic",
+            "nameKey": "Map_Clinic",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/Clinic.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceTime": {
+                "start": "7:00",
+                "end": "20:00"
+            }
+        },
+        {
+            "mapId": "carpenter_shop",
+            "nameKey": "Map_CarpenterShop",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/CarpenterShop.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Thu"
+            ],
+            "serviceTime": {
+                "start": "8:00",
+                "end": "17:00"
+            }
+        },
+        {
+            "mapId": "post_office",
+            "nameKey": "Map_PostOffice",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/PostOffice.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Sun"
+            ],
+            "serviceTime": {
+                "start": "7:00",
+                "end": "17:30"
+            }
+        },
+        {
+            "mapId": "fishing_shop",
+            "nameKey": "Map_FishingShop",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/FishingShop.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Sat",
+                "Sun"
+            ],
+            "serviceTime": {
+                "start": "7:30",
+                "end": "16:00"
+            }
+        },
+        {
+            "mapId": "sapling_shop",
+            "nameKey": "Map_SaplingShop",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/SaplingShop.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Sat",
+                "Sun"
+            ],
+            "serviceTime": {
+                "start": "8:00",
+                "end": "17:00"
+            }
+        },
+        {
+            "mapId": "livestock_shop",
+            "nameKey": "Map_LivestockShop",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/LivestockShop.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Sat"
+            ],
+            "serviceTime": {
+                "start": "8:30",
+                "end": "17:30"
+            }
+        },
+        {
+            "mapId": "blacksmith_shop",
+            "nameKey": "Map_BlacksmithShop",
+            "farmable": false,
+            "tags": [
+                "shop"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/BlacksmithShop.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false,
+            "serviceCloseDays": [
+                "Fri"
+            ],
+            "serviceTime": {
+                "start": "9:00",
+                "end": "17:00"
+            }
+        },
+        {
+            "mapId": "powerplant",
+            "nameKey": "Map_PowerPlant",
+            "farmable": false,
+            "tags": [
+                "powerplant"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/Powerplant.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false
+        },
+        {
+            "mapId": "charles_family_house",
+            "nameKey": "Map_CharlesFamilyHouse",
+            "farmable": false,
+            "tags": [
+                "house"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/CharlesFamilyHouse.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false
+        },
+        {
+            "mapId": "dylan_ship",
+            "nameKey": "Map_DylanShip",
+            "farmable": false,
+            "tags": [
+                "house"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/DylanShip.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false
+        },
+        {
+            "mapId": "nora_house",
+            "nameKey": "Map_NoraHouse",
+            "farmable": false,
+            "tags": [
+                "house"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/NoraHouse.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false
+        },
+        {
+            "mapId": "lighthouse",
+            "nameKey": "Map_Lighthouse",
+            "farmable": false,
+            "tags": [
+                "lighthouse"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Indoors/Lighthouse.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": true,
+            "buildable": false
+        },
+        {
+            "mapId": "fourSeasonsFair",
+            "nameKey": "Map_FourSeasonsFair",
+            "farmable": false,
+            "tags": [
+                "fair"
+            ],
+            "size": {
+                "x": 60,
+                "y": 42
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/FourSeasonsFairLocation.tscn",
+            "outdoor": true,
+            "tintAffectedByTime": true,
+            "buildable": false,
+            "canStopTime": false,
+            "saveEnabled": false
+        },
+        {
+            "mapId": "livestockBarn",
+            "nameKey": "Map_Barn",
+            "farmable": false,
+            "tags": [
+                "barn"
+            ],
+            "size": {
+                "x": 60,
+                "y": 40
+            },
+            "modulate": "#f3c792",
+            "scenePath": "res://Game/Maps/Indoors/LivestockBarnInside.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": true,
+            "buildable": false,
+            "canStopTime": true
+        },
+        {
+            "mapId": "musicStage",
+            "nameKey": "Map_MusicStage",
+            "farmable": false,
+            "tags": [
+                "stage"
+            ],
+            "size": {
+                "x": 34,
+                "y": 32
+            },
+            "modulate": "#f5dbb0",
+            "scenePath": "res://Game/Maps/Cutscenes/MusicStage.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "buildable": false
+        },
+        {
+            "mapId": "claireMineMap",
+            "nameKey": "Map_ClaireMine",
+            "farmable": false,
+            "tags": [
+                "mine"
+            ],
+            "size": {
+                "x": 55,
+                "y": 37
+            },
+            "modulate": "#666666",
+            "scenePath": "res://Game/Maps/Cutscenes/ClaireCutsceneMineMap.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": true,
+            "buildable": false
+        },
+        {
+            "mapId": "harutoOcean",
+            "nameKey": "Map_HarutoOcean",
+            "farmable": false,
+            "tags": [
+                "ocean"
+            ],
+            "size": {
+                "x": 44,
+                "y": 23
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/Cutscenes/HarutoOcean.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": true,
+            "canShowPlayerLighting": false,
+            "buildable": false
+        },
+        {
+            "mapId": "secret_cave",
+            "nameKey": "Map_SecretCave",
+            "farmable": false,
+            "tags": [
+                "cave"
+            ],
+            "size": {
+                "x": 39,
+                "y": 37
+            },
+            "modulate": "#444444",
+            "scenePath": "res://Game/Maps/Indoors/SecretCave.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": true,
+            "buildable": false
+        },
+        {
+            "mapId": "bookstore",
+            "nameKey": "Map_Bookstore",
+            "farmable": false,
+            "tags": [
+                "bookstore"
+            ],
+            "size": {
+                "x": 45,
+                "y": 36
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/Cutscenes/RileyBookstore.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "buildable": false
+        },
+        {
+            "mapId": "basement",
+            "nameKey": "Map_Basement",
+            "farmable": true,
+            "tags": [
+                "basement"
+            ],
+            "size": {
+                "x": 45,
+                "y": 36
+            },
+            "modulate": "#bbbbbb",
+            "scenePath": "res://Game/Maps/HouseBasement.tscn",
+            "outdoor": false,
+            "tintAffectedByTime": false,
+            "canShowPlayerLighting": false,
+            "buildable": true,
+            "canStopTime": true
+        },
+        {
+            "mapId": "skyTemple",
+            "nameKey": "Map_SkyTemple",
+            "farmable": false,
+            "tags": [
+                "sky"
+            ],
+            "size": {
+                "x": 32,
+                "y": 27
+            },
+            "modulate": "#ffffff",
+            "scenePath": "res://Game/Maps/SkyTemple.tscn",
+            "outdoor": true,
+            "tintAffectedByTime": true,
+            "canShowPlayerLighting": false,
+            "buildable": false,
+            "canStopTime": false
+        }
+    ]
+}

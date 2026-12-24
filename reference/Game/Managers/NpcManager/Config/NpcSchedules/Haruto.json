@@ -1,0 +1,295 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "fishing_shop",
+    "StartPosition": {
+        "X": 27,
+        "Y": 16
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "fishing_shop",
+            "Comment": "Go to the shop to refill fish.",
+            "Position": {
+                "X": 21,
+                "Y": 22
+            },
+            "Direction": "left",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1",
+            "MapId": "town_center",
+            "Comment": "Go to the beach to fish.",
+            "Position": {
+                "X": 18,
+                "Y": 125
+            },
+            "Direction": "down",
+            "Time": "8:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "SpecialIdleTexture": "Fishing",
+            "DirectionLocked": true
+        },
+        {
+            "ID": "Routine_WorkingDay_2_NonTuesday",
+            "MapId": "restaurant",
+            "Comment": "Go to the restaurant.",
+            "Position": {
+                "X": 23,
+                "Y": 20
+            },
+            "Direction": "up",
+            "Time": "11:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_Tuesday",
+            "MapId": "fishing_shop",
+            "Comment": "Go to his house.",
+            "Position": {
+                "X": 32,
+                "Y": 17
+            },
+            "Direction": "right",
+            "Time": "11:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "town_center",
+            "Comment": "Go to town south to fish.",
+            "Position": {
+                "X": 91,
+                "Y": 107
+            },
+            "Direction": "down",
+            "Time": "14:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "SpecialIdleTexture": "Fishing",
+            "DirectionLocked": true
+        },
+        {
+            "ID": "Routine_WorkingDay_4",
+            "MapId": "town_center",
+            "Comment": "Go to town square.",
+            "Position": {
+                "X": 53,
+                "Y": 69
+            },
+            "Direction": "left",
+            "Time": "17:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_5_NonMonday",
+            "MapId": "bar",
+            "Comment": "Go to the bar.",
+            "Position": {
+                "X": 24,
+                "Y": 29
+            },
+            "Direction": "left",
+            "Time": "19:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_6",
+            "MapId": "fishing_shop",
+            "Comment": "Go back to his room.",
+            "Position": {
+                "X": 27,
+                "Y": 16
+            },
+            "Direction": "up",
+            "Time": "21:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "town_center",
+            "Comment": "Go to the beach to fish with Taro.",
+            "Position": {
+                "X": 19,
+                "Y": 125
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Taro"
+            ],
+            "SpecialIdleTexture": "Fishing",
+            "DirectionLocked": true
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "restaurant",
+            "Comment": "Go to the restaurant with Taro.",
+            "Position": {
+                    "X": 23,
+                    "Y": 20
+            },
+            "Direction": "up",
+            "Time": "10:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Taro"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "town_center",
+            "Comment": "Go to see his parents tombs with Taro.",
+            "Position": {
+                    "X": 69,
+                    "Y": 87
+            },
+            "Direction": "up",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Taro"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "town_center",
+            "Comment": "Go to area near player farm to fish with Taro.",
+            "Position": {
+                "X": 144,
+                "Y": 82
+            },
+            "Direction": "down",
+            "Time": "14:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Taro"
+            ],
+            "SpecialIdleTexture": "Fishing",
+            "DirectionLocked": true
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "town_center",
+            "Comment": "Go to town square with Taro.",
+            "Position": {
+                "X": 52,
+                "Y": 68
+            },
+            "Direction": "down",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Taro"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "bar",
+            "Comment": "Go to bar.",
+            "Position": {
+                "X": 24,
+                "Y": 29
+            },
+            "Direction": "left",
+            "Time": "19:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Taro"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "fishing_shop",
+            "Comment": "Go back to his room.",
+            "Position": {
+                "X": 27,
+                "Y": 16
+            },
+            "Direction": "up",
+            "Time": "21:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,372 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Darius",
+      "en": "Darius",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Darius",
+      "pt": "Darius",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Description",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Darius là bảo vệ của tập đoàn Radiant. Một người ít nói và có vẻ nguy hiểm.",
+      "en": "Darius is the guard of the Radiant Corporation. A quiet type with a dangerous look.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Darius est le garde de la Radiant Corporation.\nC'est un type calme, mais son regard est menaçant.",
+      "pt": "Darius é o segurança da Corporação Radiante. Uma pessoa tranquila, mas de aparência ameaçadora.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Intro",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào mừng đến với Radiant Corporation.<Page>Tôi là <Npc:Darius>, người bảo vệ của tập đoàn. Nếu không có việc gì quan trọng, xin hãy rời khỏi đây.",
+      "en": "Welcome to Radiant Corporation.<Page>I am <Npc:Darius>, the guard of the corporation. If you have no important business, please leave!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bienvenue à la Radiant Corporation.<Page>Je suis <Npc:Darius>, le garde de la corporation. Si tu n'es pas là pour le boulot, je te conseille de déguerpir.",
+      "pt": "Seja bem-vind<Pro:o,a> à sede da Corporação Radiante.<Page>Me chamo <Npc:Darius>, sou o segurança da corporação. Caso não tenha um assunto importante, retire-se, por favor!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_AlreadyGifted",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ehem, cảm ơn nhưng tôi không cần đâu.",
+      "en": "Ehem, thank you but I don't need it.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Hahem... merci, mais j'en veux pas.",
+      "pt": "Agradeço, mas eu não preciso disso.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Love",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Cảm ơn vì đã tặng tôi món quà này. Tôi sẽ giữ nó cẩn thận.",
+      "en": "Thank you for giving me this wonderful gift. I'll keep it carefully.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci... Je le garderai précieusement.",
+      "pt": "Muito obrigado pelo presente incrível. Cuidarei bem dele.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Like",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Cảm ơn vì đã tặng tôi món quà này. Tôi thích lắm!",
+      "en": "Thank you for giving me this gift. I like it a lot!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci... J'aime bien.",
+      "pt": "Muito obrigado pelo presente. Ele me agrada muito!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Neutral",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Cảm ơn!",
+      "en": "Thank you!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci.",
+      "pt": "Obrigado!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Dislike",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Tôi không thích món quà này.",
+      "en": "I don't like this gift.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'aime pas ça.",
+      "pt": "Não gostei deste presente.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Hate",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "... Bạn đùa tôi đấy à?",
+      "en": "... Are you kidding me?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "... Tu te moques de moi ?",
+      "pt": "... Isso é uma piada, por acaso?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_FlowerFestival",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "... Cảm ơn vì đã tặng hoa. Mặc dù tôi không thuộc về thị trấn này, nhưng tôi vẫn rất vui khi nhận được món quà này.",
+      "en": "... Thank you for the flower. Although I'm not part of the town, this gift truly makes me happy.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "... Merci pour la fleur. Même si je ne suis pas d'Aurora, ce cadeau me fait plaisir.",
+      "pt": "... Muito obrigado pela flor. Embora eu não faça parte da cidade, esse presente me deixou muito feliz.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Flower_Festival_Mes",
+    "dailyDialogue": true,
+    "conditions": [
+      "Festival:FlowerFestival",
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello"
+    ],
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 10,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Có vẻ như hôm nay là một ngày lễ đặc biệt. Tôi không biết nhiều về nó, nhưng tôi vẫn muốn chúc mọi người một ngày vui vẻ.",
+      "en": "It seems today is a special holiday. I don't know much about it, but I still want to wish everyone a happy day.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est un jour spécial aujourd'hui, non ? Je sais pas trop ce que vous célébrez, mais je souhaite à tout le monde de passer une bonne journée.",
+      "pt": "Hoje parece ser um dia especial. Não conheço bem a tradição desse lugar, mas desejo um bom dia a todos.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Guard_Daily_Message",
+    "additionalKey": "Morning_Hello",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Normal",
+    "triggerLimitType": "oncePerDay",
+    "lang": {
+      "vn": "Không có việc gì quan trọng thì hãy rời khỏi đây.",
+      "en": "If you have no important business, please leave!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Si t'es pas là pour le boulot, je te conseille de déguerpir.",
+      "pt": "Se não tiver assuntos importantes, por favor, vá embora!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Guard_Daily_Message_FollowUp",
+    "conditions": [
+      "Done:Morning_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "... Vẫn còn ở đây à?<Page>Ta không có gì để nói với ngươi.",
+      "en": "... Still here?<Page>I have nothing to say to you.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "... T'es encore là ?<Page>J'ai rien à te dire.",
+      "pt": "... Você ainda continua aqui?<Page>Não tenho nada a falar com você.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "MainQuest_BrokenGenerator_Obj3",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Có việc gì vậy?<Page>Ngươi bảo rằng muốn gửi thư cho giám đốc <Npc:Charles> à?<Page>Điều đó là không thể.<Page>Nhưng nếu ngươi đem đến cho ta một tách trà hay cà phê, ta có thể sẽ suy nghĩ lại.",
+      "en": "What's the matter?<Page>You said you wanted to send a letter to Director <Npc:Charles>?<Page>That's impossible.<Page>But if you bring me a cup of tea or coffee, I might reconsider.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est quoi le problème ?<Page>Tu veux remettre une lettre au Directeur <Npc:Charles> ?<Page>C'est pas possible....<Page>.....<Page>....Sauf si tu m'apportes une tasse de thé ou de café... dans ce cas je verrai ce que je peux faire.",
+      "pt": "O que houve?<Page>Você disse que deseja enviar uma carta para o diretor <Npc:Charles>?<Page>Lamento. Isso não é possível.<Page>Mas se você me der uma xícara de chá ou café, talvez eu mude de ideia.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "MainQuest_BrokenGenerator_Obj4",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ngon đấy!<Page>Ta rất coi trọng chữa tín.<Page>Ngươi có thể về, bức thư này ta sẽ gửi đến ngày ấy sớm nhất có thể.",
+      "en": "Atta <Pro:boy,girl>!<Page>I keep my word.<Page>You can go now, I'll deliver this letter to him as soon as possible.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Eh bien...<Page>J'ai qu'une parole.<Page>Tu peux partir tranquille. Je lui donnerai ta lettre dès que possible.",
+      "pt": "Isso aí!<Page>Eu mantenho minha palavra.<Page>Você pode ir agora, entregarei esta carta assim que possível.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "MainQuest_HelpJackOrchard_Obj0",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Ồ lại là ngươi đó à?<Page><Emo:Normal>Sao ngươi muốn chuyển lời đến giám đốc <Npc:Charles> vậy?<Page>Được thôi, vì lần trước ngươi đã giúp ta nên lần này ta sẽ không làm khó dễ nữa.<Page>Về đi ta sẽ chuyển lời đến ông ấy sớm nhất có thể!",
+      "en": "Oh, it's you again?<Page><Emo:Normal>Why do you want to send a message to Director <Npc:Charles>?<Page>Alright, since you helped me last time, I won't make it difficult for you this time.<Page>You can go now, I'll pass the message to him as soon as possible!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Encore toi ?<Page><Emo:Normal>Tu veux transmettre un un message au Directeur <Npc:Charles> ?<Page>D'accord... Comme tu m'as aidé la dernière fois, je vais pas t'embêter cette fois.<Page>Tu peux partir, je lui transmettrai le message dès que possible.",
+      "pt": "Oh, é você de novo?<Page><Emo:Normal>Qual o motivo para enviar uma mensagem ao diretor <Npc:Charles>?<Page>Tudo bem, como você me ajudou antes, não dificultarei as coisas para você agora.<Page>Você pode ir agora, vou transmitir a mensagem a ele imediatamente!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step23",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Xin tự giới thiệu lại, ta thực sự là một cảnh sát ngầm.<Page>Ta đã cùng với <Npc:Charles> điều tra về những hoạt động bất thường của Radiant Corporation.<Page>Và chúng ta đã thu thập được đủ manh mối để chứng minh rằng chúng đang làm những việc xấu xa!",
+      "en": "Let me introduce myself again, I am actually an undercover police officer.<Page>I've been incoporating with <Npc:Charles> to uncover the unusual activities of Radiant Corporation.<Page>And we've gathered enough evidence to prove that they are doing evil things!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Laisse-moi me présenter officiellement... Je suis en réalité un policier sous couverture.<Page>Je coopérais avec <Npc:Charles> pour dévoiler au grand jour les activités suspectes de la Radiant Corporation.<Page>Nous avons réuni assez de preuves pour les faire condamner.",
+      "pt": "Permita que eu me apresente de novo. Eu sou, na verdade, um policial disfarçado.<Page>Tenho colaborado com o <Npc:Charles> para descobrir revelar as atividades estranhas da Corporação Radiante.<Page>E já reunimos provas suficientes de que eles fazem coisas terríveis!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step24",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Cảm ơn vì đã giúp chúng ta trong cuộc điều tra này!<Page>Giờ cuộc sống của mọi người sẽ trở nên tốt đẹp hơn rất nhiều!",
+      "en": "Thank you for helping us with this case!<Page>Now everyone's life will be much better!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci de nous avoir aidés dans cette affaire !<Page>La vie va pouvoir reprendre son cours. Tout le monde est en sécurité maintenant.",
+      "pt": "Agradeço por nos ajudar com esse caso!<Page>Agora a vida de todos será muito melhor!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step26",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Đi thôi, tên cầm thú kia!<Page>Ngươi đã bị bắt!<Page>Sắp tới sẽ còn ngồi tù dài dài nữa đấy!",
+      "en": "Move it! You beast!<Page>You're under arrest!<Page>You'll be spending a long time behind bars!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Avance, espèce de brute !<Page>Tu es en état d'arrestation.<Page>Tu vas croupir un bon moment derrière les barreaux.",
+      "pt": "Ande logo! Seu monstro!<Page><Page>Você está preso. Você vai passar bastante tempo atrás das grades!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step28",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Cũng mạnh miệng đấy!<Page>Nhưng lần này ngươi toi rồi, đi mau!",
+      "en": "You've got a big mouth!<Page>But this time you're finished, get moving!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu fais le malin, hein ?<Page>Mais cette fois, c'est terminé pour toi. Avance !",
+      "pt": "Você fala demais!<Page>Mas dessa vez acabou para você. Vamos, mova-se!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RobertAndGabrielCutscene_Step0",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chủ tịch <Npc:Gabriel> đang có một cuộc gặp mặt quan trọng với thị trưởng <Npc:Robert>.<Page>Ta sẽ không cho phép ngươi là phiền họ lúc này!",
+      "en": "Chairman <Npc:Gabriel> is having an important meeting with Mayor <Npc:Robert>.<Page>I won't let you bother them now!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Le Président <Npc:Gabriel> est en réunion importante avec le Maire <Npc:Robert>.<Page>Ils ne veulent être dérangés sous aucun prétexte.",
+      "pt": "O presidente <Npc:Gabriel> está tendo uma reunião importante com o prefeito <Npc:Robert>.<Page>Não permitirei que você atrapalhe agora!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

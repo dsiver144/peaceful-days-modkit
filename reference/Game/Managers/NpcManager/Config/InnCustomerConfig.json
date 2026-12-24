@@ -1,0 +1,160 @@
+[
+    {
+        "NpcId": "JasonFather",
+        "GiftItemIds": [
+            "Gold:100-200",
+            "Gold:100-200",
+            "Gold:100-200",
+            "Gold:100-200",
+            "Gold:100-200",
+            "Gold:100-200",
+            "Gold:200-500",
+            "Gold:300-600",
+            "Gold:600-1200",
+            "Gold:500-1000",
+            "SpecialVoucher:1-1"
+        ],
+        "GiftChance": 0.1,
+        "VisitWeekdays": [
+            5,
+            6
+        ]
+    },
+    {
+        "NpcId": "JasonMom",
+        "GiftItemIds": [
+            "Bread:1-1",
+            "HerbalTea:1-1",
+            "JasmineTea:1-1"
+        ],
+        "GiftChance": 0.15,
+        "VisitWeekdays": [
+            5,
+            6
+        ]
+    },
+    {
+        "NpcId": "Antony",
+        "GiftItemIds": [
+            "Fertilizer:3-9",
+            "GoodFertilizer:3-6",
+            "SpeedGrower:3-6"
+        ],
+        "GiftChance": 0.175,
+        "VisitWeekdays": [
+            1
+        ]
+    },
+    {
+        "NpcId": "Erik",
+        "GiftItemIds": [
+            "OstrichEgg:1-1",
+            "ChickenEgg:1-2",
+            "ChickenEgg:1-2",
+            "ChickenEgg:1-2",
+            "ChickenEgg:1-1",
+            "ChickenEgg:1-1",
+            "ChickenEgg:1-1",
+            "ChickenEgg:1-1",
+            "ChickenEgg:1-1",
+            "DuckEgg:1-1",
+            "DuckEgg:1-1",
+            "DuckEgg:1-1",
+            "DuckEgg:1-1",
+            "DuckEgg:1-1",
+            "DuckEgg:1-1"
+        ],
+        "GiftChance": 0.125,
+        "VisitWeekdays": [
+            0
+        ]
+    },
+    {
+        "NpcId": "Estrella",
+        "GiftItemIds": [
+            "CowMilk:1-2",
+            "CowMilk:1-1",
+            "CowMilk:1-1",
+            "Cheese:1-1",
+            "GoatMilk:1-2",
+            "GoatMilk:1-1",
+            "GoatMilk:1-1",
+            "GoatMilk:1-1",
+            "GoatMilkCheese:1-1",
+            "SheepMilk:1-2",
+            "SheepMilk:1-1",
+            "SheepMilk:1-1",
+            "SheepMilk:1-1",
+            "SheepMilkCheese:1-1"
+        ],
+        "GiftChance": 0.11,
+        "VisitWeekdays": [
+            2
+        ]
+    },
+    {
+        "NpcId": "Karlie",
+        "GiftItemIds": [
+            "SheepWool:1-2",
+            "SheepWool:1-1",
+            "SheepWool:1-1",
+            "SheepWool:1-1",
+            "SheepYarnBall:1-1",
+            "AngoraRabbitWool:1-2",
+            "AngoraRabbitWool:1-1",
+            "AngoraRabbitWool:1-1",
+            "AngoraRabbitWool:1-1",
+            "AngoraRabbitYarnBall:1-1"
+        ],
+        "GiftChance": 0.09,
+        "VisitWeekdays": [
+            3
+        ]
+    },
+    {
+        "NpcId": "Harold",
+        "GiftItemIds": [
+            "Salad:1-1",
+            "EggCoffee:1-1"
+        ],
+        "GiftChance": 0.18,
+        "VisitWeekdays": [
+            4
+        ]
+    },
+    {
+        "NpcId": "Nash",
+        "GiftItemIds": [
+            "GreenHerb:5-10",
+            "PurpleHerb:5-10"
+        ],
+        "GiftChance": 0.4,
+        "VisitWeekdays": [
+            2,
+            5
+        ]
+    },
+    {
+        "NpcId": "Evelyn",
+        "GiftItemIds": [
+            "SmallEnergyBooster:1-2",
+            "SmallEnergyBooster:1-1",
+            "SmallEnergyBooster:1-1",
+            "SmallEnergyBooster:1-1",
+            "SmallEnergyBooster:1-1",
+            "SmallEnergyBooster:1-1",
+            "SmallEnergyBooster:1-1",
+            "SmallEnergyBooster:1-1",
+            "SmallEnergyBooster:1-1",
+            "SportDrink:1-1",
+            "ColdMed:1-1",
+            "Antidote:1-1",
+            "MediumEnergyBooster:1-1"
+        ],
+        "GiftChance": 0.25,
+        "VisitWeekdays": [
+            3,
+            4
+        ]
+    }
+]

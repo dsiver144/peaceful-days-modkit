@@ -1,0 +1,749 @@
+[
+    {
+        "Requester": "Robert",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-3}"
+        ],
+        "Friends": [
+            "Nam",
+            "Cheng",
+            "Frank",
+            "Scott",
+            "Vicente",
+            "Hector",
+            "Jack",
+            "Veronica",
+            "Taro"
+        ],
+        "GoldMultiplierByYear": 1.5,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.75
+            }
+        ]
+    },
+    {
+        "Requester": "Sophie",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-3}"
+        ],
+        "Friends": [
+            "Fah",
+            "Nora",
+            "Frank",
+            "Alma",
+            "Veronica",
+            "Helen",
+            "Olivia",
+            "Stella",
+            "Tae"
+        ],
+        "GoldMultiplierByYear": 1.5,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 2.25
+            }
+        ]
+    },
+    {
+        "Requester": "Claire",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-5}"
+        ],
+        "Friends": [
+            "Frank",
+            "Jason",
+            "Lan",
+            "Jack",
+            "Mia",
+            "Scott",
+            "Alma",
+            "Stella"
+        ],
+        "GoldMultiplierByYear": 1.6,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.95
+            }
+        ]
+    },
+    {
+        "Requester": "Jack",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-5}",
+            "AvailableCropOfSeason:{1-3}",
+            "AvailableFruitOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Robert",
+            "Nam",
+            "Frank",
+            "Vicente",
+            "Scott",
+            "Hector",
+            "Cheng",
+            "Claire",
+            "Stella"
+        ],
+        "GoldMultiplierByYear": 1.45,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.45
+            }
+        ]
+    },
+    {
+        "Requester": "Helen",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-5}",
+            "AvailableCropOfSeason:{1-3}",
+            "AvailableFruitOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Sophie",
+            "Fah",
+            "Nora",
+            "Frank",
+            "Alma",
+            "Veronica",
+            "Claire",
+            "Stella"
+        ],
+        "GoldMultiplierByYear": 1.6,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.65
+            }
+        ]
+    },
+    {
+        "Requester": "Stella",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-5}",
+            "AvailableFlowerOfSeason:{1-2}",
+            "AvailableCropOfSeason:{1-3}"
+        ],
+        "Friends": [
+            "Alma",
+            "Claire",
+            "Sophie",
+            "Jack",
+            "Helen",
+            "Mia",
+            "Veronica",
+            "Fah",
+            "Lan",
+            "Jason",
+            "Vicente"
+        ],
+        "GoldMultiplierByYear": 1.5,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.55
+            }
+        ]
+    },
+    {
+        "Requester": "Evan",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-5}"
+        ],
+        "GiveItems": [
+            "Gear:{1-3}",
+            "Screw:{2-5}",
+            "Wire:{1-5}",
+            "SmallMotor:{1-5}",
+            "BigMotor:{1-2}",
+            "Tube:{1-2}"
+        ],
+        "Friends": [
+            "Alma",
+            "Claire",
+            "Sophie",
+            "Jack",
+            "Helen",
+            "Mia",
+            "Veronica",
+            "Fah",
+            "Lan",
+            "Jason",
+            "Vicente",
+            "Cheng"
+        ],
+        "GoldMultiplierByYear": 1.5,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.55
+            }
+        ]
+    },
+    {
+        "Requester": "Mia",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": false,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Stella",
+            "Veronica",
+            "Patrick",
+            "Lan",
+            "Alma",
+            "Frank"
+        ],
+        "GoldMultiplierByYear": 1.1,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.2
+            }
+        ]
+    },
+    {
+        "Requester": "Charles",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-5}"
+        ],
+        "GiveItems": [
+            "Gear:{1-3}",
+            "Screw:{2-5}",
+            "Wire:{1-5}",
+            "SmallMotor:{1-5}",
+            "BigMotor:{1-2}",
+            "Tube:{1-2}"
+        ],
+        "Friends": [
+            "Robert",
+            "Cheng",
+            "Hector",
+            "Dylan",
+            "Vicente",
+            "Jack",
+            "Frank",
+            "Sophie",
+            "Taro"
+        ],
+        "GoldMultiplierByYear": 1.5,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.55
+            }
+        ]
+    },
+    {
+        "Requester": "Nam",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-2}",
+            "AvailableCropOfSeason:{1-3}",
+            "AvailableFruitOfSeason:{1-2}",
+            "AvailableFishOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Stella",
+            "Frank",
+            "Vicente",
+            "Robert",
+            "Jack",
+            "Taro",
+            "Hector",
+            "Dylan",
+            "Charles"
+        ],
+        "GoldMultiplierByYear": 1.6,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.35
+            }
+        ]
+    },
+    {
+        "Requester": "Frank",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-5}"
+        ],
+        "GiveItems": [
+            "AvailableCropOfSeason:{1-5}"
+        ],
+        "Friends": [
+            "Robert",
+            "Nam",
+            "Cheng",
+            "Vicente",
+            "Jack",
+            "Hector",
+            "Dylan",
+            "Claire",
+            "Sophie",
+            "Olivia",
+            "Veronica",
+            "Patrick"
+        ],
+        "GoldMultiplierByYear": 1.6,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.25
+            }
+        ]
+    },
+    {
+        "Requester": "Lan",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-3}",
+            "AvailableDish:1"
+        ],
+        "GiveItems": [
+            "AvailableCropOfSeason:{1-3}",
+            "AvailableFruitOfSeason:{1-2}",
+            "AvailableFishOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Stella",
+            "Frank",
+            "Helen",
+            "Claire",
+            "Mia",
+            "Sophie",
+            "Alma",
+            "Veronica",
+            "Vicente"
+        ],
+        "GoldMultiplierByYear": 1.3,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.35
+            }
+        ]
+    },
+    {
+        "Requester": "Fah",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Robert",
+            "Sophie",
+            "Frank",
+            "Stella",
+            "Helen",
+            "Claire",
+            "Olivia"
+        ],
+        "GoldMultiplierByYear": 1.1,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.2
+            }
+        ]
+    },
+    {
+        "Requester": "Jason",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}"
+        ],
+        "GiveItems": [
+            "AvailableDrink:1"
+        ],
+        "Friends": [
+            "Claire",
+            "Stella",
+            "Lan",
+            "Robert",
+            "Nora",
+            "Tae",
+            "Evan",
+            "Veronica",
+            "Vicente",
+            "Sophie",
+            "Frank"
+        ],
+        "GoldMultiplierByYear": 1.2,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.45
+            }
+        ]
+    },
+    {
+        "Requester": "Scott",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}",
+            "AvailableDrink:1"
+        ],
+        "Friends": [
+            "Robert",
+            "Nam",
+            "Cheng",
+            "Hector",
+            "Vicente",
+            "Dylan",
+            "Frank",
+            "Jack"
+        ],
+        "GoldMultiplierByYear": 1.6,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.35
+            }
+        ]
+    },
+    {
+        "Requester": "Alma",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}",
+            "AvailableDrink:1"
+        ],
+        "Friends": [
+            "Sophie",
+            "Fah",
+            "Olivia",
+            "Veronica",
+            "Claire",
+            "Stella",
+            "Helen",
+            "Tae"
+        ],
+        "GoldMultiplierByYear": 1.3,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.35
+            }
+        ]
+    },
+    {
+        "Requester": "Haruto",
+        "DeliverGiftQuest": false,
+        "DeliverItemQuest": false,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}",
+            "AvailableFishOfSeason:{1-3}"
+        ],
+        "Friends": [],
+        "GoldMultiplierByYear": 1.4,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.4
+            }
+        ]
+    },
+    {
+        "Requester": "Taro",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}",
+            "AvailableFishOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Veronica",
+            "Patrick",
+            "Nora",
+            "Tae",
+            "Helen",
+            "Jack",
+            "Stella",
+            "Frank",
+            "Robert"
+        ],
+        "GoldMultiplierByYear": 1.4,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.4
+            }
+        ]
+    },
+    {
+        "Requester": "Nora",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}"
+        ],
+        "Friends": [
+            "Taro",
+            "Robert",
+            "Frank",
+            "Sophie",
+            "Claire",
+            "Robert",
+            "Olivia",
+            "Veronica",
+            "Patrick"
+        ],
+        "GoldMultiplierByYear": 1.2,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.2
+            }
+        ]
+    },
+    {
+        "Requester": "Tae",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}"
+        ],
+        "Friends": [
+            "Taro",
+            "Haruto",
+            "Patrick",
+            "Veronica",
+            "Sophie",
+            "Robert",
+            "Stella",
+            "Claire",
+            "Evan",
+            "Lan"
+        ],
+        "GoldMultiplierByYear": 1.3,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.3
+            }
+        ]
+    },
+    {
+        "Requester": "Hector",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-4}",
+            "AvailableMineItem:{1-3}"
+        ],
+        "Friends": [
+            "Robert",
+            "Cheng",
+            "Nam",
+            "Frank",
+            "Vicente",
+            "Scott"
+        ],
+        "GoldMultiplierByYear": 1.3,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.3
+            }
+        ]
+    },
+    {
+        "Requester": "Riley",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-5}"
+        ],
+        "Friends": [
+            "Robert",
+            "Vicente",
+            "Veronica",
+            "Nam",
+            "Cheng",
+            "Jack",
+            "Helen",
+            "Veronica",
+            "Taro",
+            "Haruto",
+            "Nora",
+            "Tae",
+            "Frank",
+            "Stella",
+            "Scott",
+            "Alma",
+            "Olivia",
+            "Mia"
+        ],
+        "GoldMultiplierByYear": 1.3,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.3
+            }
+        ]
+    },
+    {
+        "Requester": "Vicente",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-5}"
+        ],
+        "Friends": [
+            "Riley",
+            "Stella",
+            "Robert",
+            "Cheng",
+            "Frank",
+            "Jack",
+            "Scott",
+            "Alma"
+        ],
+        "GoldMultiplierByYear": 1.4,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.45
+            }
+        ]
+    },
+    {
+        "Requester": "Patrick",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-5}",
+            "AvailableAnimalProduct:{1-2}"
+        ],
+        "Friends": [
+            "Robert",
+            "Cheng",
+            "Scott",
+            "Nam",
+            "Fah",
+            "Frank",
+            "Taro"
+        ],
+        "GoldMultiplierByYear": 1.2,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.2
+            }
+        ]
+    },
+    {
+        "Requester": "Veronica",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-5}",
+            "AvailableAnimalProduct:{1-2}"
+        ],
+        "Friends": [
+            "Robert",
+            "Sophie",
+            "Olivia",
+            "Mia",
+            "Riley",
+            "Stella",
+            "Taro",
+            "Haruto",
+            "Nora",
+            "Tae",
+            "Alma"
+        ],
+        "GoldMultiplierByYear": 1.3,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.3
+            }
+        ]
+    },
+    {
+        "Requester": "Cheng",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{2-5}"
+        ],
+        "GiveItems": [
+            "Lumber:{5-30}",
+            "Stone:{5-30}",
+            "HardwoodLumber:{5-10}"
+        ],
+        "Friends": [
+            "Robert",
+            "Frank",
+            "Hector",
+            "Evan",
+            "Vicente",
+            "Jack",
+            "Helen"
+        ],
+        "GoldMultiplierByYear": 1.4,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.45
+            }
+        ]
+    },
+    {
+        "Requester": "Dylan",
+        "DeliverGiftQuest": true,
+        "DeliverItemQuest": true,
+        "GiveItemQuest": true,
+        "Items": [
+            "AvailableForageableOfSeason:{1-3}",
+            "AvailableFishOfSeason:{1-2}"
+        ],
+        "Friends": [
+            "Taro",
+            "Haruto",
+            "Scott",
+            "Alma",
+            "Frank",
+            "Jack",
+            "Robert",
+            "Cheng",
+            "Hector"
+        ],
+        "GoldMultiplierByYear": 1.3,
+        "Rewards": [
+            {
+                "TotalGoldFromItemsMultiplier": 1.35
+            }
+        ]
+    }
+]

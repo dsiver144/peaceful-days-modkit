@@ -1,0 +1,205 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "sapling_shop",
+    "StartPosition": {
+        "X": 25,
+        "Y": 14
+    },
+    "StartDirection": "left",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "sapling_shop",
+            "Comment": "She will start walking to the counter table.",
+            "Position": {
+                "X": 32,
+                "Y": 21
+            },
+            "Direction": "down",
+            "Time": "7:50",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk outside with his husband Jack.",
+            "Position": {
+                "X": 54,
+                "Y": 65
+            },
+            "Direction": "up",
+            "Time": "17:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "Partners": [
+                "Jack"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWather",
+            "MapId": "sapling_shop",
+            "Comment": "Go to cook diner.",
+            "Position": {
+                "X": 26,
+                "Y": 15
+            },
+            "Direction": "down",
+            "Time": "17:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_BadWeather",
+            "MapId": "sapling_shop",
+            "Comment": "Go to the store shelf.",
+            "Position": {
+                "X": 25,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "19:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "sapling_shop",
+            "Comment": "Go back to her room.",
+            "Position": {
+                "X": 19,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "20:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0",
+            "MapId": "town_center",
+            "Comment": "Walk outside to check her orchard.",
+            "Position": {
+                "X": 11,
+                "Y": 47
+            },
+            "Direction": "left",
+            "Time": "6:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "grocery_store",
+            "Comment": "Go to grocery store.",
+            "Position": {
+                "X": 26,
+                "Y": 21
+            },
+            "Direction": "up",
+            "Time": "8:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "Go to restaurant.",
+            "Position": {
+                "X": 25,
+                "Y": 24
+            },
+            "Direction": "right",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "town_center",
+            "Comment": "Go to the cliff near the beach.",
+            "Position": {
+                "X": 36,
+                "Y": 94
+            },
+            "Direction": "down",
+            "Time": "15:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "bar",
+            "Comment": "Walk to the bar to enjoy the night.",
+            "Position": {
+                "X": 26,
+                "Y": 30
+            },
+            "Direction": "up",
+            "Time": "18:15",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "sapling_shop",
+            "Comment": "Go back to home.",
+            "Position": {
+                "X": 22,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "21:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Saturday",
+                "Sunday"
+            ]
+        }
+    ]
+}

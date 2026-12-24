@@ -1,0 +1,266 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "charles_family_house",
+    "StartPosition": {
+        "X": 14,
+        "Y": 10
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_OddDay_0_GoodWeather",
+            "MapId": "town_hall",
+            "Comment": "Walk to town hall.",
+            "Position": {
+                "X": 12,
+                "Y": 27
+            },
+            "Direction": "up",
+            "Time": "6:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_0_BadWeather",
+            "MapId": "charles_family_house",
+            "Comment": "Stay at home with Evan, Oliva.",
+            "Position": {
+                "X": 30,
+                "Y": 19
+            },
+            "Direction": "right",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Evan",
+                "Mia",
+                "Olivia"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_1",
+            "MapId": "powerplant",
+            "Comment": "Walk to check the powerplant.",
+            "Position": {
+                "X": 23,
+                "Y": 18
+            },
+            "Direction": "up",
+            "Time": "9:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_2",
+            "MapId": "town_center",
+            "Comment": "Walk to sit outside his house.",
+            "Position": {
+                "X": 92,
+                "Y": 26
+            },
+            "Direction": "down",
+            "Time": "12:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_3",
+            "MapId": "charles_family_house",
+            "Comment": "Walk to his work table.",
+            "Position": {
+                "X": 27,
+                "Y": 10
+            },
+            "Direction": "left",
+            "Time": "15:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_4",
+            "MapId": "bar",
+            "Comment": "Walk to the bar to drink.",
+            "Position": {
+                "X": 27,
+                "Y": 26
+            },
+            "Direction": "right",
+            "Time": "18:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_OddDay_5",
+            "MapId": "charles_family_house",
+            "Comment": "Walk back to home.",
+            "Position": {
+                "X": 14,
+                "Y": 10
+            },
+            "Direction": "up",
+            "Time": "21:35",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Thursday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_0_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Walk to sit near powerplant.",
+            "Position": {
+                "X": 110,
+                "Y": 11
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_0_BadWeather",
+            "MapId": "charles_family_house",
+            "Comment": "Stay at home with Evan, Oliva.",
+            "Position": {
+                "X": 30,
+                "Y": 19
+            },
+            "Direction": "right",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ],
+            "Partners": [
+                "Evan",
+                "Mia",
+                "Olivia"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_1",
+            "MapId": "powerplant",
+            "Comment": "Walk into the powerplant.",
+            "Position": {
+                "X": 23,
+                "Y": 18
+            },
+            "Direction": "up",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_2",
+            "MapId": "restaurant",
+            "Comment": "Walk to restaurant.",
+            "Position": {
+                "X": 25,
+                "Y": 24
+            },
+            "Direction": "right",
+            "Time": "11:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_3",
+            "MapId": "clinic",
+            "Comment": "Walk to the clinic.",
+            "Position": {
+                "X": 21,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "14:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_4",
+            "MapId": "lighthouse",
+            "Comment": "Walk to the lighthouse.",
+            "Position": {
+                "X": 25,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_EvenDay_5",
+            "MapId": "charles_family_house",
+            "Comment": "Walk back to his work table.",
+            "Position": {
+                "X": 27,
+                "Y": 10
+            },
+            "Direction": "left",
+            "Time": "19:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Sunday"
+            ]
+        }
+    ]
+}

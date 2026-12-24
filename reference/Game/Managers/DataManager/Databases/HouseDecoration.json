@@ -1,0 +1,425 @@
+[
+  {
+    "ItemId": "FloorType1",
+    "Type": "floor",
+    "AtlasCoords": [
+      1,
+      0
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType2",
+    "Type": "floor",
+    "AtlasCoords": [
+      2,
+      0
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType3",
+    "Type": "floor",
+    "AtlasCoords": [
+      3,
+      0
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType4",
+    "Type": "floor",
+    "AtlasCoords": [
+      4,
+      0
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType5",
+    "Type": "floor",
+    "AtlasCoords": [
+      5,
+      0
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType6",
+    "Type": "floor",
+    "AtlasCoords": [
+      0,
+      1
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType7",
+    "Type": "floor",
+    "AtlasCoords": [
+      1,
+      1
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType8",
+    "Type": "floor",
+    "AtlasCoords": [
+      2,
+      1
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType9",
+    "Type": "floor",
+    "AtlasCoords": [
+      3,
+      1
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType10",
+    "Type": "floor",
+    "AtlasCoords": [
+      4,
+      1
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType11",
+    "Type": "floor",
+    "AtlasCoords": [
+      5,
+      1
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType12",
+    "Type": "floor",
+    "AtlasCoords": [
+      0,
+      2
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType13",
+    "Type": "floor",
+    "AtlasCoords": [
+      1,
+      2
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType14",
+    "Type": "floor",
+    "AtlasCoords": [
+      2,
+      2
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType15",
+    "Type": "floor",
+    "AtlasCoords": [
+      3,
+      2
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType16",
+    "Type": "floor",
+    "AtlasCoords": [
+      4,
+      2
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType17",
+    "Type": "floor",
+    "AtlasCoords": [
+      5,
+      2
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType18",
+    "Type": "floor",
+    "AtlasCoords": [
+      0,
+      3
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType19",
+    "Type": "floor",
+    "AtlasCoords": [
+      1,
+      3
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType20",
+    "Type": "floor",
+    "AtlasCoords": [
+      2,
+      3
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType21",
+    "Type": "floor",
+    "AtlasCoords": [
+      3,
+      3
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType22",
+    "Type": "floor",
+    "AtlasCoords": [
+      4,
+      3
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "FloorType23",
+    "Type": "floor",
+    "AtlasCoords": [
+      5,
+      3
+    ],
+    "AtlasId": 3
+  },
+  {
+    "ItemId": "WallpaperType1",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      1,
+      0
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType2",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      2,
+      0
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType3",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      3,
+      0
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType4",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      4,
+      0
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType5",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      5,
+      0
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType6",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      0,
+      2
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType7",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      1,
+      2
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType8",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      2,
+      2
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType9",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      3,
+      2
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType10",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      4,
+      2
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType11",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      5,
+      2
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType12",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      0,
+      4
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType13",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      1,
+      4
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType14",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      2,
+      4
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType15",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      3,
+      4
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType16",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      4,
+      4
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType17",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      5,
+      4
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType18",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      0,
+      6
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType19",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      1,
+      6
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType20",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      2,
+      6
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType21",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      3,
+      6
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType22",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      4,
+      6
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType23",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      5,
+      6
+    ],
+    "AtlasId": 2
+  },
+  {
+    "ItemId": "WallpaperType24",
+    "Type": "wallpaper",
+    "AtlasCoords": [
+      0,
+      8
+    ],
+    "AtlasId": 2
+  }
+]

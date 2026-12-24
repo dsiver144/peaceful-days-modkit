@@ -1,0 +1,140 @@
+[
+  {
+    "ItemId": "GreenEnergyBar",
+    "Effect1": "TempStm(50, 120)"
+  },
+  {
+    "ItemId": "ProteinBar",
+    "Effect1": "TempStm(10%, 180)"
+  },
+  {
+    "ItemId": "ForagerBar",
+    "Effect1": "TempStm(20%, 240)",
+    "Effect2": "ForagingSpeed(15%, 240)",
+    "Effect3": "ForagingExp(10%, 240)"
+  },
+  {
+    "ItemId": "FarmerLunch",
+    "Effect1": "FarmingExp(10%, 240)"
+  },
+  {
+    "ItemId": "FishermanTreat",
+    "Effect1": "FishingExp(10%, 240)",
+    "Effect2": "FishingCatchRate(15%, 240)"
+  },
+  {
+    "ItemId": "RancherBreakfast",
+    "Effect1": "RanchingExp(10%, 240)",
+    "Effect2": "RanchingSpeed(15%, 240)"
+  },
+  {
+    "ItemId": "MinerPotion",
+    "Effect1": "MiningExp(10%, 240)",
+    "Effect2": "MiningStmReduction(5%, 150)"
+  },
+  {
+    "ItemId": "MinerPotionPlus",
+    "Effect1": "MiningExp(10%, 300)",
+    "Effect2": "MiningStmReduction(15%, 300)"
+  },
+  {
+    "ItemId": "ChefSpecial",
+    "Effect1": "CookingExp(10%, 240)",
+    "Effect2": "CookingSpeed(15%, 240)"
+  },
+  {
+    "ItemId": "CrafterElixir",
+    "Effect1": "CraftingExp(10%, 240)",
+    "Effect2": "CraftingSpeed(15%, 240)"
+  },
+  {
+    "ItemId": "EggCoffee",
+    "Effect1": "MoveSpeed(15%, 240)"
+  },
+  {
+    "ItemId": "BlackCoffee",
+    "Effect1": "MoveSpeed(20%, 300)"
+  },
+  {
+    "ItemId": "IcedCoffee",
+    "Effect1": "MoveSpeed(18%, 240)"
+  },
+  {
+    "ItemId": "FancyDish",
+    "Effect1": "TempStm(50%, 500)",
+    "Effect2": "MoveSpeed(20%, 500)",
+    "Effect3": "Lucky(5)",
+    "Effect4": "ColdRate(-50%, 720)",
+    "Effect5": "OverheatedRate(-50%, 720)"
+  },
+  {
+    "ItemId": "Elixir",
+    "Effect1": "BonusStm"
+  },
+  {
+    "ItemId": "SmallEnergyBooster",
+    "Effect1": "MoveSpeed(10%, 120)",
+    "Effect2": "RemoveStatus(Exhausted)"
+  },
+  {
+    "ItemId": "MediumEnergyBooster",
+    "Effect1": "MoveSpeed(10%, 240)",
+    "Effect2": "RemoveStatus(Exhausted)"
+  },
+  {
+    "ItemId": "LargeEnergyBooster",
+    "Effect1": "MoveSpeed(10%, 300)",
+    "Effect2": "RemoveStatus(Exhausted)"
+  },
+  {
+    "ItemId": "ColdMed",
+    "Effect1": "RemoveStatus(Cold)"
+  },
+  {
+    "ItemId": "SportDrink",
+    "Effect1": "RemoveStatus(Overheated)"
+  },
+  {
+    "ItemId": "PoisonMushroom",
+    "Effect1": "AddStatus(Poison)"
+  },
+  {
+    "ItemId": "Antidote",
+    "Effect1": "RemoveStatus(Poison)"
+  },
+  {
+    "ItemId": "IceCream",
+    "Effect1": "OverheatedRate(-50%, 720)"
+  },
+  {
+    "ItemId": "HotMilk",
+    "Effect1": "ColdRate(-50%, 240)"
+  },
+  {
+    "ItemId": "SweetPeaTea",
+    "Effect1": "ColdRate(-50%, 300)"
+  },
+  {
+    "ItemId": "HerbalTea",
+    "Effect1": "ColdRate(-50%, 360)"
+  },
+  {
+    "ItemId": "JasmineTea",
+    "Effect1": "ColdRate(-50%, 720)"
+  },
+  {
+    "ItemId": "RoastedWildPotato",
+    "Effect1": "ColdRate(-50%, 120)"
+  },
+  {
+    "ItemId": "GrilledFish",
+    "Effect1": "FishingExp(5%, 60)",
+    "Effect2": "FishingCatchRate(5%, 60)"
+  },
+  {
+    "ItemId": "GuaranaEnergyDrink",
+    "Effect1": "MoveSpeed(25%, 300)",
+    "Effect2": "RemoveStatus(Exhausted)",
+    "Effect3": "TempStm(25%, 300)"
+  }
+]

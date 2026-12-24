@@ -1,0 +1,188 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Bố Của Jason",
+      "en": "Jason's Dad",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Père de Jason",
+      "pt": "Pai do Jason",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent3_0",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Đến khi nào con mới chịu trở về để tiếp quản công ti của gia đình đây hả <Npc:Jason>?",
+      "en": "When will you finally come back and take over the family business, <Npc:Jason>?",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Quand rentreras-tu enfin pour reprendre l'entreprise familiale, <Npc:Jason> ?",
+      "pt": "Quando é que você vai finalmente voltar e assumir os negócios da família, <Npc:Jason>?",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent3_1",
+    "dailyDialogue": false,
+    "emotion": "Angry",
+    "lang": {
+      "vn": "Con biết ta đã phải tốn bao nhiêu thời gian để tìm thấy con không?",
+      "en": "Do you have any idea how long it took me to find you?",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Tu te rends compte du temps qu'il m'a fallu pour te retrouver ?",
+      "pt": "Tem ideia de quanto tempo levei pra te achar?",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent3_9",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ehem...<Page>Cảm ơn cháu.<Page>Tên cháu là gì nhỉ?<Page>À, vậy cháu là <P>!",
+      "en": "Ehem...<Page>Thank you.<Page>What's your name?<Page>Ah, so you are <P>!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Hahem...<Page>Je vois...<Page>Comment tu t'appelles ?<Page>Ah, c'est toi <P> !",
+      "pt": "Aham...<Page>Obrigado.<Page>Como se chama?<Page>Ah, então você é <Pro:o,a> <P>!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent3_10",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Được rồi, chúng ta sẽ tin tưởng cháu và cho <Npc:Jason> thêm một cơ hội để chứng tỏ bản thân mình.<Page>Nếu nó có thể giành được một giải thưởng bất kì nào đó, chúng ta sẽ xem xét lại quyết định của mình.",
+      "en": "Alright, we'll trust you and give <Npc:Jason> another chance to prove himself.<Page>If he manages to win any kind of award, we'll reconsider our decision",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "D'accord, on va te faire confiance et donner à <Npc:Jason> une chance de faire ses preuves.<Page>S'il remporte une récompense, quelle qu'elle soit, on reconsidérera notre position.",
+      "pt": "Certo, vamos confiar em você e dar outra chance pro <Npc:Jason> se provar.<Page>Se ele conseguir ganhar algum prêmio, vamos repensar nossa decisão.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent3_11",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bố mẹ về đây, nhớ giữ gìn sức khoẻ nhé con trai của ta!",
+      "en": "We're heading back now. Take care of yourself, our son!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Il est temps pour nous de rentrer maintenant. Prends soin de toi, mon fils !",
+      "pt": "Vamos voltar agora. Se cuida, filho!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent5_ContestEnd0",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ta thật sự rất tự hào, con trai của ta!<Page>Có lẻ trước đây ta đã luôn quá nghiêm khắc với con rồi.",
+      "en": "I'm truly proud of you, my son!<Page>Maybe I've been too strict with you in the past.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je suis vraiment fier de toi, mon fils !<Page>Peut-être ai-je été trop dur avec toi par le passé.",
+      "pt": "Tô muito orgulhoso de você, filho!<Page>Acho que talvez eu tenha sido muito duro com você.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent5_ContestEnd1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ta cho phép con tiếp tục với đam mê của chính mình và con không cần phải quay lại đây để tiếp quản công ti của ta nữa đâu.<Page>Hãy sống cuộc đời mà con hằng mong muốn!<Page>Ở bên cạnh người con yêu thương!",
+      "en": "I give you my blessing to keep pursuing your passion. You don't have to come back to take over the company anymore.<Page>Go live the life you've always dreamed of!<Page>Stay by the side of the one you love!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je te donne ma bénédiction et te libère de toute contrainte concernant l'entreprise familiale.<Page>Va vivre la vie dont tu as toujours rêvé !<Page>Et reste aux côtés de la personne que tu aimes !",
+      "pt": "Você tem minha bênção pra continuar seguindo sua paixão. Não precisa mais voltar pra assumir a empresa.<Page>Vá viver a vida que você sempre sonhou!<Page>E fique ao lado de quem você ama!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "JasonHeartEvent5_ContestEnd2",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Từ bây giờ, chúng ta sẽ luôn ủng hộ con trong bất cứ quyết định nào!",
+      "en": "From now on, we'll support you in whatever decisions you make!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Nous te soutiendrons désormais dans toutes les décisions que tu prendras !",
+      "pt": "A partir de agora, a gente vai te apoiar em qualquer decisão sua!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Cảm ơn cháu đã luôn ở bên cạnh <Npc:Jason> trong suốt thời gian qua.<Page>Ta sẽ đến đây thường xuyên để thăm con trai của ta.<Page>Khung cảnh ở đây tuyệt hơn ta nghĩ đấy chứ!",
+      "en": "Thank you for always being there for <Npc:Jason> during this time.<Page>I will come here more often to visit him.<Page>The scenery here is more beautiful than I thought!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "<P>, merci d'avoir été là pour <Npc:Jason> tout ce temps.<Page>Je viendrai plus souvent lui rendre visite.<Page>Cette ville est encore plus belle que je ne l'imaginais !",
+      "pt": "Obrigado por sempre estar ao lado do <Npc:Jason> por todo esse tempo.<Page>Vou vir aqui mais vezes pra visitar ele.<Page>A paisagem aqui é mais bonita do que eu imaginava!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ta có mang theo một chút quà cho cháu đây.",
+      "en": "I brought a small gift for you.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'ai apporté un petit cadeau pour toi.",
+      "pt": "Eu trouxe um presentinho pra você.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

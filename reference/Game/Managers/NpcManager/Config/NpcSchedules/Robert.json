@@ -1,0 +1,283 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "town_hall",
+    "StartPosition": {
+        "X": 18,
+        "Y": 12
+    },
+    "StartDirection": "up",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "town_hall",
+            "Comment": "He will start working on his own table",
+            "Position": {
+                "X": 13,
+                "Y": 25
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1",
+            "MapId": "town_hall",
+            "Comment": "Robert family gathers for dinner",
+            "Position": {
+                "X": 13,
+                "Y": 14
+            },
+            "Direction": "left",
+            "Time": "17:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Sophie",
+                "Claire"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Robert & Sophie go to the town square for a walk",
+            "Position": {
+                "X": 53,
+                "Y": 58
+            },
+            "Direction": "down",
+            "Time": "19:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2_BadWeather",
+            "MapId": "town_hall",
+            "Comment": "Robert go to F1 to see the picture.",
+            "Position": {
+                "X": 23,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "19:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "town_hall",
+            "Comment": "Robert & Sophie go back to home",
+            "Position": {
+                "X": 16,
+                "Y": 17
+            },
+            "Direction": "up",
+            "Time": "21:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Robert & Sophie go to sit outside the clinic",
+            "Position": {
+                "X": 81,
+                "Y": 43
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_BadWeather",
+            "MapId": "clinic",
+            "Comment": "Robert & Sophie go to clinic for weekly checkup",
+            "Position": {
+                "X": 25,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "carpenter_shop",
+            "Comment": "Robert go to the Carpenter Shop to check for Cheng work.",
+            "Position": {
+                "X": 19,
+                "Y": 20
+            },
+            "Direction": "right",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Cheng"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "post_office",
+            "Comment": "Robert go to the Post Office to chat with Vicente.",
+            "Position": {
+                "X": 25,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "10:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Vicente"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "restaurant",
+            "Comment": "Robert go to the restaurant for lunch.",
+            "Position": {
+                "X": 21,
+                "Y": 24
+            },
+            "Direction": "right",
+            "Time": "12:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "sapling_shop",
+            "Comment": "Robert go to sapling shop to talk to Jack & Helen.",
+            "Position": {
+                "X": 29,
+                "Y": 23
+            },
+            "Direction": "down",
+            "Time": "14:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Robert go to outside livestock shop to look at animals.",
+            "Position": {
+                "X": 15,
+                "Y": 87
+            },
+            "Direction": "left",
+            "Time": "15:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5_BadWeather",
+            "MapId": "livestock_shop",
+            "Comment": "Robert go to livestock shop to talk to Veronica & Patrick.",
+            "Position": {
+                "X": 17,
+                "Y": 20
+            },
+            "Direction": "up",
+            "Time": "15:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "bar",
+            "Comment": "Robert go to bar for a drink.",
+            "Position": {
+                "X": 26,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "17:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_7",
+            "MapId": "town_hall",
+            "Comment": "Robert go back to home after drink.",
+            "Position": {
+                "X": 19,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "21:45",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        }
+    ]
+}

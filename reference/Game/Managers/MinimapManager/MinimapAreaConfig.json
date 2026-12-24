@@ -1,0 +1,383 @@
+[
+    {
+        "mapId": "town_center",
+        "name": "townEntrance",
+        "position": {
+            "x": 46,
+            "y": 180
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "pool",
+        "position": {
+            "x": 85,
+            "y": 175
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "postOffice",
+        "position": {
+            "x": 168,
+            "y": 200
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "roadToSummit",
+        "position": {
+            "x": 215,
+            "y": 175
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "roadToSummit",
+        "position": {
+            "x": 215,
+            "y": 175
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "carpenterShop",
+        "position": {
+            "x": 283,
+            "y": 213
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "powerplant",
+        "position": {
+            "x": 459,
+            "y": 186
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "blacksmith",
+        "position": {
+            "x": 573,
+            "y": 188
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "groceryShop",
+        "position": {
+            "x": 399,
+            "y": 328
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "groceryShop",
+        "position": {
+            "x": 399,
+            "y": 328
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "clinic",
+        "position": {
+            "x": 291,
+            "y": 303
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "townSquare",
+        "position": {
+            "x": 233,
+            "y": 351
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "townSouth",
+        "position": {
+            "x": 380,
+            "y": 455
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "lighthouse",
+        "position": {
+            "x": 216,
+            "y": 457
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "livestockShop",
+        "position": {
+            "x": 116,
+            "y": 414
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "noraHouse",
+        "position": {
+            "x": 29,
+            "y": 355
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "moonlightBar",
+        "position": {
+            "x": 123,
+            "y": 383
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "moonlightBar",
+        "position": {
+            "x": 123,
+            "y": 383
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "saplingShop",
+        "position": {
+            "x": 43,
+            "y": 254
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "restaurant",
+        "position": {
+            "x": 141,
+            "y": 296
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "westRoad",
+        "position": {
+            "x": 78,
+            "y": 303
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "eastRoadTop",
+        "position": {
+            "x": 528,
+            "y": 342
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "eastRoadBottom",
+        "position": {
+            "x": 567,
+            "y": 407
+        }
+    },
+    {
+        "mapId": "town_center",
+        "name": "beach",
+        "position": {
+            "x": 114,
+            "y": 566
+        }
+    },
+    {
+        "mapId": "player_farm",
+        "position": {
+            "x": 635,
+            "y": 362
+        }
+    },
+    {
+        "mapId": "town_northeast",
+        "position": {
+            "x": 712,
+            "y": 220
+        }
+    },
+    {
+        "mapId": "goddess_summit",
+        "position": {
+            "x": 111,
+            "y": 53
+        }
+    },
+    {
+        "mapId": "sapling_shop",
+        "position": {
+            "x": 46,
+            "y": 224
+        }
+    },
+    {
+        "mapId": "post_office",
+        "position": {
+            "x": 146,
+            "y": 149
+        }
+    },
+    {
+        "mapId": "carpenter_shop",
+        "position": {
+            "x": 245,
+            "y": 151
+        }
+    },
+    {
+        "mapId": "restaurant",
+        "position": {
+            "x": 162,
+            "y": 254
+        }
+    },
+    {
+        "mapId": "restaurant_f2",
+        "position": {
+            "x": 162,
+            "y": 254
+        }
+    },
+    {
+        "mapId": "town_hall",
+        "position": {
+            "x": 231,
+            "y": 238
+        }
+    },
+    {
+        "mapId": "exhibition_room",
+        "position": {
+            "x": 231,
+            "y": 238
+        }
+    },
+    {
+        "mapId": "clinic",
+        "position": {
+            "x": 294,
+            "y": 248
+        }
+    },
+    {
+        "mapId": "nora_house",
+        "position": {
+            "x": 44,
+            "y": 320
+        }
+    },
+    {
+        "mapId": "bar",
+        "position": {
+            "x": 135,
+            "y": 349
+        }
+    },
+    {
+        "mapId": "livestock_shop",
+        "position": {
+            "x": 65,
+            "y": 418
+        }
+    },
+    {
+        "mapId": "fishing_shop",
+        "position": {
+            "x": 173,
+            "y": 510
+        }
+    },
+    {
+        "mapId": "lighthouse",
+        "position": {
+            "x": 264,
+            "y": 474
+        }
+    },
+    {
+        "mapId": "grocery_store",
+        "position": {
+            "x": 412,
+            "y": 256
+        }
+    },
+    {
+        "mapId": "charles_family_house",
+        "position": {
+            "x": 386,
+            "y": 189
+        }
+    },
+    {
+        "mapId": "powerplant",
+        "position": {
+            "x": 645,
+            "y": 117
+        }
+    },
+    {
+        "mapId": "blacksmith_shop",
+        "position": {
+            "x": 583,
+            "y": 150
+        }
+    },
+    {
+        "mapId": "player_home",
+        "position": {
+            "x": 622,
+            "y": 323
+        }
+    },
+    {
+        "mapId": "basement",
+        "position": {
+            "x": 622,
+            "y": 323
+        }
+    },
+    {
+        "mapId": "secret_cave",
+        "position": {
+            "x": 468,
+            "y": 102
+        }
+    },
+    {
+        "mapId": "mine_top_floor",
+        "position": {
+            "x": 717,
+            "y": 118
+        }
+    },
+    {
+        "mapId": "dylan_ship",
+        "position": {
+            "x": 384,
+            "y": 514
+        }
+    },
+    {
+        "mapId": "forest",
+        "position": {
+            "x": 340,
+            "y": 99
+        }
+    },
+    {
+        "mapId": "forest_guardian_place",
+        "position": {
+            "x": 623,
+            "y": 15
+        }
+    }
+]

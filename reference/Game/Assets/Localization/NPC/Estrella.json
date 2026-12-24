@@ -1,0 +1,297 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Estrella",
+      "en": "Estrella",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Estrella",
+      "pt": "Estrella",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_Intro",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Xin chào! Tôi là <Npc:Estrella>!<Page>Tôi là người phụ trách cho cuộc thi nông sản ở hội chợ này!<Page>Hãy đến đây nếu bạn muốn tham gia cuộc thi nhé!",
+      "en": "Hello! I'm <Npc:Estrella>!<Page>I'm in charge of the produce contest at this fair!<Page>Stop by if you want to join in!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut ! Je suis <Npc:Estrella> !<Page>C'est moi qui organise le concours de récoltes !<Page>Passe me voir si tu veux participer !",
+      "pt": "Olá! Eu sou a <Npc:Estrella>!<Page>Sou a responsável pelo concurso de colheitas da feira!<Page>Fale comigo se quiser entrar no concurso!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_Rules",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Luật chơi rất đơn giản, bạn có thể mang đến cho tôi 3 loại nông sản bất kỳ mà bạn đã trồng được trong mùa này!<Page>Tôi sẽ chấm điểm dựa trên giá cả bán được của chúng!<Page>Nếu bạn chiếc thắng thị trấn của bạn sẽ nhận được thêm điểm danh tiếng!",
+      "en": "The rules are simple, you can bring me 3 random types of crops that you've grown this season!<Page>I'll judge them based on their selling price.<Page>If you win, your town will earn extra reputation points!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Les règles sont simples : apporte-moi 3 types de récoltes que tu as cultivées pendant la saison !<Page>Je leur attribuerai une note en fonction de leur prix de vente.<Page>Si tu gagnes, ta ville remportera des points de réputation en plus !",
+      "pt": "As regras são fáceis. É só me trazer 3 tipos de produtos da sua plantação que você colheu nesta estação!<Page>Vou julgar o que trouxer pelo preço de venda.<Page>Se você vencer, sua cidade ganhará pontos extras de reputação!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_Prompt",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn có muốn tham gia không?",
+      "en": "Do you want to join?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu veux participer au concours ?",
+      "pt": "Quer participar?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_Accept",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Tốt lắm!<Page>Hãy mang nông sản của bạn đến đặt ở một chiếc bàn trống ngoài cùng bên phải nhé!<Page>Khi nào xong thì hãy nói với tôi!",
+      "en": "Great!<Page>Please just set your crops on the empty table to the far right.<Page>Let me know once you're finished!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Parfait !<Page>Dépose tes récoltes sur la table vide tout à droite.<Page>Préviens-moi quand tu as terminé !",
+      "pt": "Ótimo!<Page>Por favor, coloque o que colheu das suas plantações na mesa vazia no canto direito.<Page>Me avise quando terminar!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_CanBeRated",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Tốt lắm, có vẻ như bạn đã sẵn sàng!<Page>Bạn có muốn bắt đầu cuộc thi không ngay bây giờ không?",
+      "en": "All set, I see!<Page>Shall we kick off the contest right away?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "On dirait que tout est prêt !<Page>On commence le concours ?",
+      "pt": "Parece que já está tudo arrumado!<Page>Vamos começar o concurso. Todos prontos?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_Decline",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn chưa có đủ nông sản để tham gia cuộc thi!<Page>Yêu cầu phải có ít nhất 3 loại nông sản mà bạn đã trồng trong mùa này!",
+      "en": "You don't have enough produce to enter the contest!<Page>You'll need at least three kinds of produce from this season to take part.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu n'as pas assez de récoltes pour participer !<Page>Il te faut au moins 3 types de récoltes de saison.",
+      "pt": "Você não tem o suficiente para participar do concurso!<Page>É preciso ter três tipos de colheitas desta estação para participar.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_AlreadyRated",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn đã tham gia cuộc thi này rồi!<Page>Hãy đợi đến mùa sau để có thể tham gia lại nhé!",
+      "en": "You've joined this contest already!<Page>Please wait until next season to take part again.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu as déjà participé à ce concours !<Page>Reviens la saison prochaine.",
+      "pt": "Você já participou deste concurso!<Page>Por favor, espere a próxima estação para entrar outra vez.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_ContestStarted",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Được rồi!<Page>Giờ tôi sẽ đi đánh giá qua từng loại nông sản của tất cả thí sinh tham dự!<Page>Hãy đợi một chút nhé!",
+      "en": "Alright!<Page>Now I'll go evaluate each type of produce from all the contestants.<Page>Please wait a moment!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Très bien !<Page>Je vais maintenant évaluer les récoltes de chaque participants.<Page>Patiente un instant !",
+      "pt": "Muito bem!<Page>Vou avaliar cada tipo de colheita de cada participante.<Page>Só um minuto!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_RateFinished",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Tôi đã đánh giá xong tất cả các nông sản!<Page>Và người chiến chiến thắng cuộc thi này là...<Page>",
+      "en": "The judging is done!<Page>And the winner of this contest is...<Page>",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est fini !<Page>Et le vainqueur de ce concours est...<Page>",
+      "pt": "A avaliação terminou!<Page>E quem ganhou o concurso foi...<Page>",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_Winner",
+    "lang": {
+      "vn": "{0}!<Page>Xin chúc mừng!<Page>{0} đã chiến thắng với điểm số là {1}!",
+      "en": "{0}!<Page>Congratulations!<Page>{0} won, with a score of {1}!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "{0} !<Page>Félicitations !<Page>{0} l'emporte avec un score de {1} !",
+      "pt": "{0}!<Page>Parabéns!<Page>{0} venceu, com uma pontuação de: {1}!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_RunnerUp",
+    "lang": {
+      "vn": "Theo sau là {0} với điểm số là {1}!<Page>Đứng thứ 3 là {2} với điểm số là {3}!<Page>Và cuối cùng là {4} với điểm số là {5}!",
+      "en": "In second place is {0} with a score of {1}!<Page>In third place is {2} with a score of {3}!<Page>And finally, {4} with a score of {5}!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "En deuxième place, {0} avec un score de {1} !<Page>En troisième place, {2} avec un score de {3} !<Page>Et enfin, {4} avec un score de {5} !",
+      "pt": "Em segundo lugar está {0}, com uma pontuação de: {1}!<Page>Em terceiro lugar está {2}, com uma pontuação de: {3}!<Page>E por último, {4}, com uma pontuação de: {5}!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairTent_ThanksForParticipating",
+    "lang": {
+      "vn": "Cảm ơn tất cả các bạn đã tham gia cuộc thi!<Page>Hãy trở lại vào mùa sau để có cơ hội giành chiến thắng nhé!<Page>Chúc bạn một ngày tốt lành!",
+      "en": "Thank you all for participating in the contest!<Page>Come back next season for another chance to win!<Page>Have a great day!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci à toutes et à tous d'avoir participé au concours !<Page>Revenez la saison prochaine pour retenter votre chance !<Page>Bonne journée !",
+      "pt": "Obrigado a todos por participarem do concurso!<Page>Voltem na próxima estação para uma nova chance de vencer!<Page>Tenham todos um ótimo dia!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairHaveReward",
+    "lang": {
+      "vn": "Đây là phần thưởng của bạn là {0} Tokens!<Page>Điểm danh tiếng của thị trấn bạn đã tăng thêm {1}!<Page>Lần tới hãy tham gia tiếp nhé!",
+      "en": "Here's your reward: {0} Tokens!<Page>Your town's reputation has increased by {1}!<Page>Join again next time!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Voici ta récompense: {0} jetons !<Page>La réputation de ta ville a augmenté de {1} !<Page>À la prochaine fois !",
+      "pt": "Aqui está sua recompensa: {0} fichas!<Page>A reputação da sua cidade aumentou em {1}!<Page>Participe de novo no próximo concurso!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "CropContestFairHaveNoReward",
+    "lang": {
+      "vn": "Rất tiếc bạn không giành được giải nào trong cuộc thi này!<Page>Hãy cố gắng hơn trong mùa sau nhé!<Page>Chúc bạn một ngày tốt lành!",
+      "en": "Unfortunately, you didn't win any prize in this contest.<Page>Try harder next season!<Page>Have a great day!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Malheureusement, tu n'as remporté aucun prix cette fois.<Page>Tu feras mieux la prochaine fois !<Page>Bonne journée !",
+      "pt": "Infelizmente, você não ganhou nenhum prêmio neste concurso.<Page>Tente se esforçar mais na próxima temporada!<Page>Tenham todos um ótimo dia!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Animal_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Thị trưởng <Npc:Robert> đã gửi thư để mời tôi đến tham gia cuộc thi này.<Page>Tôi rất vui vì có thể tham gia cùng mọi người ở đây!",
+      "en": "Mayor <Npc:Robert> sent me a letter inviting me to join this contest.<Page>I'm very happy to be here with everyone!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Le maire <Npc:Robert> m'a invitée à participer au concours cette année.<Page>Je suis ravie d'être ici avec tout le monde !",
+      "pt": "O prefeito <Npc:Robert> enviou uma carta me convidando para participar deste concurso.<Page>Estou muito feliz em estar aqui com todo mundo!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Thỉnh thoảng tôi đến đây để chữa lành tâm hồn.<Page>Không khí ở đây thật dễ chịu.<Page>Tôi rất thích nó.",
+      "en": "Sometimes I come here to heal my soul.<Page>The air feels so calm and soothing.<Page>I really like it here.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Je viens parfois ici pour me ressourcer.<Page>L'ambiance est paisible, ça me fait du bien.<Page>J'aime vraiment cet endroit.",
+      "pt": "Às vezes venho aqui acalmar minha mente.<Page>O ar aqui é tão calmo e suave.<Page>Eu gosto bastante deste lugar.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "À, tôi có mang một chút quà cho bạn đây!<Page>Xin hãy nhận lấy nó nhé!",
+      "en": "Oh, I brought a little gift for you!<Page>Please accept it!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Oh, j'ai un petit cadeau pour toi.<Page>Tiens, prends-le !",
+      "pt": "Ah, eu trouxe um presentinho para você!<Page>Por favor, aceite!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

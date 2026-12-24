@@ -1,0 +1,1301 @@
+{
+  "name": "NACHievement Loc",
+  "data": [
+    {
+      "key": "NACH_GOLD_1K",
+      "lang": {
+        "vn": "Khởi Đầu Thuận Lợi",
+        "en": "Good Start",
+        "sp": "Good start in spw",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Bon départ",
+        "pt": "Bom começo",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Kiếm được 1000G.",
+        "en": "Earn 1000G.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Gagne 1000G.",
+        "pt": "Ganhe 1000G.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_GOLD_10K",
+      "lang": {
+        "vn": "Tài Chính Ổn Định",
+        "en": "Financial Stability",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Stabilité financière",
+        "pt": "Estabilidade financeira",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Kiếm được 10,000G.",
+        "en": "Earn 10,000G.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Gagne 10000G.",
+        "pt": "Ganhe 10.000G.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_GOLD_100K",
+      "lang": {
+        "vn": "Trở Nên Giàu Có",
+        "en": "Becoming Rich",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Devenir riche",
+        "pt": "Ficando rico",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Kiếm được 100,000G.",
+        "en": "Earn 100,000G.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Gagne 100000G.",
+        "pt": "Ganhe 100.000G.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_GOLD_1M",
+      "lang": {
+        "vn": "Triệu Phú",
+        "en": "Millionaire",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Millionnaire",
+        "pt": "Milionário",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Kiếm được 1,000,000G. Bạn giàu to rồi!",
+        "en": "Earn 1,000,000G. You're rich now!",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Gagne 1000000G. Tu es riche maintenant !",
+        "pt": "Ganhe 1.000.000G. Agora você está rico!",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FARM_10",
+      "lang": {
+        "vn": "Nông Dân Tập Sự",
+        "en": "Beginner Farmer",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fermier débutant",
+        "pt": "Fazendeiro principiante",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu hoạch 10 loại cây trồng khác nhau.",
+        "en": "Harvest 10 different crops.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Récolte 10 cultures différentes.",
+        "pt": "Colha 10 plantas diferentes",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FARM_20",
+      "lang": {
+        "vn": "Nông Dân Trung Cấp",
+        "en": "Intermediate Farmer",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fermier intermédiaire",
+        "pt": "Fazendeiro intermediário",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu hoạch 20 loại cây trồng khác nhau.",
+        "en": "Harvest 20 different crops.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Récolte 20 cultures différentes.",
+        "pt": "Colha 20 plantas diferentes.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FARM_40",
+      "lang": {
+        "vn": "Nông Dân Cừ Khôi",
+        "en": "Talented Farmer",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fermier talentueux",
+        "pt": "Fazendeiro talentoso",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu hoạch 40 loại cây trồng khác nhau.",
+        "en": "Harvest 40 different crops.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Récolte 40 cultures différentes.",
+        "pt": "Colha 40 plantas diferentes",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FARM_ALL",
+      "lang": {
+        "vn": "Nông Dân Kinh Nghiệm",
+        "en": "Seasoned Farmer",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fermier chevronné",
+        "pt": "Fazendeiro sazonal",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu hoạch tất cả các loại cây trồng.",
+        "en": "Harvest all crop types.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Récolte toutes les cultures.",
+        "pt": "Colha todos os tipos de plantas.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FARM_LEGENDARY",
+      "lang": {
+        "vn": "Nông Dân Huyền Thoại",
+        "en": "Legendary Farmer",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Fermier légendaire",
+        "pt": "Fazendeiro lendário",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu hoạch được một loại cây trồng có chất lượng cao nhất.",
+        "en": "Harvest a crop of the highest quality.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Récolte une culture de qualité maximale.",
+        "pt": "Colha uma plantação da melhor qualidade possível.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FISH_10",
+      "lang": {
+        "vn": "Ngư Thủ Tập Sự",
+        "en": "Beginner Angler",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pêcheur débutant",
+        "pt": "Pescador novato",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bắt được 10 loài cá khác nhau.",
+        "en": "Catch 10 different water species.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Attrape 10 espèces aquatiques différentes.",
+        "pt": "Pesque 10 espécies aquáticas diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FISH_20",
+      "lang": {
+        "vn": "Ngư Thủ Nghiệp Dư",
+        "en": "Amateur Angler",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pêcheur amateur",
+        "pt": "Pescador amador",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bắt được 20 loài cá khác nhau.",
+        "en": "Catch 20 different water species.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Attrape 20 espèces aquatiques différentes.",
+        "pt": "Pesque 20 espécies aquáticas diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FISH_40",
+      "lang": {
+        "vn": "Ngư Thủ Cừ Khôi",
+        "en": "Talented Angler",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pêcheur talentueux",
+        "pt": "Pescador talentoso",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bắt được 40 loài cá khác nhau.",
+        "en": "Catch 40 different water species.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Attrape 40 espèces aquatiques différentes.",
+        "pt": "Pesque 40 espécies aquáticas diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FISH_ALL",
+      "lang": {
+        "vn": "Ngư Thủ Chuyên Nghiệp",
+        "en": "Certified Angler",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Pêcheur accompli",
+        "pt": "Pescador certificado",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bắt được tất cả các loài cá.",
+        "en": "Catch all water species.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Attrape toutes les espèces aquatiques.",
+        "pt": "Pesque todas as espécies aquáticas.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FORAGE_10",
+      "lang": {
+        "vn": "Thợ Hái Lượm Tập Sự",
+        "en": "Beginner Forager",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cueilleur débutant",
+        "pt": "Colecionador novato",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thập thập 10 vật phẩm khác nhau từ việc hái lượm.",
+        "en": "Collect 10 different items from foraging.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Collecte 10 objets différents dans la nature.",
+        "pt": "Colete 10 itens diferentes através da coleta.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FORAGE_20",
+      "lang": {
+        "vn": "Thợ Hái Lượm Nghiệp Dư",
+        "en": "Amateur Forager",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cueilleur amateur",
+        "pt": "Colecionador amador",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thập thập 20 vật phẩm khác nhau từ việc hái lượm.",
+        "en": "Collect 20 different items from foraging.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Collecte 20 objets différents dans la nature.",
+        "pt": "Colete 20 itens diferentes através da coleta.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FORAGE_30",
+      "lang": {
+        "vn": "Thợ Hái Lượm Cừ Khôi",
+        "en": "Talented Forager",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cueilleur talentueux",
+        "pt": "Colecionador talentoso",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thập thập 30 vật phẩm khác nhau từ việc hái lượm.",
+        "en": "Collect 30 different items from foraging.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Collecte 30 objets différents dans la nature.",
+        "pt": "Colete 30 itens diferentes através da coleta.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FORAGE_ALL",
+      "lang": {
+        "vn": "Thợ Hái Lượm Chuyên Nghiệp",
+        "en": "Master Of Foraging",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Maître de la cueillette",
+        "pt": "Mestre dos colecionadores",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập tất cả các vật phẩm từ việc hái lượm.",
+        "en": "Collect all items from foraging.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Collecte tous les objets de cueillette.",
+        "pt": "Colete todos os itens através da coleta.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_CRAFT_10",
+      "lang": {
+        "vn": "Thợ Thủ Công Tập Sự",
+        "en": "Beginner Crafter",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Artisan débutant",
+        "pt": "Artesão novato",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Chế tạo 10 vật phẩm khác nhau.",
+        "en": "Craft 10 different items.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Fabrique 10 objets différents.",
+        "pt": "Crie 10 itens diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_CRAFT_20",
+      "lang": {
+        "vn": "Thợ Thủ Công Nghiệp Dư",
+        "en": "Amateur Crafter",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Artisan amateur",
+        "pt": "Artesão amador",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Chế tạo 20 vật phẩm khác nhau.",
+        "en": "Craft 20 different items.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Fabrique 20 objets différents.",
+        "pt": "Crie 20 itens diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_CRAFT_40",
+      "lang": {
+        "vn": "Thợ Thủ Công Cừ Khôi",
+        "en": "Talented Crafter",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Artisan talentueux",
+        "pt": "Artesão talentoso",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Chế tạo 40 vật phẩm khác nhau.",
+        "en": "Craft 40 different items.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Fabrique 40 objets différents.",
+        "pt": "Crie 40 itens diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_CRAFT_ALL",
+      "lang": {
+        "vn": "Thợ Thủ Công Chuyên Nghiệp",
+        "en": "I Can Craft Everything!",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Je peux tout fabriquer !",
+        "pt": "Eu posso criar qualquer coisa!",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Chế tạo tất cả các vật phẩm.",
+        "en": "Craft all items.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Fabrique tous les objets.",
+        "pt": "Crie todos os itens.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FOUNTAIN_1K",
+      "lang": {
+        "vn": "Kẻ Tìm Kiếm May Mắn",
+        "en": "Lucky Finder",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Coup de chance",
+        "pt": "Caçador de sorte",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thả 1000G vào Đài Phun Nước.",
+        "en": "Throw 1000G into the Fountain.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Jette 1000G dans la fontaine.",
+        "pt": "Jogue 1000G na fonte.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_COOK_10",
+      "lang": {
+        "vn": "Đầu Bếp Tập Sự",
+        "en": "Beginner Cook",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cuisinier débutant",
+        "pt": "Cozinheiro novato",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Nấu 10 món ăn khác nhau.",
+        "en": "Cook 10 different dishes.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Cuis 10 plats différents.",
+        "pt": "Cozinhe 10 pratos diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_COOK_20",
+      "lang": {
+        "vn": "Đầu Bếp Nghiệp Dư",
+        "en": "Amateur Cook",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cuisinier amateur",
+        "pt": "Cozinheiro amador",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Nấu 20 món ăn khác nhau.",
+        "en": "Cook 20 different dishes.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Cuis 20 plats différents.",
+        "pt": "Cozinhe 20 pratos diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_COOK_40",
+      "lang": {
+        "vn": "Đầu Bếp Cừ Khôi",
+        "en": "Talented Cook",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Cuisinier talentueux",
+        "pt": "Cozinheiro talentoso",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Nấu 40 món ăn khác nhau.",
+        "en": "Cook 40 different dishes.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Cuis 40 plats différents.",
+        "pt": "Cozinhe 40 pratos diferentes.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_COOK_ALL",
+      "lang": {
+        "vn": "Vua Đầu Bếp",
+        "en": "Master Chef",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Maître cuisinier",
+        "pt": "Master Chef",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Nấu được tất cả các món ăn.",
+        "en": "Cook all dishes.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Cuis tous les plats.",
+        "pt": "Cozinhe todos os pratos.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_4SF_RACE",
+      "lang": {
+        "vn": "Giỏi Đặt Cược",
+        "en": "Good At Betting",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "As des paris",
+        "pt": "Apostador nato",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Cược đúng con đà điểu chiến thắng trong cuộc đua 2 lần liên tiếp.",
+        "en": "Bet on the winning ostrich 2 times in a row.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Parie sur l'autruche gagnante 2 fois d'affilée.",
+        "pt": "Aposte no avestruz vencedor 2 vezes seguidas.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_4SF_BELL",
+      "lang": {
+        "vn": "Người Rung Chuông",
+        "en": "The Bell Ringer",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le sonneur de cloche",
+        "pt": "O sineiro",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Rung chuông thành công 5 lần liên tiếp ở Hội Chợ Bốn Mùa.",
+        "en": "Ring the bell successfully 5 times in a row at the Four Seasons Fair.",
+        "sp": "New description for sp",
+        "jp": "New description for jp",
+        "cn": "New description for cn",
+        "fr": "Fais sonner la cloche avec succès 5 fois d'affilée à la Foire des Quatre Saisons.",
+        "pt": "Toque o sino com sucesso 5 vezes seguidas na Feira das Quatro Estações.",
+        "kr": "New description for kr",
+        "de": "New description for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_REACH_THE_BOTTOM",
+      "lang": {
+        "vn": "Đạt Đến Đáy",
+        "en": "Reach The Bottom",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Au fond de la mine",
+        "pt": "No fundo do poço",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã đạt đến được đáy của hầm mỏ.",
+        "en": "Reach the bottom of the mine.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Atteins le fond de la mine.",
+        "pt": "Chegue ao fundo da mina.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_EARTH_GUARDIAN_QUEST_COMPLETE",
+      "lang": {
+        "vn": "Hoàn Thành Cống Nạp Nông Sản",
+        "en": "Crop Offering Completion",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Offrandes au Gardien de la Terre",
+        "pt": "Conclusão da oferta da colheita",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã hoàn thành cống nạp nông sản cho Thần Đất.",
+        "en": "You have completed the crop offering for the Earth Guardian.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as apporté toutes les offrandes de cultures au Gardien de la Terre.",
+        "pt": "Você completou a oferta da colheita para o Guardião da Terra.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_FOREST_GUARDIAN_QUEST_COMPLETE",
+      "lang": {
+        "vn": "Giúp Đỡ Muôn Thú",
+        "en": "Helping the Forest Wildlife",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Protecteur de la forêt",
+        "pt": "Ajudando a vida selvagem",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã hoàn thành giúp đỡ muôn thú trong rừng.",
+        "en": "You have completed helping the forest wildlife.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as aidé les animaux de la forêt.",
+        "pt": "Você completou a ajuda à vida selvagem da floresta.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_SEA_GUARDIAN_QUEST_COMPLETE",
+      "lang": {
+        "vn": "Vượt Qua Thử Thách Của Thần Biển Cả",
+        "en": "Overcoming the Sea Guardian's Challenge",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Défi du Gardien de la Mer relevé",
+        "pt": "Superando o desafio do Guardião do Mar",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã hoàn thành vượt qua thử thách của Thần Biển Cả.",
+        "en": "You have completed overcoming the Sea Guardian's Challenge.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as relevé le défi du Gardien de la Mer.",
+        "pt": "Você concluiu a superação do desafio do Guardião do Mar.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_SKY_GUARDIAN_QUEST_COMPLETE",
+      "lang": {
+        "vn": "Giải Cứu Thần Bầu Trời",
+        "en": "Rescue the Sky Guardian",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Sauvetage du Gardien du Ciel",
+        "pt": "Resgate o Guardião do Céu",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã hoàn thành giải cứu Thần Bầu Trời.",
+        "en": "You have completed rescuing the Sky Guardian.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as sauvé le Gardien du Ciel.",
+        "pt": "Você concluiu o resgate do Guardião do Céu.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_RESTORE_THE_TOWN",
+      "lang": {
+        "vn": "Hoàn Thành Khôi Phục Thị Trấn",
+        "en": "Town Restoration Completion",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Renaissance d'Aurora",
+        "pt": "Conclusão da restauração da cidade",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã hoàn thành khôi phục thị trấn Aurora.",
+        "en": "You have completed the restoration of Aurora town.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as terminé la restauration de la ville d'Aurora.",
+        "pt": "Você concluiu a restauração da cidade Aurora.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_PARTTIME_JOB_MASTER",
+      "lang": {
+        "vn": "Bậc Thầy Công Việc Bán Thời Gian",
+        "en": "Part-Time Job Master",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Maître des petits boulots",
+        "pt": "Mestre do trabalho de meio período",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Đạt được Lv5 ở toàn bộ các công việc bán thời gian.",
+        "en": "You have reached Lv5 in all part-time jobs.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as atteint le Lv. 5 dans tous les petits boulots.",
+        "pt": "Você atingiu o Nv5 em todos os trabalhos de meio período.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_MASTER_OF_SKILLS",
+      "lang": {
+        "vn": "Bậc Thầy Kỹ Năng",
+        "en": "Master of Skills",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Maître des compétences",
+        "pt": "Mestre das habilidades",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Đạt được Lv5 ở toàn bộ các kỹ năng.",
+        "en": "You have reached Lv5 in all skills.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as atteint le Lv. 5 dans toutes les compétences.",
+        "pt": "Você atingiu o Nv5 em todas as habilidades.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_COMPLETE_100_REQUESTS",
+      "lang": {
+        "vn": "Hoàn Thành 100 Yêu Cầu",
+        "en": "Complete 100 Requests",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Cent requêtes au compteur",
+        "pt": "Conclua 100 pedidos",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã hoàn thành 100 yêu cầu.",
+        "en": "You have completed 100 requests.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as completé 100 requêtes.",
+        "pt": "Você concluiu 100 pedidos.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_LOVE_OF_YOUR_LIFE",
+      "lang": {
+        "vn": "Tình Yêu Của Cuộc Đời",
+        "en": "Love of Your Life",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "L'amour de ta vie",
+        "pt": "O amor da sua vida",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã tìm thấy tình yêu đích thực của mình.",
+        "en": "You have found the love of your life.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as trouvé l'amour de ta vie.",
+        "pt": "Você encontrou o amor da sua vida.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_GOT_THE_GOLDEN_EGG",
+      "lang": {
+        "vn": "Trứng Vàng!",
+        "en": "Golden Egg!",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Œuf d'or !",
+        "pt": "Ovo de ouro!",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã tìm thấy một quả trứng vàng!",
+        "en": "You have found the golden egg!",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as trouvé l'œuf d'or !",
+        "pt": "Você encontrou o ovo de ouro!",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_ANIMAL_5",
+      "lang": {
+        "vn": "Người Chăn Nuôi Mới",
+        "en": "Novice Rancher",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Éleveur novice",
+        "pt": "Cuidador novato",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập 5 loại sản phẩm từ động vật.",
+        "en": "Collect 5 types of animal products.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte 5 types de productions animales.",
+        "pt": "Colete 5 tipos de produtos de origem animal.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_ANIMAL_10",
+      "lang": {
+        "vn": "Người Chăn Nuôi Tập Sự",
+        "en": "Fledgling Rancher",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Éleveur en herbe",
+        "pt": "Cuidador principiante",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập 10 loại sản phẩm từ động vật.",
+        "en": "Collect 10 types of animal products.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte 10 types de productions animales.",
+        "pt": "Colete 10 tipos de produtos de origem animal.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_ANIMAL_20",
+      "lang": {
+        "vn": "Người Chăn Nuôi Học Việc",
+        "en": "Apprentice Rancher",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Apprenti éleveur",
+        "pt": "Cuidador aprendiz",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập 20 loại sản phẩm từ động vật.",
+        "en": "Collect 20 types of animal products.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte 20 types de productions animales.",
+        "pt": "Colete 20 tipos de produtos de origem animal.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_ANIMAL_ALL",
+      "lang": {
+        "vn": "Người Chăn Nuôi Thành Thạo",
+        "en": "Skilled Rancher",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Éleveur aguerri",
+        "pt": "Cuidador habilidoso",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập tất cả các loại sản phẩm từ động vật.",
+        "en": "Collect all types of animal products.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte tous les types de productions animales.",
+        "pt": "Colete todos os tipos de produtos de origem animal.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_MINE_5",
+      "lang": {
+        "vn": "Thợ Mỏ Mới",
+        "en": "Novice Miner",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Mineur novice",
+        "pt": "Minerador novato",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập 5 loại khoáng sản.",
+        "en": "Collect 5 types of minerals.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte 5 types de minéraux.",
+        "pt": "Colete 5 tipos de minerais.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_MINE_10",
+      "lang": {
+        "vn": "Thợ Mỏ Tập Sự",
+        "en": "Fledgling Miner",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Mineur en herbe",
+        "pt": "Minerador principiante",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập 10 loại khoáng sản.",
+        "en": "Collect 10 types of minerals.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte 10 types de minéraux.",
+        "pt": "Colete 10 tipos de minerais.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_MINE_20",
+      "lang": {
+        "vn": "Thợ Mỏ Học Việc",
+        "en": "Apprentice Miner",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Apprenti mineur",
+        "pt": "Minerador aprendiz",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập 20 loại khoáng sản.",
+        "en": "Collect 20 types of minerals.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte 20 types de minéraux.",
+        "pt": "Colete 20 tipos de minerais.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_MINE_ALL",
+      "lang": {
+        "vn": "Thợ Mỏ Thành Thạo",
+        "en": "Skilled Miner",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Mineur chevronné",
+        "pt": "Minerador habilidoso",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Thu thập tất cả các loại khoáng sản.",
+        "en": "Collect all types of minerals.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Collecte tous les types de minéraux.",
+        "pt": "Colete todos os tipos de minerais.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "NACH_QUALITY_SHRINES",
+      "lang": {
+        "vn": "Kẻ Thờ Phụng",
+        "en": "Shrine Worshipper",
+        "sp": "Localization missing for sp",
+        "jp": "Localization missing for jp",
+        "cn": "Localization missing for cn",
+        "fr": "Dévot des sanctuaires",
+        "pt": "Devoto do santuário",
+        "kr": "Localization missing for kr",
+        "de": "Localization missing for de",
+        "ru": "Localization missing for ru"
+      },
+      "description": {
+        "vn": "Bạn đã nâng cấp tất cả các đền thờ lên cấp độ cao nhất.",
+        "en": "You have upgraded all quality shrines to the highest level.",
+        "sp": "Description missing for sp",
+        "jp": "Description missing for jp",
+        "cn": "Description missing for cn",
+        "fr": "Tu as amélioré tous les sanctuaires de qualité au niveau maximal.",
+        "pt": "Você melhorou todos os santuários de qualidade para o nível mais alto.",
+        "kr": "Description missing for kr",
+        "de": "Description missing for de",
+        "ru": "Localization missing for ru"
+      }
+    }
+  ]
+}

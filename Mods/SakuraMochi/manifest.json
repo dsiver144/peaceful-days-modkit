@@ -1,0 +1,8 @@
+{
+  "Id": "example.sakuramochi",
+  "Name": "Sakura Mochi",
+  "Version": "1.0.0",
+  "Author": "Peaceful Days Mod Kit",
+  "Description": "Example of a mod without code: a new dish with its recipe, icon and a place in the grocery shop.",
+  "RequiredGameVersion": "1.0.40"
+}

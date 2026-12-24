@@ -1,0 +1,86 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Thần Rừng",
+      "en": "Forest Guardian",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Gardien de la Forêt",
+      "pt": "Guardião da Floresta",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step11",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Người này thật sự là một người tốt!<Page>Tât cả các muôn thú trong rừng của em đều yêu quý người này!<Page>Người này sẵn sàng giúp đỡ tất cả những ai cần sự giúp đỡ!<Page>Họ đã hoàn toàn lấy được lòng tin của em!",
+      "en": "This person is truly a good person!<Page>All the forest creatures love them!<Page>They'll gladly help anyone who needs it!<Page>They've completely earned my trust!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<P> est vraiment quelqu'un de bien !<Page>Toutes les créatures de la forêt l'adorent !<Page><Pro:Il,elle> aide volontiers quiconque en a besoin !<Page>Je lui accorde toute ma confiance !",
+      "pt": "Este humano é diferente, é realmente uma boa pessoa!<Page>Todas as criaturas da floresta o amam!<Page>Elas terão prazer em ajudar quem precisar!<Page>Ele ganhou completamente a minha confiança!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step19",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Đúng vậy!<Page>Thật vui khi được gặp lại mọi người sau bao năm!<Page>Hãy cùng nhau sống một cuộc sống bình yên nhé mọi người!",
+      "en": "That's right!<Page>It's great to see everyone again after so many years!<Page>Let's live a peaceful life together, everyone!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je suis heureux de tous vous revoir après tant d'années !<Page>Vivons en paix, tous ensemble !",
+      "pt": "Está certo!<Page>É ótimo ver todos novamente depois de tantos anos!<Page>Todos teremos dias de paz, juntos!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpMainDoorCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Sức mạnh của anh trai của chúng ta là mạnh nhất nên sẽ cần rất nhiều sức mạnh để phá vỡ phong ấn này.<Page>Ta e rằng sau khi sử dụng hết sức mạnh của mình, ngươi sẽ phải tự lực trong cuộc hành trình còn lại của mình.",
+      "en": "Our brother's power is the strongest, so it will take a tremendous amount of strength to break this seal.<Page>I fear that once I've expended all my power, you'll have to rely on yourself for the rest of your journey.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Le pouvoir de notre frère est sans limite, il faudra une force colossale pour briser ce sceau.<Page>J'ai peur qu'une fois mes pouvoirs épuisés, tu doives compter sur toi-même pour la suite du voyage.",
+      "pt": "O poder do nosso irmão é o mais forte, então será necessária uma tremenda quantidade de força para quebrar esse selo.<Page>Temo que, agora que usei todo o meu poder, você terá de seguir por conta própria.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpMainDoorCutscene_Step4",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Chúc ngươi may mắn trên hành trình còn lại!",
+      "en": "Good luck on the rest of your journey!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonne chance pour la suite de ton voyage !",
+      "pt": "Boa sorte no resto da sua jornada!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

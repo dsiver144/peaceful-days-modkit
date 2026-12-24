@@ -1,0 +1,11 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "town_northeast",
+    "StartPosition": {
+        "X": 62,
+        "Y": 10
+    },
+    "StartDirection": "down",
+    "Schedules": [
+    ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "fishId": "Sturgeon",
+    "spr": "lake",
+    "aut": "lake",
+    "size": [
+      120,
+      120
+    ],
+    "difficulty": 10,
+    "time": "any",
+    "weather": "any",
+    "rate": 10,
+    "isLegendary": true,
+    "isObject": false,
+    "rare": false,
+    "canCaughtByFishTrap": false,
+    "fishTrapOnly": false,
+    "worth": 10000,
+    "description": "Cần bật flag để có thể bắt được cá này.",
+    "flag": "item_obtained_MasterFishingRod"
+  },
+  {
+    "fishId": "AlligatorGar",
+    "spr": "river",
+    "sum": "river",
+    "aut": "river",
+    "win": "river",
+    "size": [
+      96,
+      96
+    ],
+    "difficulty": 10,
+    "time": "Night",
+    "weather": "any",
+    "rate": 10,
+    "isLegendary": true,
+    "isObject": false,
+    "rare": false,
+    "canCaughtByFishTrap": false,
+    "fishTrapOnly": false,
+    "worth": 10000,
+    "description": "Cần bật flag để có thể bắt được cá này.",
+    "flag": "item_obtained_MasterFishingRod"
+  },
+  {
+    "fishId": "KingCrab",
+    "win": "ocean",
+    "size": [
+      100,
+      100
+    ],
+    "difficulty": 10,
+    "time": "any",
+    "weather": "any",
+    "rate": 10,
+    "isLegendary": true,
+    "isObject": false,
+    "rare": false,
+    "canCaughtByFishTrap": false,
+    "fishTrapOnly": false,
+    "worth": 10000,
+    "description": "Cần bật flag để có thể bắt được cá này.",
+    "flag": "item_obtained_MasterFishingRod"
+  },
+  {
+    "fishId": "ShipInABottle",
+    "spr": "beach",
+    "sum": "beach",
+    "aut": "beach",
+    "win": "beach",
+    "size": [
+      0,
+      0
+    ],
+    "difficulty": 10,
+    "time": "any",
+    "weather": "any",
+    "rate": 5,
+    "isLegendary": false,
+    "isObject": true,
+    "rare": true,
+    "canCaughtByFishTrap": false,
+    "fishTrapOnly": false,
+    "worth": 10000,
+    "description": "Một chiếc chai thuỷ tinh có chứa 1 chiếc thuyền ở trong đó."
+  },
+  {
+    "fishId": "RustyKey",
+    "spr": "waterfall",
+    "sum": "waterfall",
+    "aut": "waterfall",
+    "win": "waterfall",
+    "size": [
+      1,
+      1
+    ],
+    "difficulty": 5,
+    "time": "any",
+    "weather": "any",
+    "rate": 5,
+    "isLegendary": false,
+    "isObject": true,
+    "rare": true,
+    "canCaughtByFishTrap": false,
+    "fishTrapOnly": false,
+    "worth": 10000,
+    "description": "Một chiếc chìa khoá cũ kỹ"
+  },
+  {
+    "fishId": "LifePreserver",
+    "spr": "beach",
+    "sum": "beach",
+    "aut": "beach",
+    "win": "beach",
+    "size": [
+      1,
+      1
+    ],
+    "difficulty": 5,
+    "time": "any",
+    "weather": "any",
+    "rate": 5,
+    "isLegendary": false,
+    "isObject": true,
+    "rare": true,
+    "canCaughtByFishTrap": false,
+    "fishTrapOnly": false,
+    "worth": 10000,
+    "description": "Một chiếc phao cứu sinh cũ"
+  }
+]

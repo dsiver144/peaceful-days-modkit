@@ -1,0 +1,137 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Thần Bảo Hộ Bầu Trời",
+      "en": "Sky Guardian",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Gardien du Ciel",
+      "pt": "Guardião do Céu",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step4",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "...<Page>Con thật sự tưởng mẹ đã...",
+      "en": "...<Page>I really thought you were...",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Je pensais vraiment que tu étais mo.....",
+      "pt": "...<Page>Realmente pensei que você fosse...",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step7",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "...<Page>Con thật sự không thể nào tin tưởng con người được nữa rồi...<Page>Họ đã làm những điều tồi tệ với chúng ta!<Page>Họ sẽ phải trả giá cho những gì họ đã làm!",
+      "en": "...<Page>I really can't trust humans anymore...<Page>They've done terrible things to us!<Page>They must pay for what they have done!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Je ne peux plus faire confiance aux humains...<Page>Ils nous ont fait des choses terribles !<Page>Ils doivent payer pour leurs crimes !",
+      "pt": "...<Page>Não consigo mais confiar nos humanos...<Page>Eles fizeram coisas terríveis conosco!<Page>Eles precisam pagar pelo que fizeram!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step9",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "...<Page>Con người ai cũng như nhau cả thôi, họ chỉ biết đến lợi ích của bản thân!",
+      "en": "...<Page>Humans are all the same, they only care about their own interests!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Les humains sont tous pareils, ils ne pensent qu'à leurs propres intérêts !",
+      "pt": "...<Page>Os humanos são todos iguais, só pensam no próprio interesse!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step14",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "...<Page>Nếu mà các người anh em của ta đều có thể tin tưởng con người, thì ta cũng nên thử tin tưởng con người thêm một lần nữa...",
+      "en": "...<Page>If my brothers can place their trust in humans, then perhaps... I should try to believe in them once more too.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Si mes frères peuvent accorder leur confiance aux humains, alors peut-être que... je devrais essayer de pardonner et leur redonner une chance.",
+      "pt": "...<Page>Se meus irmãos conseguem confiar nos humanos, então talvez... talvez eu devesse tentar acreditar neles outra vez também.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step16",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "...<Page>Ta có thể tin tưởng ngươi được chứ?",
+      "en": "...<Page>Can I trust you?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Je peux vraiment te faire confiance ?",
+      "pt": "...<Page>Posso confiar em você?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step17",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "...<Page>Tốt lắm!<Page>Vì tất cả các anh em của ta, vì mẹ của ta.<Page>Ta sẽ tin tưởng ngươi!<Page>Ta hi vọng rằng ngươi sẽ không làm ta thất vọng!",
+      "en": "...<Page>Good!<Page>For all my brothers and for my mother.<Page>I will trust you!<Page>I hope you won't disappoint me!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "...<Page>Bien !<Page>Au nom de mes frères et en la mémoire de ma mère....<Page>...Je vais te donner une chance.<Page>Ne me déçois pas !",
+      "pt": "...<Page>Que bom!<Page>Pelos meus irmãos e pela minha mãe.<Page>Confiarei em você!<Page>Não me decepcione!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RadiantCorpSkyGuardianReachCutscene_Step21",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Được rồi, đến lúc chúng ta phải rời đi rồi.<Page>Tạm biệt nhé, <P>!<Page>Hãy sống thật tốt nhé!",
+      "en": "Alright, it's time for us to leave.<Page>Goodbye, <P>!<Page>Live well!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Très bien, il est temps pour nous de partir.<Page>Adieu, <P> !<Page>Je te souhaite une longue et heureuse vie !",
+      "pt": "Certo, está na hora de irmos.<Page>Adeus, <P>!<Page>Tenha uma boa vida!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

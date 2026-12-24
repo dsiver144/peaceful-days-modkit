@@ -1,0 +1,60 @@
+{
+    "toolAnimations": {
+        "Hoe": {
+            "animation": "use_tool1",
+            "chargeAnimation": "charge_tool1"
+        },
+        "Axe": {
+            "animation": "use_tool1",
+            "chargeAnimation": "charge_tool1"
+        },
+        "Hammer": {
+            "animation": "use_tool1",
+            "chargeAnimation": "charge_tool1"
+        },
+        "Sickle": {
+            "animation": "use_tool1",
+            "chargeAnimation": "charge_tool1"
+        },
+        "SeedPack": {
+            "animation": "use_tool2",
+            "chargeAnimation": "charge_tool2"
+        },
+        "Sapling": {
+            "animation": "use_tool2",
+            "chargeAnimation": "charge_tool2"
+        },
+        "Fertilizer":
+        {
+            "animation": "use_tool2",
+            "chargeAnimation": "charge_tool2"
+        },
+        "SpeedGrower":
+        {
+            "animation": "use_tool2",
+            "chargeAnimation": "charge_tool2"
+        },
+        "WateringCan": {
+            "animation": "use_tool2",
+            "chargeAnimation": "charge_tool2"
+        },
+        "FishingRod": {
+            "animation": "use_fishing_rod_start",
+            "chargeAnimation": "charge_fishing_rod",
+            "alertAnimation": "use_fishing_rod_alert",
+            "endAnimation": "use_fishing_rod_end"
+        },
+        "Brush": {
+            "animation": "use_brush"
+        },
+        "HappyFlute": {
+            "animation": "use_happy_flute"
+        },
+        "Milker": {
+            "animation": "use_milker"
+        },
+        "Shears": {
+            "animation": "use_shears"
+        }
+    }
+}

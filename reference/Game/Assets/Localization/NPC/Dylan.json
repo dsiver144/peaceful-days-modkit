@@ -1,0 +1,985 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Dylan",
+      "en": "Dylan",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Dylan",
+      "pt": "Dylan",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Description",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Dylan là một ngư dân tài năng, ông có một chiếc tàu cá lớn. Ông thích sống một cuộc sống tự do tự tại trên biển cả. Ông rất ít khi về đất liền, cứ sống trên tàu và đi khắp nơi là niềm vui của ông ấy.",
+      "en": "Dylan's a talented fisherman with a big boat. He loves the freedom of life on the ocean, rarely setting foot on land. He rarely comes back to land and sailing from place to place on his boat is his greatest joy.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Dylan est un pêcheur de renom.\nToujours sur son grand bateau, il aime la sensation de liberté que lui procure l'océan et met rarement le pied à terre.\nAutrefois, naviguer d'un port à l'autre faisait son bonheur, mais aujourd'hui il aspire surtout à vivre une petite vie paisible à Aurora.",
+      "pt": "Dylan é um pescador talentoso com um barco grande. Ele adora a liberdade do mar e raramente volta à cidade. Navegar pelos mares de um lugar para outro em seu barco é sua maior alegria.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Intro",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào <Pro:chàng trai,cô gái>! Ta là <Npc:Dylan>. Ta nghe bảo rằng cháu là người đã sửa ngọn hải đăng phải không?<Page><Emo:Happy>Ta rất cảm ơn vì cháu đã sửa nó, nhờ đó mà ta có thể trở về nhà an toàn.<Page>Ta đã ở trên biển khá lâu rồi, giờ chỉ muốn sống một cuộc sống bình yên ở đây thôi!",
+      "en": "Hello <Pro:lad,lady>! I am <Npc:Dylan>. So you're the one who fixed the lighthouse?<Page><Emo:Happy>Thank you very much for fixing it, I can make it back home safely now.<Page>After so many years on the sea, all I want now is a quiet, peaceful life here.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut jeune <Pro:homme,fille> ! Je suis <Npc:Dylan>. C'est toi qui as réparé le phare ?<Page><Emo:Happy>Merci beaucoup ! Grâce à toi, j'ai enfin pu rentrer chez moi en toute sécurité.<Page>J4ai passé des années en mer... Maintenant je veux juste vivre tranquillement ma petite vie ici.",
+      "pt": "Olá, garot<Pro:o,a>! Eu sou o <Npc:Dylan>. Então foi você quem consertou o farol?<Page><Emo:Happy>Muito obrigado por consertar. Agora posso voltar para casa em segurança.<Page>Depois de tantos anos seguindo ondas e ventos, tudo que desejo agora é uma vida tranquila aqui.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "FourSeasonsFair_Greeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Chào <Pro:chàng trai,cô gái>!<Page>Cháu có tham gia cuộc thi nông sản không?",
+      "en": "Hello <Pro:lad,lady>!<Page>Are you joining the produce contest?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut jeune <Pro:homme,fille> !<Page>Tu participes au concours ?",
+      "pt": "Olá, garot<Pro:o,a>!<Page>Vai participar no concurso de plantações?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "GuardianQuest_FindingWayToTheIsland_Obj0",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Cháu bảo sao?<Page>Cháu muốn tìm cách đến với một hòn đảo trên biển à?<Page><Emo:Normal>Bình thường thì ta sẽ sử dụng chiếc thuyền của mình để chở cháu đến đó, nhưng mà giờ ta đã hứa với bản thân rằng sẽ không rời khỏi hòn đảo này nữa.<Page>Nhưng mà ta vẫn có cách để giúp cháu.<Page>Ta có một chiếc thuyền cũ, nếu có thể sửa lại nó thì ta sẽ cho cháu mượn nó để ra khơi.<Page>Cháu có thể giúp ta tìm kiếm những vật liệu cần thiết để sửa nó không?<Page>Hãy đem chúng tới đây cho ta nhé!",
+      "en": "What did you say?<Page>You're looking for a way to reach an island, huh?<Page><Emo:Normal>I'd usually take you myself, but I've sworn not to leave this place anymore.<Page>Still, I can help you.<Page>I have an old boat, if you can help repair it, I'll let you borrow it to set sail.<Page>Think you can find the materials to fix it up?<Page>Bring them back to me once you do!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Qu'est-ce que tu dis ?<Page>Tu cherches le moyen d'atteindre une île, hein ?<Page><Emo:Normal>En temps normal, je t'y emmènerais, mais j'ai juré de ne plus prendre la mer.<Page>Mais je peux peut-être t'aider...<Page>J'ai un vieux bateau, si tu m'aides à le réparer, je te le prêterai.<Page>Tu penses pouvoir trouver les matériaux pour le retaper ?<Page>Ramène-les-moi quand tu les auras.",
+      "pt": "O que você disse?<Page>Quer uma forma de alcançar uma ilha, é isso?<Page><Emo:Normal>Eu mesmo levaria você, mas fiz um juramento — minhas velas não tocam mais o horizonte.<Page>Mas, eu ainda posso te ajudar.<Page>Tenho um barco velho. Se me ajudar a arrumar ele, você pode usá-lo para navegar.<Page>Acha que pode encontrar os materiais certos para o reparo?<Page>Quando conseguir, volte e me entregue eles!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "GuardianQuest_FindingWayToTheIsland_Obj1",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ồ, chỗ nguyên liệu này trông có vẻ ổn đấy!<Page>Ta sẽ bắt đầu công việc sửa chiếc thuyền ngay bây giờ.<Page>Sẽ mất vài ngày đấy!<Page>Ta sẽ báo cho cháu khi nào xong nhé!",
+      "en": "Oh, these materials look good!<Page>I'll get the work started right away.<Page>It'll take a few days!<Page>I'll let you know when it's ready!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Oh, tu as trouvé tous les matériaux !<Page>Je m'y mets tout de suite.<Page>Ça va me prendre quelques jours !<Page>Je te dirai quand j'ai terminé.",
+      "pt": "Ah, esses materiais estão ótimos!<Page>Vou começar a trabalhar agora mesmo.<Page>Isso vai levar uns dias!<Page>Eu digo quando ficar pronto!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "DylanBoatFixedCutscene_Step0",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào <Pro:chàng trai,cô gái>!<Page>Chiếc thuyền mà cháu cần đã được sửa xong rồi!<Page>Cháu hãy tiến đến đây để xem nó tuyệt vời như thế nào nhé!",
+      "en": "Hello <Pro:lad,lady>!<Page>Your boat's ready!<Page>Come take a look!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut jeune <Pro:homme,fille> !<Page>Le bateau est réparé !<Page>Viens voir !",
+      "pt": "Olá, garot<Pro:o,a>!<Page>Seu barco ficou pronto!<Page>Venha dar uma olhada!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "DylanBoatFixedCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ta cho phép cháu sử dụng chiếc thuyền này mãi mãi, cháu hãy nhớ trân trọng nó nhé!<Page>Đặc biệt hãy chú ý rằng cháu sẽ không ra khơi khi trời có bão!",
+      "en": "This boat is yours to use from now on, just take good care of it!<Page>And most importantly, never set sail during a storm!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ce bateau est le tien maintenant, prends-en grand soin !<Page>Et surtout, ne prends jamais la mer pendant une tempête.",
+      "pt": "Agora esse barco é seu para usar. Cuide dele direitinho!<Page>E o mais importante: Jamais desafie o mar durante uma tempestade. Ele sempre vence!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "DylanBoatFixedCutscene_Step2",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Được rồi, ta có việc phải đi đây!<Page>Cháu hãy thử sử dụng nó nhé!",
+      "en": "Alright, I have to go now!<Page>Give it a go!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bon, je dois y aller maintenant !<Page>À toi de jouer.",
+      "pt": "Então, tenho que ir agora!<Page>Vai lá, experimente como é navegar!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_AlreadyGifted",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Cảm ơn đã tặng quà cho ông già này, nhưng ta đã nhận quà hôm nay rồi mà!",
+      "en": "Thank you for the gift, but I've already received one today!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci pour le cadeau, mais tu m'en as déjà fait un aujourd'hui.",
+      "pt": "Obrigado, mas já recebi um presente seu hoje!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Love",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Có vẻ như cháu rất hiểu ông già này nhỉ? Đây là thứ mà ta thích nhất luôn đó!",
+      "en": "It seems like you understand this old man very well? This is my favorite thing!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "On dirait que tu connais bien le vieux loup de mer que je suis, hein ? C'est ce que je préfère !",
+      "pt": "Passei anos achando que só o mar lembrava meu nome. Desse jeito vou querer ficar mais tempo em terra firme, viu? Como você conhece meus gostos? Acho que o mar contou pra você!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Like",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Cháu chu đáo quá, ta thích món quà này lắm!",
+      "en": "How thoughtful your are! I really like this gift!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Comme tu es <Pro:attentionné,attentionnée> ! Ce cadeau me plaît vraiment beaucoup.",
+      "pt": "Que consideração a sua! Gostei bastante!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Neutral",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ta thích món quà này, cảm ơn cháu!",
+      "en": "I really like this gift, thank you!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci !",
+      "pt": "Eu gostei do presente, obrigado!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Dislike",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Ta không thích món quà này lắm đâu, <Pro:chàng trai,cô gái> à.",
+      "en": "I don't really like this gift, <Pro:lad,lady>.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Je n'aime pas trop ça, jeune <Pro:homme,fille>.",
+      "pt": "Eu acho que… isso não combina muito comigo… mas fico feliz que pensou em mim, garot<Pro:o,a>.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_Hate",
+    "dailyDialogue": false,
+    "emotion": "Sad",
+    "lang": {
+      "vn": "Xin lỗi nhưng ta không thích món quà này lắm, <Pro:chàng trai,cô gái> à.",
+      "en": "Sorry, but I don't really like this gift, <Pro:lad,lady>.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Désolé, mais je n'aime vraiment pas ça, jeune <Pro:homme,fille>.",
+      "pt": "Prefiro dizer logo: não gostei. Se eu levar isso pro barco, jogo no mar na primeira onda. Mas valeu a intenção, garot<Pro:o,a>.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OnGifted_FlowerFestival",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Cảm ơn cháu đã tặng hoa cho ông già này!",
+      "en": "Thank you for the flowers",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Merci pour les fleurs.",
+      "pt": "Essas cores… me lembram o sol nascendo no mar. Obrigado pelas flores, de verdade.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Flower_Festival_Mes",
+    "dailyDialogue": true,
+    "conditions": [
+      "Festival:FlowerFestival",
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello"
+    ],
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 10,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Lênh đênh trên biển cả mãi ta hiếm có khi được tham gia vào các lễ hội như thế này.<Page>Ta rất vui khi được là một phần của lễ hội này!",
+      "en": "I've spent so much of my life out at sea that I hardly ever get to enjoy festivals.<Page>That's why I'm so glad to be here today!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'ai passé tant d'années au large que je n'ai jamais vraiment pu profiter des festivals.<Page>Je suis bien content d'être ici aujourd'hui.",
+      "pt": "Passei tanto da minha vida no mar que quase não aproveito festivais.<Page>Por isso estou tão feliz de estar aqui hoje!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Animal_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta hi vọng người trong thị trấn chúng ta sẽ chiến thắng cuộc thi này!",
+      "en": "I'm really rooting for our town to win the contest!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'espère de tout cœur que notre ville va remporter le concours !",
+      "pt": "Estou torcendo muito pra nossa cidade vencer o concurso!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "HarvestDay_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta đã ăn quá nhiều hải sản rồi, đã đến lúc phải ăn các món ăn trên đất liền thôi!",
+      "en": "I've eaten too much seafood already... now it's time to enjoy some dishes from the land!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'ai mangé assez de fruits de mer pour toute une vie... il est temps pour moi de savourer les plats de la terre ferme !",
+      "pt": "Já comi muito peixe e marisco... agora quero as deliciosas comidas da terra!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "SnowDay_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Mặc dù hôm nay khá lạnh nhưng mà cũng không thể sánh bằng cái lạnh của biển cả được!",
+      "en": "Even though it's quite cold today, it's nothing compared to the chill of the sea!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Il fait froid aujourd'hui, mais ce n'est rien comparé au vent du large !",
+      "pt": "Está frio hoje, mas nada comparado ao gelo do mar!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "ChristmasDay_Festival_Mes",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ta hi vọng có thể kiếm được quà hôm nay, mắt của ta đã yếu đi nhiều rồi nên có lẻ tìm được một hoặc hai món quà là tốt lắm rồi!",
+      "en": "Hopefully, I can find some gifts today. My eyesight has grown weak, so even one or two would be good enough for me.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "Avec un peu de chance, je réussirai à trouver quelques cadeaux.<Page>Ma vue baisse... mais si j'arrive à en trouver ne serait-ce qu'un ou deux, je serais content.",
+      "pt": "Tomara que eu ache alguns presentes hoje. Minha visão está fraca, então achar só um ou dois seria o suficiente para mim.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_GiveItem",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Đến để chuyển cho ta món đồ mà ta đã yêu cầu à? Cảm ơn cháu nhiều lắm, <Pro:chàng trai,cô gái>!",
+      "en": "Oh, you brought me the item I asked for? Thank you so much, <Pro:lad,lady>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu m'as apporté ce que j'avais demandé ? Merci beaucoup, jeune <Pro:homme,fille> !",
+      "pt": "Ah, trouxe aquilo que pedi? Muito obrigado, garot<Pro:o,a>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverGift_Requester",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Đến để giao món quà này giúp ta à? Cảm ơn cháu nhiều lắm, <Pro:chàng trai,cô gái>! Hãy giao nó đến cho <Npc:{0}> nhé!",
+      "en": "Oh, you brought me the item I asked for? Thank you so much, <Pro:lad,lady>! Please deliver it to <Npc:{0}>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu peux le apporter ce cadeau à <Npc:{0}> s'il te plaît ?",
+      "pt": "Ah, trouxe aquilo que pedi? Muito obrigado, garot<Pro:o,a>! <Npc:{0}> é a pessoa que deve receber o presente!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverGift_Receiver",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Có người gửi quà cho ông già này à? Cảm ơn cháu nhiều lắm, <Pro:chàng trai,cô gái>!",
+      "en": "Someone sent a gift for this old man? Thank you so much, <Pro:lad,lady>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "<Npc:{0}> a fait un cadeau au vieux bonhomme que je suis ? Merci de me l'avoir apporté !",
+      "pt": "Isso é mesmo pra mim? É bom… sentir que o povo da terra firme ainda lembra do velho que vive nas ondas. Muito obrigado, garot<Pro:o,a>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverItem_Receiver",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Có người gửi món đồ này cho ông già này à? Cảm ơn cháu nhiều lắm, <Pro:chàng trai,cô gái>!",
+      "en": "Did someone send this gift for this old man? Thank you so much, <Pro:lad,lady>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est de la part de <Npc:{0}> ? Merci infiniment, jeune <Pro:homme,fille> !",
+      "pt": "Isso é mesmo pra mim? É bom… sentir que o povo da terra firme ainda lembra do velho que vive nas ondas. Muito obrigado, garot<Pro:o,a>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_DeliverItem_Requester",
+    "dailyDialogue": false,
+    "emotion": "Wow",
+    "lang": {
+      "vn": "Cháu đã chuyển món đồ mà ta yêu cầu đến với <Npc:{0}> rồi à?<Page>Cảm ơn cháu nhiều lắm, <Pro:chàng trai,cô gái>!",
+      "en": "Did you deliver the item I asked for to <Npc:{0}>?<Page>Thank you so much!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu as livré ce que je t'avais demandé à <Npc:{0}> ?<Page>Merci beaucoup !",
+      "pt": "<Npc:{0}> recebeu aquilo que pedi para você entregar?<Page>Muito obrigada!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "RequestBoard_PartTimeJob",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "N/A",
+      "en": "N/A",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "N/A",
+      "pt": "N/A",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "DylanReturnCutscene_Step1",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Được rồi, ta không làm phiền cháu nữa.<Page>Nếu cần giúp gì liên quan đến biển cả, hãy đến tìm ta nhé! Ta sẽ giúp cháu hết mình!",
+      "en": "Alright, I won't bother you anymore.<Page>If you need any help with the sea, just come to me! I'll try my best!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bon, je ne vais pas te retenir plus longtemps.<Page>Si tu as besoin d'aide avec la mer, viens me voir ! Je ferai de mon mieux pour t'aider.",
+      "pt": "Certo, não vou te incomodar mais.<Page>Se precisar de ajuda no mar, fale comigo! Darei meu melhor!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Fishing_Festival_Mes",
+    "dailyDialogue": true,
+    "conditions": [
+      "Festival:FishingContest",
+      "Or:Morning_Hello,Noon_Hello,Evening_Hello"
+    ],
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 10,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "Ồ, ta không biết giờ đây mình có thể đạt giải như hồi trẻ được không nữa!<Page>Nhưng mà ta vẫn muốn thử sức mình một lần nữa!",
+      "en": "Ha, I'm not sure I can reel in a prize like I used to back in my younger days!<Page>Still, I want to give it another shot!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ha, je ne suis pas sûr d'être capable de ferrer un gros poisson comme dans ma jeunesse...<Page>Mais j'ai bien envie de retenter ma chance !",
+      "pt": "Aahh, não sei se consigo fisgar um prêmio como fazia quando eu era jovem!<Page>Mas ainda assim, vou tentar de novo!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv0_Hello",
+    "additionalKey": "Morning_Hello",
+    "conditions": [
+      "Session:Morning"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi sáng, <Pro:chàng trai,cô gái>!",
+      "en": "Good morning, <Pro:lad,lady>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonjour, jeune <Pro:homme,fille> !",
+      "pt": "Bom dia, garot<Pro:o,a>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv5_Hello",
+    "additionalKey": "Morning_Hello",
+    "conditions": [
+      "Session:Morning"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi sáng, <Pro:chàng trai,cô gái>! Chúc cháu có một ngày tốt lành.",
+      "en": "Ahoy, <Pro:lad,lady>! I wish you a good day.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ohé, jeune <Pro:homme,fille> ! J'espère que tu passes une bonne journée !",
+      "pt": "Ei, garot<Pro:o,a >! Espero que tenha um ótimo dia.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv0_FollowUp",
+    "additionalKey": "Morning_FollowUp",
+    "conditions": [
+      "Session:Morning",
+      "Done:Morning_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ta dành phần lớn cuộc đời mình để chu du khắp nơi trên biển cả.",
+      "en": "I've spent nearly my whole life roaming the open ocean.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'ai passé presque toute ma vie à sillonner l'océan.",
+      "pt": "Passei quase toda minha vida navegando pelo mar aberto.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Morning_Lv5_FollowUp",
+    "additionalKey": "Morning_FollowUp",
+    "conditions": [
+      "Session:Morning",
+      "Done:Morning_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Ta dành phần lớn cuộc đời mình để chu du khắp nơi trên biển cả. Ta đã đi qua rất nhiều nơi và gặp rất nhiều người. Cháu là người mà ta thích nhất đấy!",
+      "en": "I've spent nearly my whole life roaming the open ocean. I've traveled to many places and met so many folks, but you're my favorite!!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'ai passé presque toute ma vie à sillonner l'océan. J'ai visité plein d'endroits et rencontré un tas de gens... mais toi <P>, tu es <Pro:mon,ma> <Pro:préféré,préférée> !!",
+      "pt": "Passei quase toda minha vida navegando pelo mar aberto. Eu viajei por muitos lugares e conheci muita gente, mas você é quem mais gostei de conhecer!!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv0_Hello",
+    "additionalKey": "Noon_Hello",
+    "conditions": [
+      "Session:Noon"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi trưa, <Pro:chàng trai,cô gái>!",
+      "en": "Good afternoon, <Pro:lad,lady>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut, jeune <Pro:homme,fille> !",
+      "pt": "Boa tarde, garot<Pro:o,a>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv5_Hello",
+    "additionalKey": "Noon_Hello",
+    "conditions": [
+      "Session:Noon"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi trưa, <Pro:chàng trai,cô gái>! Cháu có thích biển không?",
+      "en": "Good afternoon, <Pro:lad,lady>! Do you like the sea?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ohé, jeune <Pro:homme,fille> ! Tu aimes la mer ?",
+      "pt": "Boa tarde, garot<Pro:o,a>! Você gosta do mar?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv0_FollowUp",
+    "additionalKey": "Noon_FollowUp",
+    "conditions": [
+      "Session:Noon",
+      "Done:Noon_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Biển cả như một người bạn đồng hành của ta vậy. Giờ ta không còn sức khoẻ để đi khắp nơi nữa rồi. Ta tự hỏi liệu biển có thấy nhớ ta không?",
+      "en": "The sea has always been like a companion to me. Now that I no longer have the strength to travel, I wonder... does the sea ever miss me?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "La mer a toujours été comme une amie pour moi. Maintenant que je n'ai plus la force de voyager, je me demande si je lui manque autant qu'elle me manque...",
+      "pt": "O mar sempre foi como um companheiro pra mim. Agora que estou sem forças para viajar, me pergunto... será que o mar também sente saudade de mim?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Noon_Lv5_FollowUp",
+    "additionalKey": "Noon_FollowUp",
+    "conditions": [
+      "Session:Noon",
+      "Done:Noon_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Biển cả như một người bạn đồng hành của ta vậy. Giờ ta không còn sức khoẻ để đi khắp nơi nữa rồi. Ta tự hỏi liệu biển có thấy nhớ ta không?<Page>Ta thì rất nhớ nhưng mà ở đây ta cũng có những người bạn đồng hành tốt!",
+      "en": "The sea has always been like a companion to me. Now that I no longer have the strength to travel, I wonder... does the sea miss me too?<Page>I miss the sea a lot, but I'm lucky to have wonderful friends here with me!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "La mer a toujours été comme une amie pour moi. Maintenant que je n'ai plus la force de voyager, je me demande si je lui manque...<Page>Elle me manque, terriblement... Mais heureusement, j'ai de formidables amis ici.",
+      "pt": "O mar sempre foi como um companheiro pra mim. Agora que estou sem forças para viajar, me pergunto... será que o mar também sente saudade de mim?<Page>Tenho tantas saudades do mar, mas tenho sorte de ter bons amigos aqui comigo!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv0_Hello",
+    "additionalKey": "Evening_Hello",
+    "conditions": [
+      "Session:Night"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi tối, <Pro:chàng trai,cô gái>!",
+      "en": "Good evening, <Pro:lad,lady>!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonsoir, jeune <Pro:homme,fille> !",
+      "pt": "Boa noite, garot<Pro:o,a>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv5_Hello",
+    "additionalKey": "Evening_Hello",
+    "conditions": [
+      "Session:Night"
+    ],
+    "weekdays": "2345678",
+    "triggerLimitType": "oncePerDay",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Chào buổi tối, <Pro:chàng trai,cô gái>! Ngày hôm nay của cháu thế nào rồi, có gì đặc biệt không?",
+      "en": "Good evening, <Pro:lad,lady>! How's your day, anything special?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Bonsoir, jeune <Pro:homme,fille> ! Ta journée s'est bien passée ?",
+      "pt": "Boa noite, garot<Pro:o,a>! Boa noite, garot<Pro:o,a>! Como foi seu dia, teve algo especial?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv0_FollowUp",
+    "additionalKey": "Evening_FollowUp",
+    "conditions": [
+      "Session:Night",
+      "Done:Evening_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 0,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ta đã đi khắp nơi và thử nhiều lại món ăn, đồ uống khác nhau. Nhưng ta vẫn thích nhất món ăn và đồ uống tại thị trấn Aurora thôi!",
+      "en": "I've tasted dishes and drinks from all over, but nothing beats the food and drink in Aurora Town!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'ai goûté des plats et des boissons venant de tous les recoins du monde, mais rien ne vaut ceux d'Aurora.",
+      "pt": "Já provei comidas e bebidas por todo lado, mas nada supera as da cidade Aurora!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Evening_Lv5_FollowUp",
+    "additionalKey": "Evening_FollowUp",
+    "conditions": [
+      "Session:Evening",
+      "Done:Evening_Hello"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 5,
+    "priority": 1,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ta đã đi khắp nơi và thử nhiều lại món ăn, đồ uống khác nhau. Nhưng ta vẫn thích nhất món ăn và đồ uống tại thị trấn Aurora thôi!<Page> Đúng là dù có đi đâu thì cũng không thể nào quên được hương vị quê nhà.",
+      "en": "I've tasted dishes and drinks from all over, but nothing beats the food and drink in Aurora Town!<Page> Indeed, no matter where you go, you can't forget the flavors of home.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'ai goûté des plats et des boissons venant de tous les recoins du monde, mais rien ne vaut ceux d'Aurora.<Page>Où que tu ailles, tu n'oublies jamais les saveurs de chez toi.",
+      "pt": "Já provei comidas e bebidas por todo lado, mas nada supera as da cidade Aurora!<Page> A verdade é que não importa onde vá, você nunca esquece os sabores de casa.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_1",
+    "dailyDialogue": true,
+    "conditions": [
+      "Finished:Routine_1",
+      "Done:Morning_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Ngọn hải đăng này được xây từ hồi mà ta còn nhỏ cơ!<Page><Emo:Sad>Giờ ta đã là một ông lão rồi... Thời gian trôi qua thật nhanh.",
+      "en": "This lighthouse was built back when I was just a boy!<Page><Emo:Sad>Now I've grown into an old man... time truly passes in the blink of an eye.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ce phare a été construit quand j'étais gamin !<Page><Emo:Sad>Aujourd'hui je suis un un vieil homme... le temps a passé tellement vite....",
+      "pt": "Construíram este farol quando eu era apenas um menino!<Page><Emo:Sad>Hoje sou um velho... O tempo corre como uma correnteza… e isso aqui é prova de que correu depressa.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_2_NonTuesday",
+    "dailyDialogue": true,
+    "conditions": [
+      "Finished:Routine_2_NonTuesday",
+      "Done:Morning_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Đúng là mỹ vị nhân gian mà! Không có đồ ăn ở đâu ngon bằng tiệm của <Npc:Nam> cả!",
+      "en": "This is truly a delicacy! Nowhere else has food as good as <Npc:Nam>'s place!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "C'est un vrai régal ! On ne mange nulle part ailleurs, aussi bien que chez <Npc:Nam>.",
+      "pt": "Isso é mesmo uma delícia! Já provei pratos de muitas marés, mas a verdade é que não existe comida melhor que a do <Npc:Nam>!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_2_Tuesday",
+    "dailyDialogue": true,
+    "conditions": [
+      "Finished:Routine_2_Tuesday",
+      "Done:Noon_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Dạo này ta cứ hay quên, không biết có phải do tuổi tác không nhỉ?<Page>Ta đã già lắm rồi nhỉ, <Pro:chàng trai,cô gái>?",
+      "en": "Things have been slipping my mind a lot lately, I wonder if it's because of my age?<Page>I really have grown old, haven't I, <Pro:lad,lady>?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'oublie de plus en plus de choses, c'est sans doute l'âge...<Page>Je vieillis, hein, jeune <Pro:homme,fille> ?",
+      "pt": "As marés da memória andam fugindo de mim… poderia ser que vento dos anos esteja me levando aos poucos?<Page>Minha juventude virou espuma no mar... sobrou só o velho pescador, não é, garot<Pro:o,a>?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_3",
+    "dailyDialogue": true,
+    "conditions": [
+      "Finished:Routine_3",
+      "Done:Noon_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Thật là một nông trại tuyệt vời, <Pro:chàng trai,cô gái>!<Page>Ta đã đi khắp nơi và thấy rất nhiều nông trại, nhưng không có nơi nào đẹp bằng nơi này cả.",
+      "en": "What a wonderful farm, <Pro:lad,lady>!<Page>I've traveled far and seen many farms, but none as beautiful as this one.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Quelle belle ferme, jeune <Pro:homme,fille> !<Page>J'en ai vu des tas au fil de mes voyages, mais rarement d'aussi belles.",
+      "pt": "Que fazenda maravilhosa, garot<Pro:o,a>!<Page>Eu viajei muito e vi muitas fazendas, mas nenhuma tão bonita quanto esta.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_4",
+    "dailyDialogue": true,
+    "conditions": [
+      "Finished:Routine_4",
+      "Done:Noon_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Khi càng già, ta cảm thấy mình càng thích những thứ đơn giản. Ta không còn muốn đi khắp nơi nữa, chỉ cần ở đây thôi cũng đủ rồi.",
+      "en": "The older I get, the more I find myself appreciating simple things. I no longer wish to wander everywhere, just being here is enough for me.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Plus je vieillis, plus j'apprécie les choses simples. Je n'ai plus envie de voyager aux quatre coins du monde... être ici me suffit.",
+      "pt": "Quanto mais velho fico, mais me vejo apreciando coisas simples. Não quero mais vagar por toda parte, só estar aqui já é o suficiente para mim.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_5_NonMonday",
+    "dailyDialogue": true,
+    "conditions": [
+      "Finished:Routine_5_NonMonday",
+      "Done:Evening_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Bia rượu ở quán Bar này luôn làm người ta thấy thoải mái, ta không nghiện đâu nha, <Pro:chàng trai,cô gái>!<Page>Ta chỉ thích uống một chút thôi.",
+      "en": "The bar's drinks always put me at ease. Don't worry, I'm not hooked <Pro:lad,lady>!<Page>I just like a small sip or two.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "J'aime bien venir boire ici, ça me détend. T'en fais pas, je ne suis pas alcoolique, jeune <Pro:homme,fille> !<Page>Juste une petite gorgée ou deux de temps en temps.",
+      "pt": "O sabor das bebidas do bar me transporta… pra noite em que o vento era canção e a água, companhia. Não se preocupe comigo… sei quando parar, garot<Pro:o,a>!<Page>Só um gole ou dois... Como maré que vem e vai sem pressa.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_5_Monday",
+    "dailyDialogue": true,
+    "conditions": [
+      "Finished:Routine_5_Monday",
+      "Done:Evening_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Đi phiêu lưu cũng vui nhưng mà được trở về nhà thật tuyệt!",
+      "en": "Going on adventures is great, but home sweet home!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "L'aventure, c'est bien... mais être à la maison, c'est mieux.",
+      "pt": "Se aventurar é ótimo, mas nada supera o lar!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Routine_6",
+    "dailyDialogue": true,
+    "conditions": [
+      "OnGoing:Routine_6",
+      "Done:Evening_FollowUp"
+    ],
+    "weekdays": "2345678",
+    "requiredLevel": 0,
+    "priority": 2,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Trễ rồi đó, <Pro:chàng trai,cô gái>! Ta phải về nhà nghỉ ngơi thôi.",
+      "en": "It's late, <Pro:lad,lady>! I have to go home and take a rest.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Il se fait tard, jeune <Pro:homme,fille> ! Je dois rentrer me reposer.",
+      "pt": "Está tarde, garot<Pro:o,a>! É hora de voltar e repousar.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]

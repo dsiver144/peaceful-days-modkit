@@ -1,0 +1,9 @@
+{
+  "Id": "example.helloworld",
+  "Name": "Hello World",
+  "Version": "1.0.0",
+  "Author": "Peaceful Days Mod Kit",
+  "Description": "Example of a mod with code: adds a greeting to the version number on the title screen.",
+  "DllName": "HelloWorld.dll",
+  "RequiredGameVersion": "1.0.40"
+}

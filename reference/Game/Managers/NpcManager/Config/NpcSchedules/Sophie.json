@@ -1,0 +1,395 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "town_hall",
+    "StartPosition": {
+        "X": 9,
+        "Y": 14
+    },
+    "StartDirection": "down",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "town_hall",
+            "Comment": "She will bring food to daughter Claire.",
+            "Position": {
+                "X": 25,
+                "Y": 18
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Claire"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1",
+            "MapId": "town_hall",
+            "Comment": "She will bring food for Robert",
+            "Position": {
+                "X": 14,
+                "Y": 25
+            },
+            "Direction": "down",
+            "Time": "7:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Robert"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2",
+            "MapId": "town_hall",
+            "Comment": "She will go to cook lunch for family.",
+            "Position": {
+                "X": 10,
+                "Y": 14
+            },
+            "Direction": "down",
+            "Time": "10:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "town_hall",
+            "Comment": "She will bring the food to Robert again.",
+            "Position": {
+                "X": 14,
+                "Y": 25
+            },
+            "Direction": "down",
+            "Time": "12:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "She will go and sit at the couch near the lighthouse. Sometimes, Fah will come to sit with her.",
+            "Position": {
+                "X": 64,
+                "Y": 99
+            },
+            "Direction": "down",
+            "Time": "13:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Fah"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4_BadWeather",
+            "MapId": "restaurant",
+            "Comment": "She will go to restaurant to chat with Fah.",
+            "Position": {
+                "X": 19,
+                "Y": 22
+            },
+            "Direction": "left",
+            "Time": "13:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Fah"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4_BadWeather_InnFixed",
+            "MapId": "restaurant_f2",
+            "Comment": "She will go to inn to chat with Fah.",
+            "Position": {
+                "X": 24,
+                "Y": 20
+            },
+            "Direction": "up",
+            "Time": "13:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Fah"
+            ],
+            "FlagsRequired": [
+                "InnFixed"
+            ],
+            "Priority": 1
+        },
+        {
+            "ID": "Routine_WorkingDay_5",
+            "MapId": "town_hall",
+            "Comment": "She will go back to cook dinner and enjoy dinner with family.",
+            "Position": {
+                "X": 10,
+                "Y": 14
+            },
+            "Direction": "down",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Robert",
+                "Claire"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_6_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "She will go to town square with Robert.",
+            "Position": {
+                "X": 54,
+                "Y": 58
+            },
+            "Direction": "down",
+            "Time": "19:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Robert"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_6_BadWeather",
+            "MapId": "town_hall",
+            "Comment": "She will go to Claire room.",
+            "Position": {
+                "X": 24,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "19:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_7",
+            "MapId": "town_hall",
+            "Comment": "She will go to back to her room.",
+            "Position": {
+                "X": 21,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "21:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Robert & Sophie go to sit outside the clinic",
+            "Position": {
+                "X": 82,
+                "Y": 43
+            },
+            "Direction": "down",
+            "Time": "6:30",
+            "Weather": "good",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Robert"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_BadWeather",
+            "MapId": "clinic",
+            "Comment": "Robert & Sophie go to clinic for weekly checkup",
+            "Position": {
+                "X": 24,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Robert"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "grocery_store",
+            "Comment": "Sophie & Claire go to grocery store to buy some food.",
+            "Position": {
+                "X": 28,
+                "Y": 21
+            },
+            "Direction": "up",
+            "Time": "8:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Claire"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "Sophie & Claire go to restaurant to have lunch.",
+            "Position": {
+                "X": 26,
+                "Y": 22
+            },
+            "Direction": "down",
+            "Time": "11:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Claire"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "town_center",
+            "Comment": "Sophie & Claire go to the lake near town entrance.",
+            "Position": {
+                "X": 27,
+                "Y": 12
+            },
+            "Direction": "left",
+            "Time": "13:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Claire"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "town_hall",
+            "Comment": "Sophie & Claire go back home to prepare dinner.",
+            "Position": {
+                "X": 9,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Claire"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "town_hall",
+            "Comment": "Sophie go to husband office.",
+            "Position": {
+                "X": 13,
+                "Y": 24
+            },
+            "Direction": "up",
+            "Time": "19:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "town_hall",
+            "Comment": "Sophie go to her room.",
+            "Position": {
+                "X": 21,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "21:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        }
+    ]
+}

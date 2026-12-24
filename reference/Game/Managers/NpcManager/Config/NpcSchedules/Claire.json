@@ -1,0 +1,319 @@
+{
+    "$schema": "./schedule-schema.json",
+    "StartMapId": "town_hall",
+    "StartPosition": {
+        "X": 26,
+        "Y": 18
+    },
+    "StartDirection": "down",
+    "Schedules": [
+        {
+            "ID": "Routine_WorkingDay_0",
+            "MapId": "town_hall",
+            "Comment": "Go to town hall F1 to read books.",
+            "Position": {
+                "X": 25,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "7:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_GoodWeather",
+            "MapId": "goddess_summit",
+            "Comment": "Go to Goddess Summit to explore.",
+            "Position": {
+                "X": 11,
+                "Y": 15
+            },
+            "Direction": "up",
+            "Time": "9:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_1_BadWeather",
+            "MapId": "mine_top_floor",
+            "Comment": "Go to the mine top floor to explore.",
+            "Position": {
+                "X": 17,
+                "Y": 13
+            },
+            "Direction": "left",
+            "Time": "9:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_2",
+            "MapId": "town_center",
+            "Comment": "Go to powerplant to explore.",
+            "Position": {
+                "X": 110,
+                "Y": 11
+            },
+            "Direction": "down",
+            "Time": "13:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_3",
+            "MapId": "town_hall",
+            "Comment": "Go back to home for dinner",
+            "Position": {
+                "X": 12,
+                "Y": 16
+            },
+            "Direction": "up",
+            "Time": "16:20",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ],
+            "Partners": [
+                "Robert",
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4_NonMonday",
+            "MapId": "bar",
+            "Comment": "Go to the bar for a drink.",
+            "Position": {
+                "X": 21,
+                "Y": 29
+            },
+            "Direction": "right",
+            "Time": "19:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4_Monday_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Go to the beach for fresh air.",
+            "Position": {
+                "X": 60,
+                "Y": 104
+            },
+            "Direction": "down",
+            "Time": "19:00",
+            "Weather": "good",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_4_Monday_BadWeather",
+            "MapId": "town_center",
+            "Comment": "Go to town hall F1 to read books.",
+            "Position": {
+                "X": 25,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "19:00",
+            "Weather": "bad",
+            "Weekdays": [
+                "Monday"
+            ]
+        },
+        {
+            "ID": "Routine_WorkingDay_5",
+            "MapId": "town_hall",
+            "Comment": "Go back to her room",
+            "Position": {
+                "X": 26,
+                "Y": 14
+            },
+            "Direction": "right",
+            "Time": "21:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_GoodWeather",
+            "MapId": "town_center",
+            "Comment": "Go to grocery store outside to talk with Stella.",
+            "Position": {
+                "X": 109,
+                "Y": 42
+            },
+            "Direction": "down",
+            "Time": "6:05",
+            "Weather": "good",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Stella"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_0_BadWeather",
+            "MapId": "town_hall",
+            "Comment": "Go to town hall F1 to read books.",
+            "Position": {
+                "X": 25,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "6:30",
+            "Weather": "bad",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_1",
+            "MapId": "grocery_store",
+            "Comment": "Go to grocery store to buy food with Sophie.",
+            "Position": {
+                "X": 28,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "9:10",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_2",
+            "MapId": "restaurant",
+            "Comment": "Go to restaurant to eat with Sophie.",
+            "Position": {
+                "X": 25,
+                "Y": 24
+            },
+            "Direction": "up",
+            "Time": "11:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_3",
+            "MapId": "town_center",
+            "Comment": "Go to the lake near the town entrance with Sophie.",
+            "Position": {
+                "X": 26,
+                "Y": 13
+            },
+            "Direction": "up",
+            "Time": "13:00",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_4",
+            "MapId": "town_hall",
+            "Comment": "Go back to to prepare dinner with Sophie.",
+            "Position": {
+                "X": 10,
+                "Y": 14
+            },
+            "Direction": "down",
+            "Time": "16:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ],
+            "Partners": [
+                "Sophie"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_5",
+            "MapId": "bar",
+            "Comment": "Go to the bar for a drink.",
+            "Position": {
+                "X": 30,
+                "Y": 25
+            },
+            "Direction": "up",
+            "Time": "18:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        },
+        {
+            "ID": "Routine_DayOff_6",
+            "MapId": "town_hall",
+            "Comment": "Go back to her room",
+            "Position": {
+                "X": 25,
+                "Y": 13
+            },
+            "Direction": "down",
+            "Time": "21:30",
+            "Weather": "any",
+            "Weekdays": [
+                "Sunday"
+            ]
+        }
+    ]
+}

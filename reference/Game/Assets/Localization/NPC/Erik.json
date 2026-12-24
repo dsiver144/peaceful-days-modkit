@@ -1,0 +1,222 @@
+[
+  {
+    "key": "Name",
+    "dailyDialogue": false,
+    "lang": {
+      "vn": "Erik",
+      "en": "Erik",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Erik",
+      "pt": "Erik",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "Greeting",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chào bạn! Tôi là <Npc:Erik>. Tôi phụ trách quầy đua Đà Điểu.",
+      "en": "Hello! I'm <Npc:Erik>. I'm the manager of the Ostrich Racing booth.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Salut ! Je suis <Npc:Erik>. C'est moi qui organise les courses d'autruches.",
+      "pt": "Olá! Eu sou o <Npc:Erik>. Sou o gerente do estande da corrida de avestruzes.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRacePrompt",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn có muốn đặc cược vào cuộc đua Đà Điểu không?",
+      "en": "Would you like to place a bet on the ostrich race?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu veux parier sur une autruche ?",
+      "pt": "Você gostaria de fazer uma aposta na corrida de avestruzes?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceBetAmountPrompt",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Lựa chọn mức cược của bạn.",
+      "en": "Choose your bet amount.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Choisis le montant de ta mise.",
+      "pt": "Escolha o valor da sua aposta.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceOstrichSelectionPrompt",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn muốn đặt cược vào con Đà Điểu số bao nhiêu?",
+      "en": "Which ostrich would you like to bet on?",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu veux miser sur quelle autruche ?",
+      "pt": "Em qual avestruz você gostaria de apostar?",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceBetConfirmation",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn đã đặt cược {0}G vào con Đà Điểu số #{1}.<Page>Chúc bạn may mắn!<Page>Cuộc đua sẽ bắt đầu sớm thôi!",
+      "en": "You've bet {0}G on the Ostrich number #{1}.<Page>Good luck!<Page>The race will start soon!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu as misé {0}G sur l'autruche numéro {1}.<Page>Bonne chance !<Page>La course va bientôt commencer !",
+      "pt": "Você apostou {0}G no avestruz número #{1}.<Page>Boa sorte!<Page>A corrida vai começar em breve!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceNotEnoughGold",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Bạn không đủ vàng để đặt cược.",
+      "en": "You don't have enough gold to place that bet.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Tu n'as pas assez d'or.",
+      "pt": "Você não tem dinheiro suficiente para fazer essa aposta.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceWin",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Chúc mừng! Con Đà Điểu của bạn lựa chọn đã thắng cuộc đua!<Page>Bạn nhận được {0} Token!",
+      "en": "Congratulations! The ostrich you chose won the race!<Page>You received {0} Tokens!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Félicitations ! L'autruche que tu as choisie a gagné la course !<Page>Tu reçois {0} jetons !",
+      "pt": "Parabéns! O avestruz que você escolheu venceu a corrida!<Page>Você recebeu {0} fichas!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceSecondPlace",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Con Đà Điểu của bạn đã về nhì trong cuộc đua. Bạn nhận được 50% số Token đã đặt cược. Và số Token đó là {0}!",
+      "en": "Your ostrich came in second. You get back 50% of your bet - {0} Tokens!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ton autruche est arrivée deuxième. Tu récupères 50% de ta mise - {0} jetons !",
+      "pt": "Seu avestruz ficou em segundo lugar. Aqui está 50% da sua aposta - {0} fichas!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceThirdPlace",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Con Đà Điểu của bạn đã về ba trong cuộc đua. Bạn nhận được 25% số Token đã đặt cược. Và số Token đó là {0}!",
+      "en": "Your ostrich finished third. You get back 25% of your bet - {0} Tokens!",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ton autruche a fini troisième. Tu récupères 25% de ta mise - {0} jetons !",
+      "pt": "Seu avestruz terminou em terceiro lugar. Aqui está 25% da sua aposta - {0} fichas!",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "OstrichRaceLose",
+    "dailyDialogue": false,
+    "emotion": "Normal",
+    "lang": {
+      "vn": "Con Đà Điểu của bạn đã đứng cuối trong cuộc đua. Bạn không nhận được Token nào.",
+      "en": "Your ostrich came in last place. You don't receive any Tokens.",
+      "sp": "New content for sp",
+      "jp": "New content for jp",
+      "cn": "New content for cn",
+      "fr": "Ton autruche est arrivée dernière. Tu ne reçois aucun jeton.",
+      "pt": "Seu avestruz ficou em último lugar. Você não ganha nenhuma ficha.",
+      "kr": "New content for kr",
+      "de": "New content for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGreeting",
+    "dailyDialogue": false,
+    "emotion": "Smile",
+    "lang": {
+      "vn": "<Npc:Robert> đã mời tôi đến thị trấn này để tham quan.<Page>Thú thật thì ban đầu tôi cũng không có hứng thú lắm nhưng mà có vẻ tôi đã sai.<Page>Có rất nhiều thứ để khám phá ở đây.",
+      "en": "<Npc:Robert> invited me to this town for a visit.<Page>To be honest, I wasn't too interested at first, but I think I was wrong.<Page>There are so many things to explore here.",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "<Npc:Robert> m'a invité à découvrir la ville.<Page>Pour être honnête, je n'étais pas très emballé au début, mais je me trompais.<Page>Il y a tant de choses à explorer ici !",
+      "pt": "<Npc:Robert> me convidou para visitar essa cidade.<Page>Para ser sincero, eu não estava muito interessado no começo, mas acho que estava com a ideia errada.<Page>Há tantas coisas para fazer por aqui.",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  },
+  {
+    "key": "InnCustomerGift",
+    "dailyDialogue": false,
+    "emotion": "Happy",
+    "lang": {
+      "vn": "Tôi có mang theo quà cho bạn đây!<Page>Xin hãy nhận lấy nó nhé!",
+      "en": "I have something for you!<Page>Please accept it!",
+      "sp": "Localization missing for sp",
+      "jp": "Localization missing for jp",
+      "cn": "Localization missing for cn",
+      "fr": "J'ai quelque chose pour toi !<Page>tiens, prend-le !",
+      "pt": "Tenho algo para te dar!<Page>Por favor, aceite!",
+      "kr": "Localization missing for kr",
+      "de": "Localization missing for de",
+      "ru": "Localization missing for ru"
+    }
+  }
+]
