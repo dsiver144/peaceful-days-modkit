@@ -904,6 +904,111 @@
       }
     },
     {
+      "key": "HowToPlay_RelaxedMode_Title",
+      "lang": {
+        "vn": "Chế Độ Thư Giãn",
+        "en": "Relaxed Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mode détendu",
+        "pt": "Modo relaxado",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RelaxedMode_Page0_Content",
+      "lang": {
+        "vn": "[b]Chế Độ Thư Giãn[/b] giúp bạn tận hưởng cuộc sống ở Aurora theo nhịp độ của riêng mình. Khi bật chế độ này, bạn sẽ tiêu hao ít hơn <Number:25%> thể lực và nhận thêm <Number:25%> kinh nghiệm từ các kỹ năng và công việc bán thời gian.",
+        "en": "[b]Relaxed Mode[/b] lets you enjoy life in Aurora at your own pace. While it is on, you use <Number:25%> less stamina, and you earn <Number:25%> more experience from your skills and part-time jobs.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le [b]Mode détendu[/b] te permet de profiter de la vie à Aurora à ton rythme. Quand il est activé, tu dépenses <Number:25%> d'endurance en moins et tu gagnes <Number:25%> d'expérience en plus grâce à tes compétences et à tes boulots à mi-temps.",
+        "pt": "O [b]Modo relaxado[/b] permite que você aproveite a vida em Aurora no seu próprio ritmo. Enquanto ele está ativado, você gasta <Number:25%> menos energia e ganha <Number:25%> mais experiência com suas habilidades e trabalhos de meio período.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RelaxedMode_Page1_Content",
+      "lang": {
+        "vn": "Trong hầm mỏ, câu đố ở các tầng [b]20, 30, 40, 50, 60, 70 và 80[/b] sẽ được thay bằng [b]ba bàn đá[/b]. Mỗi bàn đá cần một vật phẩm.",
+        "en": "In the mine, the puzzles on floors [b]20, 30, 40, 50, 60, 70 and 80[/b] are replaced by [b]three stone tables[/b]. Each table asks for one item.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Dans la mine, les énigmes des étages [b]20, 30, 40, 50, 60, 70 et 80[/b] sont remplacées par [b]trois autels[/b]. Chaque autel demande un objet.",
+        "pt": "Na mina, os quebra-cabeças dos andares [b]20, 30, 40, 50, 60, 70 e 80[/b] são substituídos por [b]três tabuletas de pedra[/b]. Cada tabuleta pede um objeto.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RelaxedMode_Page2_Content",
+      "lang": {
+        "vn": "Hãy tương tác với bàn đá để biết nó cần gì. Cả ba đều là những vật phẩm thường gặp trong mười tầng tính đến tầng đó. Ví dụ, với tầng 20, hãy tìm từ tầng 11 đến tầng 20.",
+        "en": "Interact with a table to see what it needs. All three are common finds from the ten floors up to that one. For floor 20, for example, look on floors 11 to 20.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Interagis avec un autel pour savoir ce qu'il demande. Les trois objets sont courants dans les dix étages allant jusqu'à celui-ci. Pour l'étage 20, par exemple, cherche aux étages 11 à 20.",
+        "pt": "Interaja com uma tabuleta para ver o que ela pede. Os três objetos são comuns nos dez andares até aquele. Para o andar 20, por exemplo, procure do andar 11 ao 20.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RelaxedMode_Page3_Content",
+      "lang": {
+        "vn": "Cầm vật phẩm trên tay rồi tương tác với bàn đá để đặt vào. Khi cả ba bàn đá đều đã có vật phẩm, lối đi tiếp sẽ mở ra và một [b]rương kho báu[/b] sẽ xuất hiện.",
+        "en": "Hold the item and interact with its table to place it. Once all three tables are filled, the way forward opens and a [b]treasure chest[/b] appears.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tiens l'objet en main et interagis avec son autel pour le déposer. Une fois les trois autels garnis, la voie s'ouvre et un [b]coffre au trésor[/b] apparaît.",
+        "pt": "Segure o objeto e interaja com a tabuleta dele para colocá-lo. Quando as três tabuletas estiverem preenchidas, o caminho se abre e um [b]baú de tesouro[/b] aparece.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RelaxedMode_Page4_Content0",
+      "lang": {
+        "vn": "Bạn có thể bật hoặc tắt Chế Độ Thư Giãn bất cứ lúc nào trong [b]Cài Đặt[/b]. Câu đố trong hầm mỏ sẽ thay đổi vào [b]ngày hôm sau[/b], còn những tầng bạn đã giải xong sẽ được giữ nguyên.",
+        "en": "You can turn Relaxed Mode on or off at any time in [b]Settings[/b]. The puzzles in the mine change the [b]next day[/b], and floors you have already solved stay as they are.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Tu peux activer ou désactiver le Mode détendu à tout moment dans les [b]Paramètres[/b]. Les énigmes de la mine changent le [b]lendemain[/b], et les étages déjà résolus restent tels quels.",
+        "pt": "Você pode ativar ou desativar o Modo relaxado a qualquer momento nas [b]Configurações[/b]. Os quebra-cabeças da mina mudam no [b]dia seguinte[/b], e os andares já resolvidos continuam como estão.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "HowToPlay_RelaxedMode_Page4_Content1",
+      "lang": {
+        "vn": "Mỗi tầng chỉ trao kho báu một lần duy nhất, dù bạn giải câu đố ở chế độ nào.",
+        "en": "Each floor gives its treasure only once, whichever mode you solve it in.",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Chaque étage ne donne son trésor qu'une seule fois, quel que soit le mode dans lequel tu le résous.",
+        "pt": "Cada andar dá seu tesouro apenas uma vez, não importa em qual modo você o resolva.",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
       "key": "ENDOFFILE",
       "lang": {
         "vn": "",

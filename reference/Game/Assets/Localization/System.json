@@ -5282,6 +5282,21 @@
       }
     },
     {
+      "key": "Lb_HudEffectRelaxedMode",
+      "lang": {
+        "vn": "Chế độ thư giản được kích hoạt",
+        "en": "Relaxed mode is active",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le mode détendu est activé",
+        "pt": "O modo relaxado está ativo",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
       "key": "CraftTag_charcoalOrLumber",
       "lang": {
         "vn": "Than Hoặc Gỗ Bất Kỳ",
@@ -13343,6 +13358,21 @@
         "kr": "New content for kr",
         "de": "New content for de",
         "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Title_BuyNow",
+      "lang": {
+        "vn": "Mua ngay",
+        "en": "Buy Now",
+        "sp": "Comprar ahora",
+        "jp": "今すぐ購入",
+        "cn": "立即购买",
+        "fr": "Acheter maintenant",
+        "pt": "Comprar agora",
+        "kr": "지금 구매",
+        "de": "Jetzt kaufen",
+        "ru": "Купить сейчас"
       }
     }
   ]

@@ -58,6 +58,77 @@
         ]
     },
     {
+        "Id": "relaxed_mode_tutorial",
+        "Icon": "res://Game/Assets/Image/GameplayUI/PlayerHud/Effects/RelaxedMode.png",
+        "TitleKey": "HowToPlay_RelaxedMode_Title",
+        "Pages": [
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RelaxedMode_Page0_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RelaxedModePage0"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RelaxedMode_Page1_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RelaxedModePage1"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RelaxedMode_Page2_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RelaxedModePage2"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RelaxedMode_Page3_Content"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RelaxedModePage3"
+                    }
+                ]
+            },
+            {
+                "Sections": [
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RelaxedMode_Page4_Content0"
+                    },
+                    {
+                        "Type": "Image",
+                        "Content": "RelaxedModePage4"
+                    },
+                    {
+                        "Type": "Text",
+                        "Content": "HowToPlay_RelaxedMode_Page4_Content1"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "Id": "toolbar_tutorial",
         "Icon": "res://Game/Assets/Image/Items/Textures/BagUpgrade.png",
         "TitleKey": "HowToPlay_ToolBar_Title",

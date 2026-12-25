@@ -49,6 +49,14 @@
         "floorScenePool": [
             "res://Game/Maps/Mines/MineFloor20th.tscn"
         ],
+        "relaxedModeScenePool": [
+            "res://Game/Maps/Mines/MineFloor20th_Relaxed.tscn"
+        ],
+        "relaxedModeOfferItems": [
+            "Limestone",
+            "PurpleHerb",
+            "Porcini"
+        ],
         "sectionId": 3
     },
     {
@@ -75,6 +83,14 @@
         "floorScenePool": [
             "res://Game/Maps/Mines/MineFloor30th.tscn"
         ],
+        "relaxedModeScenePool": [
+            "res://Game/Maps/Mines/MineFloor30th_Relaxed.tscn"
+        ],
+        "relaxedModeOfferItems": [
+            "Topaz",
+            "SilverOre",
+            "OysterMushroom"
+        ],
         "sectionId": 5
     },
     {
@@ -100,6 +116,14 @@
         "mineId": "oldMine",
         "floorScenePool": [
             "res://Game/Maps/Mines/MineFloor40th.tscn"
+        ],
+        "relaxedModeScenePool": [
+            "res://Game/Maps/Mines/MineFloor40th_Relaxed.tscn"
+        ],
+        "relaxedModeOfferItems": [
+            "Agate",
+            "Obsidian",
+            "AuroraCrystal"
         ],
         "sectionId": 7
     },
@@ -128,6 +152,14 @@
         "floorScenePool": [
             "res://Game/Maps/Mines/MineFloor50th.tscn"
         ],
+        "relaxedModeScenePool": [
+            "res://Game/Maps/Mines/MineFloor50th_Relaxed.tscn"
+        ],
+        "relaxedModeOfferItems": [
+            "Sapphire",
+            "Peridot",
+            "PlatinumOre"
+        ],
         "sectionId": 9
     },
     {
@@ -153,6 +185,14 @@
         "mineId": "oldMine",
         "floorScenePool": [
             "res://Game/Maps/Mines/MineFloor60th.tscn"
+        ],
+        "relaxedModeScenePool": [
+            "res://Game/Maps/Mines/MineFloor60th_Relaxed.tscn"
+        ],
+        "relaxedModeOfferItems": [
+            "Jasper",
+            "Garnet",
+            "Bauxite"
         ],
         "sectionId": 11
     },
@@ -180,6 +220,14 @@
         "floorScenePool": [
             "res://Game/Maps/Mines/MineFloor70th.tscn"
         ],
+        "relaxedModeScenePool": [
+            "res://Game/Maps/Mines/MineFloor70th_Relaxed.tscn"
+        ],
+        "relaxedModeOfferItems": [
+            "Emerald",
+            "GoldOre",
+            "Aquamarine"
+        ],
         "sectionId": 13
     },
     {
@@ -205,6 +253,14 @@
         "mineId": "oldMine",
         "floorScenePool": [
             "res://Game/Maps/Mines/MineFloor80th.tscn"
+        ],
+        "relaxedModeScenePool": [
+            "res://Game/Maps/Mines/MineFloor80th_Relaxed.tscn"
+        ],
+        "relaxedModeOfferItems": [
+            "Ruby",
+            "Diamond",
+            "Tazanite"
         ],
         "sectionId": 15
     }

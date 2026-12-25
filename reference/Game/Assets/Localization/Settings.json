@@ -2,6 +2,36 @@
   "name": "Settings Loc",
   "data": [
     {
+      "key": "Lb_Option_RelaxedMode",
+      "lang": {
+        "vn": "Chế Độ Thư Giãn",
+        "en": "Relaxed Mode",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Mode détendu",
+        "pt": "Modo relaxado",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
+      "key": "Lb_Option_RelaxedMode_NextDay",
+      "lang": {
+        "vn": "Thay đổi về <System>Chế Độ Thư Giãn<Normal> sẽ có hiệu lực vào <System>ngày hôm sau.<Normal>",
+        "en": "The change to <System>Relaxed Mode<Normal> will take effect the <System>next day.<Normal>",
+        "sp": "New content for sp",
+        "jp": "New content for jp",
+        "cn": "New content for cn",
+        "fr": "Le changement du <System>Mode détendu<Normal> prendra effet le <System>lendemain.<Normal>",
+        "pt": "A mudança do <System>Modo relaxado<Normal> terá efeito no <System>dia seguinte.<Normal>",
+        "kr": "New content for kr",
+        "de": "New content for de",
+        "ru": "Localization missing for ru"
+      }
+    },
+    {
       "key": "Lb_Option_Graphics",
       "lang": {
         "vn": "Đồ Hoạ",
